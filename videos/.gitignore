@@ -1,0 +1,6 @@
+node_modules/
+out/
+# capturas de trabajo: solo se versionan las que usan los videos
+shots/*.png
+!shots/anselmo-tienda-full.png
+!shots/mrwhite-full.png

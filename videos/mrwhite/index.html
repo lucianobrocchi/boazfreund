@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<title>Mr. White Burgers — video</title>
+<link rel="stylesheet" href="../lib/base.css" />
+<style>
+  :root {
+    --bk: #0A0A0A; --bk2: #111111; --bk3: #171717; --line: #262626; --line2: #333;
+    --y: #F0C832; --y2: #FFD84D; --red: #8E1D12; --red2: #4A0F0A; --cream: #FFF6DE; --mut: #9A9A9A;
+    --wa: #25D366; --green: #4ADE80; --sr: #F87171;
+    --an: 'Anton', sans-serif; --dm: 'DM Sans', sans-serif; --bc: 'Barlow Condensed', sans-serif;
+  }
+  body { font-family: var(--dm); color: #fff; }
+  .title { font-family: var(--an); font-weight: 400; text-transform: uppercase; line-height: 0.96; letter-spacing: 0.004em; }
+  .y { color: var(--y); }
+  .eyebrow { font: 700 30px/1 var(--dm); letter-spacing: 0.32em; text-transform: uppercase; }
+  .chap { position: absolute; left: 60px; top: 120px; padding: 15px 28px 13px; border-radius: 999px; font: 700 28px/1 var(--dm); letter-spacing: 0.18em; text-transform: uppercase; background: var(--y); color: #000; z-index: 10; }
+  .camw { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 0 0; }
+  .rays { position: absolute; width: 2600px; height: 2600px; border-radius: 50%; background: repeating-conic-gradient(from 0deg, rgba(240,200,50,0.13) 0deg 7deg, rgba(240,200,50,0) 7deg 20deg); -webkit-mask-image: radial-gradient(circle, #000 0%, rgba(0,0,0,0.7) 25%, transparent 62%); }
+
+  /* ---------- S1 gancho ---------- */
+  #s1 { visibility: visible; background: radial-gradient(120% 80% at 50% 40%, #2A0D08 0%, #120706 45%, #0A0A0A 100%); }
+  #s1 .unread { position: absolute; top: 120px; left: 0; right: 0; margin: 0 auto; width: fit-content; display: flex; align-items: center; gap: 22px; color: #fff; font: 700 40px/1 var(--dm); background: rgba(255,255,255,0.07); border: 2px solid rgba(255,255,255,0.13); padding: 22px 34px 22px 26px; border-radius: 999px; white-space: nowrap; }
+  #s1 .unread b { min-width: 86px; height: 86px; border-radius: 43px; background: var(--wa); display: grid; place-items: center; font: 700 44px/1 var(--dm); color: #04361b; padding: 0 16px; }
+  #s1 .chatwrap { position: absolute; left: 70px; right: 70px; top: 280px; bottom: 120px; overflow: hidden; }
+  #s1 .chat { position: absolute; left: 0; right: 0; top: 0; display: flex; flex-direction: column; gap: 26px; }
+  .bub { align-self: flex-start; max-width: 860px; background: #202C33; border-radius: 10px 40px 40px 40px; padding: 20px 34px 18px; box-shadow: 0 12px 30px rgba(0,0,0,0.35); position: relative; transform-origin: 0 50%; }
+  .bub .who { font: 700 30px/1.1 var(--dm); margin-bottom: 6px; }
+  .bub .txt { font: 500 46px/1.25 var(--dm); color: #E9EDEF; padding-right: 110px; }
+  .bub .hr { position: absolute; right: 26px; bottom: 16px; font: 400 26px/1 var(--dm); color: #8696A0; }
+  .bub:nth-child(even) { align-self: flex-end; border-radius: 40px 10px 40px 40px; transform-origin: 100% 50%; }
+  #s1 .dim { position: absolute; inset: 0; background: rgba(10,10,10,0.76); }
+  #s1 .big { position: absolute; left: 60px; right: 60px; top: 520px; color: #fff; font-size: 160px; }
+
+  /* ---------- S2 marca ---------- */
+  #s2 { background: radial-gradient(90% 55% at 50% 38%, #3A0E08 0%, #160807 50%, #0A0A0A 100%); }
+  #s2 .rays { left: 50%; top: 680px; margin: -1300px 0 0 -1300px; }
+  #s2 .chars { position: absolute; left: 50%; top: 330px; width: 760px; margin-left: -380px; }
+  #s2 .word { position: absolute; left: 0; right: 0; top: 860px; text-align: center; }
+  #s2 .word .a { font: 400 250px/0.9 var(--an); color: var(--y); letter-spacing: 0.01em; text-shadow: 0 20px 60px rgba(240,200,50,0.25); }
+  #s2 .word .b { font: 400 92px/1 var(--an); color: #fff; letter-spacing: 0.34em; margin-top: 18px; padding-left: 0.34em; }
+  #s2 .city { position: absolute; top: 1290px; left: 0; right: 0; text-align: center; color: var(--mut); font-size: 30px; }
+  #s2 .pillars { position: absolute; left: 70px; right: 70px; top: 800px; display: flex; flex-direction: column; gap: 32px; }
+  .pill { display: flex; align-items: center; gap: 34px; background: linear-gradient(180deg, #1A1A1A, #121212); border: 2px solid var(--line); border-radius: 40px; padding: 34px 40px; box-shadow: 0 24px 60px rgba(0,0,0,0.5); }
+  .pill .ic { width: 120px; height: 120px; flex: none; border-radius: 34px; display: grid; place-items: center; background: var(--y); }
+  .pill .ic svg { width: 64px; height: 64px; stroke: #000; fill: none; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+  .pill h4 { font: 400 62px/1 var(--an); text-transform: uppercase; letter-spacing: 0.01em; }
+  .pill p { font: 500 33px/1.3 var(--dm); color: var(--mut); margin-top: 8px; }
+
+  /* ---------- S3 menú ---------- */
+  #s3 { background: radial-gradient(100% 70% at 50% 70%, #241008 0%, #120A07 45%, #0A0A0A 100%); }
+  #s3 .t1 { position: absolute; left: 60px; right: 40px; top: 210px; font-size: 150px; }
+  #s3 .belt { position: absolute; left: -300px; width: 1700px; height: 1200px; top: 700px; transform: rotate(-7deg); }
+  #s3 .row { position: absolute; left: 0; display: flex; gap: 28px; }
+  .bc { width: 360px; flex: none; background: #141414; border: 2px solid var(--line); border-radius: 30px; overflow: hidden; box-shadow: 0 30px 60px rgba(0,0,0,0.55); }
+  .bc img { width: 360px; height: 300px; object-fit: cover; background: #000; }
+  .bc .nm { font: 400 40px/1 var(--an); text-transform: uppercase; padding: 20px 24px 0; white-space: nowrap; }
+  .bc .pr { font: 400 46px/1 var(--an); color: var(--y); padding: 10px 24px 24px; }
+  .bc .pr small { font: 500 22px/1 var(--dm); color: var(--mut); margin-right: 8px; }
+  #s3 .count { position: absolute; left: 50%; top: 1000px; width: 720px; margin-left: -360px; background: #0F0F0F; border: 3px solid var(--y); border-radius: 50px; padding: 40px 40px 46px; text-align: center; box-shadow: 0 50px 120px rgba(0,0,0,0.8), 0 0 80px rgba(240,200,50,0.18); }
+  #s3 .count .n { font: 400 250px/0.9 var(--an); color: var(--y); font-variant-numeric: tabular-nums; }
+  #s3 .count .l { font: 400 74px/1 var(--an); text-transform: uppercase; margin-top: 10px; }
+  #s3 .count .s { font: 500 32px/1.3 var(--dm); color: var(--mut); margin-top: 16px; }
+  #s3 .chips { position: absolute; inset: 0; }
+  .chip { position: absolute; padding: 18px 30px 16px; border-radius: 999px; font: 400 38px/1 var(--an); text-transform: uppercase; letter-spacing: 0.04em; white-space: nowrap; box-shadow: 0 16px 36px rgba(0,0,0,0.5); background: #fff; color: #000; }
+  .chip.y { background: var(--y); color: #000; } .chip.r { background: var(--red); color: #fff; } .chip.k { background: #1C1C1C; color: #fff; border: 2px solid #3a3a3a; }
+  #s3 .t2 { position: absolute; left: 60px; right: 60px; top: 210px; font-size: 130px; }
+  #s3 .ph { left: 220px; top: 640px; width: 640px; height: 1340px; }
+  #s3 .ph .screen { background: #000; }
+  #s3 .ph .shot { position: absolute; left: 0; top: 0; width: 604px; }
+  .callout { position: absolute; display: flex; align-items: center; gap: 18px; background: #fff; color: #000; border-radius: 999px; padding: 18px 32px 18px 18px; font: 700 34px/1 var(--dm); box-shadow: 0 20px 50px rgba(0,0,0,0.5); white-space: nowrap; z-index: 20; }
+  .callout i { width: 58px; height: 58px; border-radius: 50%; background: var(--y); display: grid; place-items: center; font-style: normal; color: #000; font-size: 34px; font-weight: 700; }
+  .callout.yy { background: var(--y); } .callout.yy i { background: #000; color: var(--y); }
+
+  /* ---------- pantallas del teléfono (390px de ancho) ---------- */
+  .z { position: absolute; left: 0; top: 0; width: 390px; height: 842px; zoom: 1.5487; overflow: hidden; z-index: 0; }
+  .nav { margin: 0 12px; height: 50px; border-radius: 999px; background: #141414; border: 1px solid #262626; display: flex; align-items: center; padding: 0 8px 0 10px; gap: 8px; position: relative; z-index: 5; }
+  .nav img { height: 32px; }
+  .nav .w { font: 400 17px/1 var(--an); letter-spacing: 0.02em; flex: 1; }
+  .nav svg { width: 20px; height: 20px; stroke: #fff; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; margin: 0 6px; }
+  .strip { height: 26px; background: linear-gradient(90deg, #7A160C, #4A0F0A); color: var(--y); font: 400 10.5px/26px var(--an); letter-spacing: 0.12em; white-space: nowrap; overflow: hidden; }
+  .strip span { display: inline-block; padding-left: 12px; }
+  .pcard { margin: 12px 12px 0; background: #121212; border: 1px solid #242424; border-radius: 18px; overflow: hidden; position: relative; }
+  .pcard .im { width: 100%; height: 235px; object-fit: cover; display: block; }
+  .pcard .tag { position: absolute; right: 10px; top: 10px; background: rgba(0,0,0,0.75); border: 1px solid var(--y); color: var(--y); border-radius: 999px; padding: 6px 10px; font: 700 8.5px/1 var(--dm); letter-spacing: 0.12em; }
+  .pcard .bd { padding: 14px 14px 14px; }
+  .pcard h3 { font: 400 27px/1 var(--an); text-transform: uppercase; letter-spacing: 0.01em; }
+  .pcard .ds { font: 400 11.5px/1.45 var(--dm); color: #9a9a9a; margin-top: 7px; }
+  .pcard .pp { display: inline-flex; gap: 6px; align-items: center; margin-top: 9px; border: 1px solid #2c2c2c; border-radius: 999px; padding: 6px 10px; font: 700 8px/1 var(--dm); letter-spacing: 0.14em; color: #aaa; }
+  .seg { position: relative; display: flex; margin-top: 11px; background: #0b0b0b; border: 1px solid #262626; border-radius: 999px; padding: 3px; height: 38px; }
+  .seg span { flex: 1; text-align: center; font: 700 9.5px/30px var(--dm); letter-spacing: 0.14em; color: #888; position: relative; z-index: 2; }
+  .seg span.on { color: #000; }
+  .seg .kn { position: absolute; left: 3px; top: 3px; bottom: 3px; width: calc((100% - 6px) / 3); background: var(--y); border-radius: 999px; z-index: 1; }
+  .xt { margin-top: 9px; border: 1px solid #262626; border-radius: 14px; padding: 9px 11px; }
+  .xt .hd2 { display: flex; align-items: center; gap: 10px; }
+  .xt .pl { width: 28px; height: 28px; border-radius: 50%; border: 1px solid #5a4a12; color: var(--y); display: grid; place-items: center; font: 500 18px/1 var(--dm); flex: none; }
+  .xt b { font: 400 12.5px/1 var(--an); letter-spacing: 0.04em; display: block; }
+  .xt small { font: 400 9.5px/1.2 var(--dm); color: #888; }
+  .xt .cv { margin-left: auto; color: #777; font-size: 12px; }
+  .xpand { height: 0; overflow: hidden; }
+  .xr { display: flex; align-items: center; justify-content: space-between; padding: 7px 0 0; font: 500 11.5px/1 var(--dm); color: #ddd; }
+  .xr em { font-style: normal; color: #888; font-size: 10px; margin-left: 5px; }
+  .xr .qs { display: flex; align-items: center; gap: 9px; font: 700 12px/1 var(--dm); }
+  .xr .qs i { width: 24px; height: 24px; border-radius: 50%; border: 1px solid #333; display: grid; place-items: center; font-style: normal; color: var(--y); }
+  .prr { display: flex; justify-content: space-between; align-items: flex-end; margin-top: 12px; }
+  .prr span { font: 700 8.5px/1 var(--dm); letter-spacing: 0.16em; color: #777; }
+  .prr b { font: 400 30px/1 var(--an); color: var(--y); font-weight: 400; }
+  .act { display: flex; gap: 8px; margin-top: 11px; }
+  .act .qq { width: 104px; height: 42px; border: 1px solid #2c2c2c; border-radius: 999px; display: flex; align-items: center; justify-content: space-around; font: 700 13px/1 var(--dm); }
+  .act .qq i { font-style: normal; color: var(--y); }
+  .act .ag { flex: 1; height: 42px; border-radius: 999px; background: var(--y); color: #000; display: flex; align-items: center; justify-content: center; gap: 7px; font: 400 14px/1 var(--an); letter-spacing: 0.08em; box-shadow: 0 8px 22px rgba(240,200,50,0.3); }
+  .fab { position: absolute; right: 16px; bottom: 26px; width: 58px; height: 58px; border-radius: 50%; background: var(--y); display: grid; place-items: center; box-shadow: 0 10px 26px rgba(240,200,50,0.4); z-index: 20; }
+  .fab svg { width: 24px; height: 24px; stroke: #000; fill: none; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+  .fab .badge { position: absolute; right: -4px; top: -4px; min-width: 22px; height: 22px; border-radius: 11px; background: #fff; color: #000; font: 700 12px/22px var(--dm); text-align: center; border: 2px solid #000; }
+  .fly { position: absolute; width: 70px; height: 70px; border-radius: 14px; object-fit: cover; z-index: 40; box-shadow: 0 8px 20px rgba(0,0,0,0.5); visibility: hidden; }
+
+  .scr { background: var(--bk); color: #fff; font-family: var(--dm); padding-top: 50px; }
+  .co { background: #0E0E0E; color: #fff; font-family: var(--dm); padding: 56px 14px 0; }
+  .co h3 { font: 400 26px/1 var(--an); text-transform: uppercase; margin-bottom: 12px; }
+  .co .it { display: flex; gap: 10px; align-items: center; background: #151515; border: 1px solid #242424; border-radius: 12px; padding: 8px; margin-bottom: 7px; }
+  .co .it img { width: 46px; height: 46px; border-radius: 9px; object-fit: cover; flex: none; }
+  .co .it div { flex: 1; font: 400 13px/1.15 var(--an); letter-spacing: 0.03em; text-transform: uppercase; }
+  .co .it div small { display: block; font: 500 9.5px/1.3 var(--dm); color: #999; letter-spacing: 0; text-transform: none; margin-top: 3px; }
+  .co .it b { font: 400 16px/1 var(--an); color: var(--y); font-weight: 400; }
+  .co .lbl { font: 700 8.5px/1 var(--dm); letter-spacing: 0.16em; text-transform: uppercase; color: #888; margin: 14px 0 8px; }
+  .zn { display: flex; align-items: center; gap: 9px; border: 1px solid #262626; border-radius: 11px; padding: 9px 11px; margin-bottom: 6px; font: 500 11.5px/1.2 var(--dm); background: #121212; }
+  .zn i { width: 10px; height: 10px; border-radius: 50%; flex: none; }
+  .zn small { color: #888; font-size: 9.5px; display: block; }
+  .zn b { margin-left: auto; font: 400 14px/1 var(--an); color: #fff; font-weight: 400; }
+  .zn.on { border-color: var(--y); background: #1b1707; box-shadow: 0 0 0 3px rgba(240,200,50,0.15); }
+  .co .tot { display: flex; justify-content: space-between; align-items: baseline; margin-top: 12px; padding-top: 11px; border-top: 1px dashed #333; font: 700 11px/1 var(--dm); letter-spacing: 0.14em; text-transform: uppercase; color: #aaa; }
+  .co .tot b { font: 400 30px/1 var(--an); color: var(--y); font-weight: 400; letter-spacing: 0; }
+  .co .wab { margin-top: 12px; height: 52px; border-radius: 999px; background: var(--y); color: #000; display: flex; align-items: center; justify-content: center; gap: 9px; font: 400 16px/1 var(--an); letter-spacing: 0.08em; text-transform: uppercase; box-shadow: 0 10px 26px rgba(240,200,50,0.3); }
+  .co .wab svg { width: 22px; height: 22px; fill: #000; }
+
+  .wa { background: #ECE5DD; font-family: -apple-system, 'Inter', sans-serif; }
+  .wa .wh { height: 98px; background: #075E54; padding: 48px 14px 0; display: flex; align-items: center; gap: 10px; color: #fff; }
+  .wa .wh img { width: 40px; height: 40px; border-radius: 50%; background: #000; object-fit: contain; padding: 3px; }
+  .wa .wh b { font: 600 15px/1.1 'Inter', sans-serif; display: block; }
+  .wa .wh span { font: 400 11px/1.2 'Inter', sans-serif; opacity: 0.85; }
+  .wa .msg { position: absolute; right: 10px; top: 116px; width: 318px; background: #DCF8C6; border-radius: 10px 2px 10px 10px; padding: 9px 11px 20px; font: 400 12px/1.45 'Inter', sans-serif; color: #111; box-shadow: 0 1px 1px rgba(0,0,0,0.12); transform-origin: 100% 0; white-space: pre-line; }
+  .wa .msg .tm { position: absolute; right: 8px; bottom: 5px; font-size: 9.5px; color: #667; display: flex; gap: 3px; align-items: center; white-space: nowrap; }
+  .wa .msg .tk { color: #999; font-weight: 700; letter-spacing: -3px; }
+  .wa .rep { position: absolute; left: 10px; width: 230px; background: #fff; border-radius: 2px 10px 10px 10px; padding: 9px 11px 20px; font: 400 12px/1.42 'Inter', sans-serif; color: #111; box-shadow: 0 1px 1px rgba(0,0,0,0.12); transform-origin: 0 0; }
+  .wa .rep .tm { position: absolute; right: 8px; bottom: 5px; font-size: 9.5px; color: #667; }
+
+  #s4 { background: radial-gradient(100% 70% at 50% 62%, #2B1108 0%, #120A07 55%, #0A0A0A 100%); }
+  #s4 .t { position: absolute; left: 60px; right: 60px; top: 130px; font-size: 128px; }
+  #s4 .sub { position: absolute; left: 60px; top: 400px; font: 500 46px/1.2 var(--dm); color: #bbb; }
+  #s4 .sub b { color: var(--wa); }
+  #s4 .ph { left: 220px; top: 500px; width: 640px; height: 1340px; }
+
+  /* ---------- panel ---------- */
+  .pn { background: #0A0A0A; color: #fff; font-family: var(--dm); padding: 50px 13px 0; }
+  .pn .ph1 { display: flex; align-items: flex-start; justify-content: space-between; }
+  .pn .brand { font: 400 28px/0.92 var(--an); text-transform: uppercase; }
+  .pn .brand b { color: var(--y); font-weight: 400; display: block; }
+  .pn .rt { display: flex; gap: 8px; align-items: center; font: 500 11px/1 var(--dm); color: #aaa; margin-top: 6px; }
+  .pn .rt span { border: 1px solid #333; border-radius: 999px; padding: 8px 12px; color: #fff; font: 400 11.5px/1 var(--an); letter-spacing: 0.08em; }
+  .pn .note { color: var(--green); font: 500 10.5px/1.3 var(--dm); margin-top: 8px; }
+  .pn .tabs { display: flex; gap: 5px; margin: 12px 0 10px; }
+  .pn .tabs span { flex: 1; text-align: center; border: 1px solid #2a2a2a; border-radius: 999px; padding: 10px 0 9px; font: 400 11px/1 var(--an); letter-spacing: 0.06em; color: #ddd; }
+  .pn .tabs span.on { background: var(--y); color: #000; border-color: var(--y); }
+  .pv { position: absolute; left: 13px; right: 13px; top: 196px; }
+  .cardp { background: #111; border: 1px solid #232323; border-radius: 14px; padding: 13px 12px; }
+  .cardp h4 { font: 400 16px/1 var(--an); letter-spacing: 0.05em; text-transform: uppercase; }
+  .cardp .hint { font: 400 10.5px/1.4 var(--dm); color: #8a8a8a; margin-top: 5px; }
+  .mrow { background: #161616; border: 1px solid #262626; border-radius: 10px; padding: 10px 12px; margin-top: 7px; position: relative; }
+  .mrow .n { font: 400 13px/1 var(--an); letter-spacing: 0.05em; }
+  .mrow .p { font: 400 10px/1.3 var(--dm); color: #8a8a8a; margin-top: 4px; }
+  .mrow .chev { position: absolute; right: 12px; top: 13px; color: #777; font-size: 11px; }
+  .mrow.op { border-color: #4a3f12; }
+  .mx { height: 0; overflow: hidden; }
+  .mx .fs { display: flex; gap: 6px; padding-top: 10px; }
+  .f { flex: 1; }
+  .f label { display: block; font: 700 7.5px/1 var(--dm); letter-spacing: 0.16em; color: #777; text-transform: uppercase; }
+  .f .in { margin-top: 5px; height: 34px; border: 1px solid #2c2c2c; border-radius: 8px; background: #0d0d0d; font: 400 15px/33px var(--an); padding: 0 9px; color: #fff; letter-spacing: 0.02em; }
+  .f .in.on { border-color: var(--y); box-shadow: 0 0 0 3px rgba(240,200,50,0.18); }
+  .saved { position: absolute; left: 0; right: 0; margin: 0 auto; width: fit-content; bottom: 120px; background: #1d1d1d; border: 1px solid #333; color: #ddd; border-radius: 999px; padding: 11px 18px; font: 400 12px/1 var(--an); letter-spacing: 0.12em; white-space: nowrap; visibility: hidden; z-index: 30; box-shadow: 0 10px 30px rgba(0,0,0,0.6); }
+  .saved b { color: var(--green); font-weight: 400; margin-right: 4px; }
+  .sw { display: flex; align-items: center; justify-content: space-between; background: #151515; border: 1px solid #242424; border-radius: 9px; padding: 9px 11px; margin-top: 6px; }
+  .sw .n { font: 400 12.5px/1 var(--an); letter-spacing: 0.05em; }
+  .sw .n small { display: block; font: 400 9px/1.2 var(--dm); color: #777; letter-spacing: 0; margin-top: 3px; }
+  .sw .st { border: 1px solid #333; border-radius: 999px; padding: 6px 10px; font: 500 9.5px/1 var(--dm); color: #888; }
+  .sw .st.no { color: var(--sr); border-color: rgba(248,113,113,0.5); background: rgba(248,113,113,0.12); font-weight: 700; letter-spacing: 0.08em; }
+  .sw.no { background: rgba(248,113,113,0.08); border-color: rgba(248,113,113,0.35); }
+  .gl { font: 700 8px/1 var(--dm); letter-spacing: 0.18em; color: #666; text-transform: uppercase; margin: 12px 0 2px; }
+  .addp { margin-top: 10px; border: 1.5px dashed #6b5a17; border-radius: 12px; padding: 14px; text-align: center; font: 400 13px/1 var(--an); letter-spacing: 0.1em; color: var(--y); }
+  .prm { margin-top: 10px; background: linear-gradient(135deg, #3B0F09, #1a0806); border: 1px solid #6b2a1d; border-radius: 12px; padding: 12px; position: relative; }
+  .prm b { font: 400 17px/1 var(--an); letter-spacing: 0.04em; display: block; }
+  .prm span { font: 500 11px/1.35 var(--dm); color: #f3c9a0; display: block; margin-top: 5px; }
+  .prm em { position: absolute; right: 12px; top: 12px; font-style: normal; background: var(--y); color: #000; border-radius: 999px; padding: 5px 9px; font: 700 9px/1 var(--dm); letter-spacing: 0.1em; }
+  .sheet { position: absolute; left: 0; right: 0; bottom: 0; top: 160px; background: #121212; border-top: 1px solid #2a2a2a; border-radius: 18px 18px 0 0; padding: 18px 14px; box-shadow: 0 -20px 60px rgba(0,0,0,0.7); z-index: 25; }
+  .sheet h3 { font: 400 20px/1 var(--an); letter-spacing: 0.04em; text-transform: uppercase; margin-bottom: 4px; }
+  .veil { position: absolute; inset: 0; background: rgba(0,0,0,0.65); z-index: 24; }
+  .sheet .f { margin-top: 12px; }
+  .opt2 { display: flex; gap: 6px; margin-top: 6px; }
+  .opt2 span { flex: 1; border: 1px solid #2c2c2c; border-radius: 9px; padding: 9px 4px; text-align: center; font: 600 10px/1.2 var(--dm); color: #bbb; background: #0d0d0d; }
+  .opt2 span.on { border-color: var(--y); color: var(--y); background: #1b1707; }
+  .days { display: flex; gap: 5px; margin-top: 6px; }
+  .days span { flex: 1; height: 34px; border-radius: 8px; border: 1px solid #2c2c2c; display: grid; place-items: center; font: 400 13px/1 var(--an); color: #aaa; background: #0d0d0d; }
+  .days span.on { background: var(--y); color: #000; border-color: var(--y); }
+  .sbtn { margin-top: 16px; height: 46px; border-radius: 999px; background: var(--y); color: #000; display: grid; place-items: center; font: 400 15px/1 var(--an); letter-spacing: 0.1em; }
+
+  #s5 { background: radial-gradient(110% 70% at 50% 62%, #2E2608 0%, #14110A 50%, #0A0A0A 100%); }
+  #s5 .t { position: absolute; left: 60px; right: 60px; top: 210px; font-size: 118px; }
+  #s5 .ph { left: 220px; top: 540px; width: 640px; height: 1340px; }
+  #s5 .ph .screen, #s5 .ph2 .screen { background: #0A0A0A; }
+  #s5 .step { position: absolute; left: 60px; right: 60px; bottom: 70px; height: 120px; z-index: 30; }
+  .stepc { position: absolute; left: 0; right: 0; margin: 0 auto; width: fit-content; display: flex; align-items: center; gap: 22px; background: #fff; color: #000; border-radius: 999px; padding: 22px 40px 22px 22px; font: 400 50px/1 var(--an); text-transform: uppercase; letter-spacing: 0.02em; box-shadow: 0 24px 60px rgba(0,0,0,0.55); visibility: hidden; white-space: nowrap; }
+  .stepc i { width: 76px; height: 76px; border-radius: 50%; background: var(--y); color: #000; display: grid; place-items: center; font: 400 42px/1 var(--an); font-style: normal; }
+  #s5 .ph2 { left: 220px; top: 540px; width: 640px; height: 1340px; }
+  #s5 .zap { position: absolute; left: 0; right: 0; top: 220px; text-align: center; font-size: 120px; visibility: hidden; }
+  .pb { height: 0; overflow: hidden; }
+  .pb .in2 { margin: 10px 12px 0; border-radius: 16px; background: radial-gradient(120% 120% at 30% 20%, #8E1D12, #3A0D08); padding: 14px; display: flex; gap: 12px; align-items: center; border: 1px solid #a8322a; }
+  .pb .bx { width: 84px; height: 84px; flex: none; border-radius: 14px; background: var(--y); color: #000; display: grid; place-items: center; text-align: center; font: 400 30px/0.9 var(--an); box-shadow: 0 8px 22px rgba(240,200,50,0.4); }
+  .pb .bx small { display: block; font: 400 8.5px/1 var(--an); letter-spacing: 0.08em; margin-top: 3px; }
+  .pb b { font: 400 22px/1 var(--an); display: block; }
+  .pb span { font: 600 11px/1.35 var(--dm); color: var(--y2); display: block; margin-top: 5px; }
+  .xr.no { color: #777; } .xr.no em { color: var(--sr); font-weight: 700; }
+
+  /* ---------- S6 números ---------- */
+  #s6 { background: radial-gradient(90% 50% at 50% 30%, #2A2008 0%, #110E07 45%, #0A0A0A 100%); }
+  #s6 .t { position: absolute; left: 60px; right: 40px; top: 210px; font-size: 140px; }
+  #s6 .cam { position: absolute; left: 0; top: 0; width: 1080px; height: 4200px; }
+  #s6 .topfade { position: absolute; left: 0; right: 0; top: 0; height: 300px; background: linear-gradient(#0A0A0A 55%, rgba(10,10,10,0)); z-index: 9; visibility: hidden; }
+  .dc { position: absolute; left: 60px; width: 960px; background: linear-gradient(180deg, #181818, #111); border: 2px solid #272727; border-radius: 40px; padding: 44px 48px; box-shadow: 0 40px 90px rgba(0,0,0,0.6); }
+  .dc h5 { font: 400 46px/1 var(--an); letter-spacing: 0.03em; text-transform: uppercase; }
+  .dc .ds { font: 400 27px/1.3 var(--dm); color: var(--mut); margin-top: 10px; }
+  .kp .lbl { font: 700 26px/1 var(--dm); letter-spacing: 0.16em; text-transform: uppercase; color: var(--mut); }
+  .kp .big { font: 400 170px/1 var(--an); color: var(--y); margin-top: 18px; font-variant-numeric: tabular-nums; }
+  .kp .up { display: inline-block; margin-top: 14px; font: 700 28px/1 var(--dm); color: #062a14; background: var(--green); padding: 10px 16px; border-radius: 999px; }
+  .kp .row2 { display: flex; gap: 24px; margin-top: 34px; }
+  .kp .row2 > div { flex: 1; background: #0B0B0B; border: 2px solid #262626; border-radius: 26px; padding: 26px 28px; }
+  .kp .row2 .v { font: 400 84px/1 var(--an); color: #fff; margin-top: 12px; font-variant-numeric: tabular-nums; }
+  .bars { position: relative; height: 330px; margin-top: 50px; display: flex; align-items: flex-end; gap: 22px; }
+  .bars .bw { flex: 1; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; position: relative; }
+  .bars .b { width: 100%; border-radius: 14px 14px 5px 5px; background: linear-gradient(180deg, #8C7420, #5E4D15); transform-origin: 50% 100%; }
+  .bars .b.hi { background: linear-gradient(180deg, var(--y2), var(--y)); }
+  .bars .b.off { background: repeating-linear-gradient(45deg, #222 0 8px, #1a1a1a 8px 16px); }
+  .bars .d { position: absolute; bottom: -46px; font: 400 28px/1 var(--an); color: var(--mut); letter-spacing: 0.04em; }
+  .bars .cl { position: absolute; bottom: 30px; font: 600 17px/1 var(--dm); color: #666; letter-spacing: 0.08em; text-transform: uppercase; }
+  .tip { position: absolute; background: var(--cream); color: #000; border-radius: 16px; padding: 14px 20px; font: 600 26px/1.2 var(--dm); white-space: nowrap; box-shadow: 0 16px 40px rgba(0,0,0,0.5); }
+  .tip b { font: 400 44px/1 var(--an); display: block; margin-top: 4px; font-weight: 400; }
+  .hrs { display: flex; gap: 14px; margin-top: 76px; align-items: center; }
+  .hrs .hl { font: 700 24px/1 var(--dm); letter-spacing: 0.14em; color: var(--mut); text-transform: uppercase; width: 190px; }
+  .hrs .hb { flex: 1; display: flex; gap: 10px; align-items: flex-end; height: 90px; }
+  .hrs .hb div { flex: 1; background: #3a3214; border-radius: 8px 8px 3px 3px; position: relative; transform-origin: 50% 100%; }
+  .hrs .hb div.hi { background: var(--y); }
+  .hrs .hb div span { position: absolute; bottom: -34px; left: 0; right: 0; text-align: center; font: 400 22px/1 var(--an); color: var(--mut); }
+  .hrs .pk { font: 400 70px/1 var(--an); color: var(--y); margin-left: 10px; }
+  .rk { display: flex; align-items: center; gap: 24px; margin-top: 24px; }
+  .rk img { width: 96px; height: 96px; border-radius: 20px; object-fit: cover; flex: none; }
+  .rk .x { flex: 1; }
+  .rk .nm { display: flex; justify-content: space-between; font: 400 36px/1 var(--an); letter-spacing: 0.02em; text-transform: uppercase; }
+  .rk .nm span { color: var(--mut); font: 500 28px/1 var(--dm); font-variant-numeric: tabular-nums; }
+  .rk .tr { height: 16px; border-radius: 8px; background: #262626; margin-top: 14px; overflow: hidden; }
+  .rk .tr i { display: block; height: 100%; border-radius: 8px; background: linear-gradient(90deg, #C9A227, var(--y2)); transform-origin: 0 50%; }
+  .split { height: 70px; border-radius: 18px; overflow: hidden; display: flex; margin-top: 30px; }
+  .split i { display: flex; align-items: center; justify-content: center; height: 100%; transform-origin: 0 50%; font: 400 30px/1 var(--an); font-style: normal; letter-spacing: 0.04em; }
+  .chn { display: flex; align-items: center; gap: 20px; margin-top: 22px; }
+  .chn .lb { width: 230px; font: 600 32px/1 var(--dm); display: flex; align-items: center; gap: 14px; }
+  .chn .lb i { width: 22px; height: 22px; border-radius: 6px; }
+  .chn .br { flex: 1; height: 44px; border-radius: 12px; background: #1d1d1d; overflow: hidden; }
+  .chn .br i { display: block; height: 100%; border-radius: 12px; transform-origin: 0 50%; }
+  .chn .pc { width: 100px; text-align: right; font: 400 42px/1 var(--an); }
+  .ins { margin-top: 30px; background: #1b1707; border: 2px solid #5a4a12; border-radius: 22px; padding: 22px 26px; font: 600 31px/1.3 var(--dm); color: var(--y2); }
+  .two { position: absolute; left: 60px; width: 960px; display: flex; gap: 24px; }
+  .two .dc { position: relative; left: 0; flex: 1; width: auto; padding: 40px 34px; }
+  .donut { width: 280px; height: 280px; margin: 30px auto 0; position: relative; }
+  .donut svg { width: 280px; height: 280px; transform: rotate(-90deg); }
+  .donut .c { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; font: 400 66px/1 var(--an); }
+  .donut .c small { display: block; font: 400 20px/1 var(--dm); color: var(--mut); margin-top: 6px; }
+  .lg { margin-top: 24px; font: 500 24px/1.9 var(--dm); }
+  .lg i { display: inline-block; width: 18px; height: 18px; border-radius: 5px; margin-right: 10px; vertical-align: -2px; }
+  .lg span { float: right; color: var(--mut); font-variant-numeric: tabular-nums; }
+  .big2 { font: 400 120px/1 var(--an); color: var(--y); margin-top: 26px; }
+  .note6 { position: absolute; right: 40px; bottom: 34px; font: 400 22px/1 var(--dm); color: rgba(255,255,255,0.4); z-index: 10; }
+
+  /* ---------- S7 / S8 ---------- */
+  #s7 { background: var(--y); }
+  #s7 .row { position: absolute; left: 80px; right: 60px; display: flex; gap: 34px; align-items: flex-start; }
+  #s7 .ck { width: 120px; height: 120px; border-radius: 50%; background: #000; flex: none; display: grid; place-items: center; margin-top: 10px; }
+  #s7 .ck svg { width: 70px; height: 70px; stroke: var(--y); stroke-width: 3.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  #s7 .tx { font-size: 128px; color: #000; }
+  #s7 .tx .o { color: #8E1D12; }
+  #s8 { background: radial-gradient(90% 55% at 50% 42%, #3A0E08 0%, #160807 50%, #0A0A0A 100%); }
+  #s8 .rays { left: 50%; top: 760px; margin: -1300px 0 0 -1300px; opacity: 0.7; }
+  #s8 .t { position: absolute; left: 40px; right: 40px; top: 360px; font-size: 170px; text-align: center; }
+  #s8 .sub { position: absolute; left: 90px; right: 90px; top: 900px; text-align: center; font: 500 46px/1.35 var(--dm); color: #bbb; }
+  #s8 .cta { position: absolute; left: 0; right: 0; margin: 0 auto; width: fit-content; top: 1170px; display: flex; align-items: center; gap: 24px; background: var(--wa); color: #fff; border-radius: 999px; padding: 40px 70px 40px 50px; font: 400 66px/1 var(--an); letter-spacing: 0.05em; text-transform: uppercase; white-space: nowrap; box-shadow: 0 30px 70px rgba(37,211,102,0.4); }
+  #s8 .cta svg { width: 76px; height: 76px; fill: #fff; }
+  #s8 .rings i { position: absolute; border-radius: 999px; border: 5px solid var(--wa); visibility: hidden; }
+  #s8 .case { position: absolute; left: 0; right: 0; bottom: 130px; display: flex; align-items: center; justify-content: center; gap: 20px; font: 600 30px/1 var(--dm); color: #999; letter-spacing: 0.04em; }
+  #s8 .case img { height: 86px; }
+</style>
+</head>
+<body>
+<div id="stage">
+
+  <!-- S1 · Gancho -->
+  <section class="scene" id="s1">
+    <div class="unread">Mensajes sin leer <b id="unreadN">0</b></div>
+    <div class="chatwrap"><div class="chat" id="chat"></div></div>
+    <div class="dim" id="s1dim"></div>
+    <div class="big title" id="s1big"><div class="ln">¿Viernes 21 hs</div><div class="ln">y vos pasando</div><div class="ln y">la carta por</div><div class="ln y">WhatsApp?</div></div>
+  </section>
+
+  <!-- S2 · Marca -->
+  <section class="scene" id="s2">
+    <div class="rays" id="s2rays"></div>
+    <img class="chars" id="s2chars" src="img/logo_chars.png" alt="" />
+    <div class="word" id="s2word"><div class="a"><span class="mask"><span class="piece" id="w1">MR. WHITE</span></span></div><div class="b"><span class="mask"><span class="piece" id="w2">BURGERS</span></span></div></div>
+    <div class="city eyebrow" id="s2city">Smash burgers · La Plata</div>
+    <div class="pillars" id="pillars">
+      <div class="pill"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 11h16a8 8 0 0 0-16 0z"/><path d="M3 14h18"/><path d="M5 17h14a2 2 0 0 1-2 3H7a2 2 0 0 1-2-3z"/></svg></div><div><h4>Menú online</h4><p>Toda tu carta, con fotos y precios</p></div></div>
+      <div class="pill"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg></div><div><h4>Panel de control</h4><p>Precios, promos y stock desde el celu</p></div></div>
+      <div class="pill"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><div><h4>Tus números</h4><p>Cada pedido y cada peso, anotados</p></div></div>
+    </div>
+  </section>
+
+  <!-- S3 · Menú -->
+  <section class="scene" id="s3">
+    <div class="belt" id="belt"><div class="row" id="rowA" style="top:0"></div><div class="row" id="rowB" style="top:560px"></div></div>
+    <div class="chap" id="s3chap">01 · Tu menú online</div>
+    <div class="t1 title" id="s3t1"><div class="ln">Toda tu carta,</div><div class="ln">en un solo</div><div class="ln y">lugar</div></div>
+    <div class="chips" id="chips"></div>
+    <div class="count" id="count"><div class="n" id="countN">0</div><div class="l">precios</div><div class="s">6 burgers en 3 tamaños,<br>extras y bebidas</div></div>
+    <div class="t2 title" id="s3t2"><div class="ln">Tus clientes</div><div class="ln">ven todo,</div><div class="ln y">sin preguntarte</div></div>
+    <div class="phone ph" id="s3ph"><div class="screen"><img class="shot" id="s3shot" src="../shots/mrwhite-full.png" alt="" /><div class="island"></div></div><div class="glare"></div></div>
+    <div class="callout" id="c1" style="left:40px;top:820px"><i>✓</i>Fotos reales de cada burger</div>
+    <div class="callout" id="c2" style="right:40px;top:1060px"><i>✓</i>Simple, doble o triple</div>
+    <div class="callout" id="c3" style="left:40px;top:1300px"><i>✓</i>Extras: cheddar, bacon…</div>
+    <div class="callout" id="c4" style="right:40px;top:1540px"><i>✓</i>Bebidas y envío por zona</div>
+  </section>
+
+  <!-- S4 · Pedido -->
+  <section class="scene" id="s4">
+    <div class="t title" id="s4t"><div class="ln">Piden solos,</div><div class="ln y">te llega listo</div></div>
+    <div class="sub" id="s4sub">directo a <b>tu WhatsApp</b></div>
+    <div class="camw" id="cam4"><div class="phone ph" id="s4ph"><div class="screen" style="background:#0A0A0A">
+      <div class="z scr" id="scrA">
+        <div class="nav"><img src="img/logo_chars.png" alt="" /><div class="w">MR. WHITE</div><svg viewBox="0 0 24 24"><path d="M6 7h12l-1 13H7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></div>
+        <div class="pcard" id="pc">
+          <img class="im" id="pcim" src="img/oklahoma_negro.webp" alt="" style="object-position:50% 40%" />
+          <div class="tag">★ LA MÁS PEDIDA</div>
+          <div class="bd">
+            <h3>Oklahoma White</h3>
+            <div class="ds">Pan de papa, medallón de carne, cheddar, cebolla smash, bacon y salsa Big White.</div>
+            <div class="pp">🍟 CON PAPAS INCLUIDAS</div>
+            <div class="seg" id="seg"><div class="kn" id="kn"></div><span>SIMPLE</span><span class="on" id="sgD">DOBLE</span><span id="sgT">TRIPLE</span></div>
+            <div class="xt"><div class="hd2" id="xtH"><div class="pl">+</div><div><b>SUMÁ EXTRAS</b><small>Medallón · Cheddar · Bacon</small></div><div class="cv">⌄</div></div>
+              <div class="xpand" id="xpand">
+                <div class="xr"><span>Medallón 110 gr<em>+$1.600</em></span><span class="qs"><i>−</i>0<i>+</i></span></div>
+                <div class="xr"><span>Cheddar · 2 fetas<em>+$1.000</em></span><span class="qs"><i>−</i>0<i>+</i></span></div>
+                <div class="xr"><span>Bacon<em>+$800</em></span><span class="qs"><i>−</i><span id="bq">0</span><i id="bPlus">+</i></span></div>
+              </div>
+            </div>
+            <div class="prr"><span>PRECIO</span><b id="price">$15.000</b></div>
+            <div class="act"><div class="qq"><i>−</i>1<i>+</i></div><div class="ag" id="agBtn">🛍 AGREGAR</div></div>
+          </div>
+        </div>
+        <div class="fab" id="fab"><svg viewBox="0 0 24 24"><path d="M6 7h12l-1 13H7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><span class="badge" id="badge">2</span></div>
+        <img class="fly" id="fly" src="img/oklahoma_negro.webp" alt="" />
+      </div>
+      <div class="z co" id="scrB">
+        <h3>Tu pedido</h3>
+        <div class="it"><img src="img/oklahoma_negro.webp" alt="" /><div>1x Oklahoma White (Triple)<small>↳ Extras: Bacon</small></div><b>$17.300</b></div>
+        <div class="it"><img src="img/curri_white_negro.webp" alt="" /><div>1x Curri White (Doble)</div><b>$15.000</b></div>
+        <div class="it"><img src="img/bebidas/coca-cola-1-5l.webp" alt="" /><div>1x Coca-Cola 1,5 L</div><b>$5.000</b></div>
+        <div class="lbl">¿Envío o retiro?</div>
+        <div class="zn"><i style="background:#888"></i><div>Retiro en el local<small>Listo en 15 min</small></div><b>Gratis</b></div>
+        <div class="zn" id="zn1"><i style="background:#4ADE80"></i><div>Zona 1<small>Hasta 1,5 km del local</small></div><b>$2.000</b></div>
+        <div class="zn"><i style="background:#F0C832"></i><div>Zona 2<small>Hasta 3 km del local</small></div><b>$3.000</b></div>
+        <div class="tot"><span>Total</span><b id="tot">$37.300</b></div>
+        <div class="wab" id="wab"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9 0-1.4.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.2.2.2.7-.1 1.2z"/></svg>Pedir por WhatsApp</div>
+      </div>
+      <div class="z wa" id="scrC">
+        <div class="wh"><span style="font-size:22px;margin-right:2px">‹</span><img src="img/logo_chars.png" alt="" /><div><b>Mr. White Burgers</b><span>en línea</span></div></div>
+        <div class="msg" id="wmsg">Hola! Quiero hacer un pedido:
+
+• 1x OKLAHOMA WHITE (Triple) — $17.300
+   ↳ Extras: Bacon
+• 1x CURRI WHITE (Doble) — $15.000
+• 1x Coca-Cola 1,5 L — $5.000
+
+Envío Zona 1: $2.000
+<b>Total: $39.300</b><div class="tm">21:14 <span class="tk" id="ticks">✓✓</span></div></div>
+        <div class="rep" id="wrep" style="top:322px">¡Dale! En 35 min lo tenés 🍔🔥<div class="tm">21:15</div></div>
+      </div>
+      <div class="island"></div></div><div class="glare"></div></div></div>
+    <div class="callout" id="c5" style="left:50px;top:1430px"><i>✓</i>Con envío y total calculados</div>
+    <div class="callout yy" id="c6" style="right:40px;top:1580px"><i>☾</i>¿Cerrado? Queda para cuando abras</div>
+  </section>
+
+  <!-- S5 · Panel -->
+  <section class="scene" id="s5">
+    <div class="chap" id="s5chap">02 · Tu panel</div>
+    <div class="t title" id="s5t"><div class="ln">Vos manejás</div><div class="ln y">todo desde el celu</div></div>
+    <div class="camw" id="cam5">
+      <div class="phone ph" id="s5ph"><div class="screen">
+        <div class="z pn" id="pnA">
+          <div class="ph1"><div class="brand">Mr. White<b>Panel</b></div><div class="rt">Ver sitio →<span>SALIR</span></div></div>
+          <div class="note">✦ Los cambios se ven en la web en segundos</div>
+          <div class="tabs" id="tabs"><span id="tbHoy">HOY</span><span id="tbPro">PROMOS</span><span id="tbMen" class="on">MENÚ</span><span>ENVÍOS</span><span>NÚMEROS</span></div>
+          <div class="pv" id="vMen">
+            <div class="cardp"><h4>Burgers</h4><div class="hint">Tocá una burger para cambiarle el precio a cada tamaño.</div>
+              <div id="mrows"></div>
+            </div>
+          </div>
+          <div class="pv" id="vHoy">
+            <div class="cardp"><h4>Sin stock</h4><div class="hint">Lo que marques aparece como “sin stock” en la web y no se puede pedir.</div>
+              <div class="gl">Burgers</div><div id="swB"></div>
+              <div class="gl">Extras</div><div id="swX"></div>
+            </div>
+          </div>
+          <div class="pv" id="vPro">
+            <div class="cardp"><h4>Promos</h4><div class="hint">La promo baja el precio solo en el carrito, el día que elijas. Cuando termina el día se apaga sola.</div>
+              <div class="prm" id="prm"><em>ACTIVA</em><b>Promo Lunes</b><span>La 2ª con 20% off en burgers dobles · todos los lunes</span></div>
+              <div class="addp" id="addp">+ AGREGAR PROMO</div>
+            </div>
+          </div>
+          <div class="veil" id="veil"></div>
+          <div class="sheet" id="sheet">
+            <h3>Nueva promo</h3>
+            <div class="f"><label>Nombre</label><div class="in on" id="pName"></div></div>
+            <div class="f"><label>Qué hace</label><div class="opt2"><span class="on">% off en la 2ª</span><span>2x precio fijo</span><span>Envío gratis</span></div></div>
+            <div class="f" style="display:flex;gap:6px"><div class="f" style="margin:0"><label>Descuento</label><div class="in">20 %</div></div><div class="f" style="margin:0;flex:2"><label>En</label><div class="in">Burgers dobles</div></div></div>
+            <div class="f"><label>Qué días</label><div class="days" id="days"><span id="dL">L</span><span>M</span><span>M</span><span>J</span><span>V</span><span>S</span><span>D</span></div></div>
+            <div class="sbtn" id="pSave">GUARDAR PROMO</div>
+          </div>
+          <div class="saved" id="saved"><b>✓</b>TODO GUARDADO</div>
+        </div>
+        <div class="island"></div></div><div class="glare"></div></div>
+      <div class="phone ph2" id="s5ph2"><div class="screen">
+        <div class="z scr" id="web" style="padding-top:44px">
+          <div class="strip"><span>★ SOLO HOY · LA 2ª CON 20% OFF EN BURGERS DOBLES · PEDILA ACÁ, EN EL MENÚ ★ SOLO HOY</span></div>
+          <div class="nav" style="margin-top:10px"><img src="img/logo_chars.png" alt="" /><div class="w">MR. WHITE</div><svg viewBox="0 0 24 24"><path d="M6 7h12l-1 13H7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></div>
+          <div class="pb" id="pb"><div class="in2"><div class="bx">20%<small>OFF EN LA 2ª</small></div><div><b>Promo Lunes</b><span>La 2ª con 20% off en burgers dobles</span></div></div></div>
+          <div class="pcard">
+            <img class="im" src="img/oklahoma_negro.webp" alt="" style="height:210px;object-position:50% 40%" />
+            <div class="bd">
+              <h3>Oklahoma White</h3>
+              <div class="seg"><div class="kn" style="left:calc(3px + (100% - 6px) / 3)"></div><span>SIMPLE</span><span class="on">DOBLE</span><span>TRIPLE</span></div>
+              <div class="xt"><div class="hd2"><div class="pl">+</div><div><b>SUMÁ EXTRAS</b><small>Medallón · Cheddar · Bacon</small></div></div>
+                <div class="xr" style="padding-top:9px"><span>Medallón 110 gr<em>+$1.600</em></span></div>
+                <div class="xr" id="wBacon"><span>Bacon<em id="wBaconE">+$800</em></span></div>
+              </div>
+              <div class="prr"><span>PRECIO</span><b id="wPrice">$15.000</b></div>
+              <div class="act"><div class="qq"><i>−</i>1<i>+</i></div><div class="ag">🛍 AGREGAR</div></div>
+            </div>
+          </div>
+        </div>
+        <div class="island"></div></div><div class="glare"></div></div>
+    </div>
+    <div class="zap title" id="zap"><div class="ln">Se ve en tu web</div><div class="ln y">en segundos ⚡</div></div>
+    <div class="step" id="steps">
+      <div class="stepc" id="st1"><i>1</i>Cambiá precios</div>
+      <div class="stepc" id="st2"><i>2</i>Pausá lo que se agotó</div>
+      <div class="stepc" id="st3"><i>3</i>Armá promos</div>
+    </div>
+  </section>
+
+  <!-- S6 · Números -->
+  <section class="scene" id="s6">
+    <div class="chap" id="s6chap">03 · Tus números</div><div class="topfade" id="topfade"></div>
+    <div class="cam" id="cam">
+      <div class="t title" id="s6t"><div class="ln">Cada pedido</div><div class="ln">y cada peso,</div><div class="ln y">anotados.</div></div>
+      <div class="dc kp" id="d1" style="top:700px">
+        <div class="lbl">Facturado · últimos 30 días</div>
+        <div class="big" id="kV">$0</div>
+        <div class="up">▲ 21% vs. el mes pasado</div>
+        <div class="row2"><div><div class="lbl">Pedidos</div><div class="v" id="kP">0</div></div><div><div class="lbl">Ticket promedio</div><div class="v" id="kT">$0</div></div></div>
+      </div>
+      <div class="dc" id="d2" style="top:1340px">
+        <h5>¿Cuándo piden más?</h5><div class="ds">Pedidos por día de la semana.</div>
+        <div class="bars" id="bars"></div>
+        <div class="hrs"><div class="hl">Hora pico</div><div class="hb" id="hb"></div><div class="pk">21 hs</div></div>
+        <div style="height:30px"></div>
+      </div>
+      <div class="dc" id="d3" style="top:2080px">
+        <h5>Qué se vende</h5><div class="ds">Burgers, por unidades en el mes.</div>
+        <div id="rank"></div>
+        <div class="split" id="sizes"><i id="szS" style="width:27%;background:#5E4D15;color:#fff">SIMPLE 27%</i><i id="szD" style="width:50%;background:var(--y);color:#000">DOBLE 50%</i><i id="szT" style="width:23%;background:#8E1D12;color:#fff">TRIPLE 23%</i></div>
+      </div>
+      <div class="dc" id="d4" style="top:2900px">
+        <h5>De dónde llegan</h5><div class="ds">Qué canal te trae pedidos de verdad.</div>
+        <div id="chans"></div>
+        <div class="ins">📈 Instagram te trae 1 de cada 2 pedidos</div>
+      </div>
+      <div class="two" id="d5" style="top:3560px">
+        <div class="dc"><h5>Cómo lo reciben</h5>
+          <div class="donut"><svg viewBox="0 0 280 280" id="donut"></svg><div class="c">204<small>pedidos</small></div></div>
+          <div class="lg"><div><i style="background:#F0C832"></i>Zona 1<span>40%</span></div><div><i style="background:#9A9A9A"></i>Retiro<span>34%</span></div><div><i style="background:#E0622F"></i>Zona 2<span>14%</span></div><div><i style="background:#8E1D12"></i>Otras<span>12%</span></div></div>
+        </div>
+        <div class="dc"><h5>Extra estrella</h5>
+          <div class="ds">Lo que más suman</div>
+          <div class="big2">Bacon</div>
+          <div class="ds" style="color:#fff;font-weight:600">en 1 de cada 5 burgers</div>
+          <h5 style="margin-top:50px">Mejor día</h5>
+          <div class="big2" style="font-size:96px">$412.900</div>
+          <div class="ds">sábado 22</div>
+        </div>
+      </div>
+    </div>
+    <div class="note6">Datos de ejemplo</div>
+  </section>
+
+  <!-- S7 · Resumen -->
+  <section class="scene" id="s7">
+    <div class="row r1" style="top:400px"><div class="ck"><svg viewBox="0 0 24 24"><path d="M5 12.5 10 17 19 7"/></svg></div><div class="tx title"><div class="ln">Tu carta,</div><div class="ln o">en un lugar.</div></div></div>
+    <div class="row r2" style="top:820px"><div class="ck"><svg viewBox="0 0 24 24"><path d="M5 12.5 10 17 19 7"/></svg></div><div class="tx title"><div class="ln">Tus precios,</div><div class="ln o">al día.</div></div></div>
+    <div class="row r3" style="top:1240px"><div class="ck"><svg viewBox="0 0 24 24"><path d="M5 12.5 10 17 19 7"/></svg></div><div class="tx title"><div class="ln">Tu plata,</div><div class="ln o">a la vista.</div></div></div>
+  </section>
+
+  <!-- S8 · Cierre -->
+  <section class="scene" id="s8">
+    <div class="rays" id="s8rays"></div>
+    <div class="t title" id="s8t"><div class="ln">¿Querés</div><div class="ln">esto para</div><div class="ln y">tu local?</div></div>
+    <div class="sub" id="s8sub">Menú online, panel y estadísticas.<br>Todo listo para vender.</div>
+    <div class="rings"><i></i><i></i></div>
+    <div class="cta" id="cta"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9 0-1.4.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.2.2.2.7-.1 1.2z"/></svg>Escribinos</div>
+    <div class="case" id="case"><img src="img/logo_chars.png" alt="" />Caso real: Mr. White Burgers · La Plata</div>
+  </section>
+
+  <div class="wipe" id="wA"></div>
+  <div class="wipe" id="wB"></div>
+  <div class="wipe" id="wC"></div>
+  <div id="grain"></div>
+</div>
+
+<script src="../lib/gsap.min.js"></script>
+<script src="../lib/engine.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

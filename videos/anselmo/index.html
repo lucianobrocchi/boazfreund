@@ -1,0 +1,988 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<title>Lo de Anselmo — video</title>
+<link rel="stylesheet" href="../lib/base.css" />
+<style>
+  :root {
+    --bg: #F8F5F2; --deep: #EFE9E1; --photo: #E5DAC4; --ink: #262524; --muted: #403D3A;
+    --bordo: #73363A; --bordo2: #8C464B; --orange: #EE8C18; --teal: #003334; --teal2: #0A4142;
+    --p-bg: #0E0A09; --p-panel: #171210; --p-panel2: #1F1917; --p-line: #2E2724; --p-cream: #F4EFE8; --p-muted: #A2938A;
+    --gold: #C9A227; --gold2: #E0BF4A; --green: #3FA96B; --red: #C4553D; --wa: #25D366;
+    --pop: 'Poppins', sans-serif; --osw: 'Oswald', sans-serif; --dm: 'DM Sans', sans-serif;
+  }
+  body { font-family: var(--pop); color: var(--ink); }
+  .title { font-family: var(--pop); font-weight: 800; text-transform: uppercase; letter-spacing: -0.02em; line-height: 0.98; }
+  .eyebrow { font-family: var(--pop); font-weight: 700; letter-spacing: 0.32em; text-transform: uppercase; font-size: 30px; }
+  .chap { position: absolute; left: 60px; top: 120px; padding: 14px 26px 12px; border-radius: 999px; font: 700 28px/1 var(--pop); letter-spacing: 0.18em; text-transform: uppercase; }
+
+  /* ---------- S1 gancho ---------- */
+  #s1 { visibility: visible; background: radial-gradient(120% 80% at 50% 40%, #0B4546 0%, #003334 45%, #001E1F 100%); }
+  #s1 .unread { position: absolute; top: 120px; left: 0; right: 0; margin: 0 auto; width: fit-content; display: flex; align-items: center; gap: 22px; color: #fff; font: 600 40px/1 var(--pop); background: rgba(255,255,255,0.08); border: 2px solid rgba(255,255,255,0.14); padding: 22px 34px 22px 26px; border-radius: 999px; white-space: nowrap; }
+  #s1 .unread b { min-width: 86px; height: 86px; border-radius: 43px; background: var(--wa); display: grid; place-items: center; font: 800 44px/1 var(--pop); color: #04361b; padding: 0 16px; }
+  #s1 .chatwrap { position: absolute; left: 70px; right: 70px; top: 280px; bottom: 120px; overflow: hidden; }
+  #s1 .chat { position: absolute; left: 0; right: 0; top: 0; display: flex; flex-direction: column; gap: 26px; }
+  .bub { align-self: flex-start; max-width: 860px; background: #fff; border-radius: 10px 40px 40px 40px; padding: 20px 34px 18px; box-shadow: 0 12px 30px rgba(0,0,0,0.25); position: relative; transform-origin: 0 50%; }
+  .bub .who { font: 700 30px/1.1 var(--pop); margin-bottom: 6px; }
+  .bub .txt { font: 500 46px/1.25 var(--pop); color: #111; padding-right: 110px; }
+  .bub .hr { position: absolute; right: 26px; bottom: 16px; font: 400 26px/1 var(--pop); color: #8a8a8a; }
+  .bub:nth-child(even) { align-self: flex-end; border-radius: 40px 10px 40px 40px; transform-origin: 100% 50%; }
+  #s1 .dim { position: absolute; inset: 0; background: rgba(0, 20, 21, 0.72); }
+  #s1 .big { position: absolute; left: 60px; right: 60px; top: 560px; color: #fff; font-size: 150px; }
+  #s1 .big .o { color: var(--orange); }
+
+  /* ---------- S2 marca ---------- */
+  #s2 { background: radial-gradient(90% 60% at 50% 35%, #FFFFFF 0%, var(--bg) 55%, var(--deep) 100%); }
+  #s2 .logo { position: absolute; left: 50%; top: 380px; width: 400px; height: 400px; margin-left: -200px; }
+  #s2 .logo .disc { position: absolute; inset: 0; border-radius: 50%; background: #fff; box-shadow: 0 40px 80px rgba(115,54,58,0.25); }
+  #s2 .logo img { position: absolute; left: 50%; top: 52%; width: 300px; transform: translate(-50%, -50%); }
+  #s2 .logo svg { position: absolute; inset: -16px; width: 432px; height: 432px; }
+  #s2 .word { position: absolute; left: 50%; top: 840px; width: 640px; margin-left: -320px; }
+  #s2 .city { position: absolute; top: 1150px; left: 0; right: 0; text-align: center; color: var(--teal); }
+  #s2 .eyebrow.top { position: absolute; top: 250px; left: 0; right: 0; text-align: center; color: var(--bordo); }
+  #s2 .pillars { position: absolute; left: 80px; right: 80px; top: 820px; display: flex; flex-direction: column; gap: 34px; }
+  .pill { display: flex; align-items: center; gap: 34px; background: #fff; border-radius: 40px; padding: 34px 40px; box-shadow: 0 24px 60px rgba(38,37,36,0.12); }
+  .pill .ic { width: 120px; height: 120px; flex: none; border-radius: 34px; display: grid; place-items: center; background: var(--bordo); }
+  .pill .ic svg { width: 64px; height: 64px; stroke: #fff; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  .pill h4 { font: 800 50px/1.05 var(--pop); text-transform: uppercase; letter-spacing: -0.01em; }
+  .pill p { font: 500 34px/1.3 var(--pop); color: var(--muted); margin-top: 6px; }
+
+  /* ---------- S3 catálogo ---------- */
+  #s3 { background: radial-gradient(100% 70% at 50% 75%, #FFFFFF 0%, var(--bg) 50%, var(--deep) 100%); }
+  #s3 .chap { background: var(--bordo); color: #fff; }
+  #s3 .t1 { position: absolute; left: 60px; right: 40px; top: 230px; font-size: 108px; color: var(--ink); }
+  #s3 .t1 .b { color: var(--bordo); }
+  #s3 .wallbox { position: absolute; left: 0; right: 0; top: 560px; height: 1600px; perspective: 2200px; -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 260px); }
+  #s3 .wall { position: absolute; left: 50%; top: 40px; width: 1160px; margin-left: -580px; display: flex; gap: 26px; transform: rotateX(26deg) rotateZ(-13deg) scale(1.08); transform-origin: 50% 30%; }
+  #s3 .col { width: 272px; display: flex; flex-direction: column; gap: 26px; }
+  .pc { width: 272px; background: #fff; border-radius: 22px; overflow: hidden; box-shadow: 0 20px 44px rgba(38,37,36,0.18); }
+  .pc img { width: 272px; height: 272px; object-fit: cover; background: #111; }
+  .pc .nm { font: 700 25px/1.15 var(--pop); text-transform: uppercase; padding: 16px 18px 0; height: 62px; overflow: hidden; }
+  .pc .pr { font: 800 34px/1 var(--pop); color: var(--bordo); padding: 8px 18px 20px; }
+  #s3 .fade { position: absolute; left: 0; right: 0; top: 600px; height: 260px; background: linear-gradient(var(--deep), rgba(239,233,225,0)); }
+  #s3 .count { position: absolute; left: 50%; top: 1080px; width: 640px; margin-left: -320px; background: #fff; border-radius: 48px; padding: 40px 40px 44px; text-align: center; box-shadow: 0 50px 120px rgba(38,37,36,0.35); }
+  #s3 .count .n { font: 900 210px/0.9 var(--pop); color: var(--bordo); letter-spacing: -0.04em; font-variant-numeric: tabular-nums; }
+  #s3 .count .l { font: 800 58px/1 var(--pop); text-transform: uppercase; margin-top: 8px; }
+  #s3 .count .s { font: 500 31px/1 var(--pop); color: var(--muted); margin-top: 16px; }
+  #s3 .chips { position: absolute; inset: 0; }
+  .chip { position: absolute; padding: 18px 30px 16px; border-radius: 999px; font: 700 32px/1 var(--pop); text-transform: uppercase; letter-spacing: 0.02em; white-space: nowrap; box-shadow: 0 16px 36px rgba(38,37,36,0.22); background: #fff; color: var(--ink); }
+  .chip.b { background: var(--bordo); color: #fff; } .chip.o { background: var(--orange); color: var(--ink); } .chip.t { background: var(--teal); color: #fff; }
+  #s3 .t2 { position: absolute; left: 60px; right: 60px; top: 230px; font-size: 104px; }
+  #s3 .t2 .b { color: var(--bordo); }
+  #s3 .ph { left: 220px; top: 590px; width: 640px; height: 1340px; }
+  #s3 .ph .shot { position: absolute; left: 0; top: 0; width: 604px; }
+  .callout { position: absolute; display: flex; align-items: center; gap: 18px; background: #fff; border-radius: 999px; padding: 18px 32px 18px 18px; font: 700 34px/1 var(--pop); box-shadow: 0 20px 50px rgba(38,37,36,0.25); white-space: nowrap; z-index: 20; }
+  .callout i { width: 58px; height: 58px; border-radius: 50%; background: var(--bordo); display: grid; place-items: center; font-style: normal; color: #fff; font-size: 34px; }
+
+  /* ---------- tienda (pantalla del teléfono a 390px) ---------- */
+  .z { position: absolute; left: 0; top: 0; width: 390px; height: 842px; zoom: 1.5487; overflow: hidden; }
+  .st { background: var(--bg); font-family: var(--pop); }
+  .st .hd { height: 92px; padding: 44px 16px 0; display: flex; align-items: center; justify-content: space-between; background: rgba(248,245,242,0.96); border-bottom: 1px solid rgba(38,37,36,0.1); }
+  .st .hd img { height: 36px; margin-top: -4px; }
+  .st .hd .ib { display: flex; gap: 8px; }
+  .st .hd .sq { width: 38px; height: 38px; border: 1px solid rgba(38,37,36,0.16); border-radius: 10px; display: grid; place-items: center; position: relative; background: #fff; }
+  .st .hd .sq svg { width: 18px; height: 18px; stroke: var(--ink); fill: none; stroke-width: 2; }
+  .st .hd .badge { position: absolute; right: -7px; top: -7px; min-width: 21px; height: 21px; border-radius: 11px; background: var(--bordo); color: #fff; font: 700 11px/21px var(--pop); text-align: center; padding: 0 5px; }
+  .st .cats { display: flex; gap: 6px; padding: 12px 16px; }
+  .st .cats span { font: 600 10px/1 var(--pop); letter-spacing: 0.08em; text-transform: uppercase; padding: 9px 12px; border-radius: 6px; border: 1px solid rgba(38,37,36,0.15); background: #fff; }
+  .st .cats span.on { background: var(--ink); color: #fff; border-color: var(--ink); }
+  .st .h2 { font: 800 21px/1 var(--pop); text-transform: uppercase; padding: 6px 16px 10px; }
+  .st .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding: 0 16px; }
+  .card { background: #fff; border-radius: 10px; overflow: hidden; border: 1px solid rgba(38,37,36,0.08); position: relative; }
+  .card .im { width: 100%; aspect-ratio: 1; object-fit: cover; background: #111; }
+  .card .ct { font: 600 7.5px/1.3 var(--pop); letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); padding: 8px 10px 0; }
+  .card .nm { font: 600 11.5px/1.2 var(--pop); text-transform: uppercase; padding: 3px 10px 0; height: 30px; }
+  .card .pr { font: 800 15px/1 var(--pop); color: var(--bordo); padding: 6px 10px 0; }
+  .card .pr small { font: 600 7px/1 var(--pop); color: var(--muted); letter-spacing: 0.08em; margin-left: 3px; }
+  .card .pt { font: 400 8.5px/1.3 var(--pop); color: var(--muted); padding: 3px 10px 0; }
+  .card .ad { margin: 8px 10px 10px; height: 30px; border-radius: 7px; background: var(--bordo); color: #fff; font: 600 10px/30px var(--pop); letter-spacing: 0.1em; text-align: center; position: relative; overflow: hidden; }
+  .card .ad .stp { position: absolute; inset: 0; display: flex; justify-content: space-between; padding: 0 10px; background: var(--ink); font-size: 14px; visibility: hidden; }
+  .st .bar { position: absolute; left: 12px; right: 12px; bottom: 26px; height: 54px; border-radius: 14px; background: var(--bordo); color: #fff; display: flex; align-items: center; justify-content: space-between; padding: 0 18px; font: 700 12px/1 var(--pop); letter-spacing: 0.08em; box-shadow: 0 10px 24px rgba(115,54,58,0.4); }
+  .st .bar b { font: 800 17px/1 var(--pop); letter-spacing: 0; }
+  .fly { position: absolute; width: 64px; height: 64px; border-radius: 12px; object-fit: cover; z-index: 40; box-shadow: 0 8px 20px rgba(0,0,0,0.3); visibility: hidden; }
+
+  .co { background: var(--bg); font-family: var(--pop); padding: 54px 16px 0; }
+  .co h3 { font: 800 22px/1 var(--pop); text-transform: uppercase; margin-bottom: 14px; }
+  .co .it { display: flex; gap: 10px; align-items: center; background: #fff; border-radius: 10px; padding: 8px; margin-bottom: 8px; border: 1px solid rgba(38,37,36,0.08); }
+  .co .it img { width: 44px; height: 44px; border-radius: 7px; object-fit: cover; }
+  .co .it div { flex: 1; font: 600 10.5px/1.25 var(--pop); text-transform: uppercase; }
+  .co .it b { font: 800 13px/1 var(--pop); color: var(--bordo); }
+  .co .opt { display: flex; gap: 8px; margin: 12px 0 6px; }
+  .co .opt span { flex: 1; border: 1.5px solid rgba(38,37,36,0.15); border-radius: 10px; padding: 10px 8px; font: 600 10.5px/1.2 var(--pop); text-align: center; background: #fff; }
+  .co .opt span.on { border-color: var(--bordo); color: var(--bordo); background: #fbf3f3; }
+  .co .lbl { font: 700 8.5px/1 var(--pop); letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); margin-top: 12px; }
+  .co .tot { display: flex; justify-content: space-between; align-items: baseline; margin-top: 16px; padding-top: 12px; border-top: 1px dashed rgba(38,37,36,0.2); font: 700 13px/1 var(--pop); text-transform: uppercase; }
+  .co .tot b { font: 800 24px/1 var(--pop); color: var(--bordo); }
+  .co .wab { margin-top: 16px; height: 52px; border-radius: 14px; background: var(--wa); color: #fff; display: flex; align-items: center; justify-content: center; gap: 8px; font: 700 12.5px/1 var(--pop); letter-spacing: 0.06em; text-transform: uppercase; }
+  .co .wab svg { width: 20px; height: 20px; fill: #fff; }
+
+  .wa { background: #ECE5DD; font-family: -apple-system, 'Inter', sans-serif; }
+  .wa .wh { height: 98px; background: #075E54; padding: 48px 14px 0; display: flex; align-items: center; gap: 10px; color: #fff; }
+  .wa .wh img { width: 38px; height: 38px; border-radius: 50%; background: #fff; padding: 2px; }
+  .wa .wh b { font: 600 15px/1.1 'Inter', sans-serif; display: block; }
+  .wa .wh span { font: 400 11px/1.2 'Inter', sans-serif; opacity: 0.85; }
+  .wa .msg { position: absolute; right: 10px; top: 120px; width: 300px; background: #DCF8C6; border-radius: 10px 2px 10px 10px; padding: 9px 11px 20px; font: 400 12px/1.42 'Inter', sans-serif; color: #111; box-shadow: 0 1px 1px rgba(0,0,0,0.12); transform-origin: 100% 0; }
+  .wa .msg b { font-weight: 700; }
+  .wa .msg .tm { position: absolute; right: 8px; bottom: 5px; font-size: 9.5px; color: #667; display: flex; gap: 3px; align-items: center; }
+  .wa .msg .tk { color: #999; font-weight: 700; letter-spacing: -3px; }
+  .wa .rep { position: absolute; left: 10px; width: 230px; background: #fff; border-radius: 2px 10px 10px 10px; padding: 9px 11px 20px; font: 400 12px/1.42 'Inter', sans-serif; color: #111; box-shadow: 0 1px 1px rgba(0,0,0,0.12); transform-origin: 0 0; }
+  .wa .rep .tm { position: absolute; right: 8px; bottom: 5px; font-size: 9.5px; color: #667; }
+
+  #s4 { background: radial-gradient(100% 70% at 50% 60%, #fff 0%, var(--deep) 70%); }
+  #s4 .t { position: absolute; left: 60px; right: 60px; top: 130px; font-size: 104px; }
+  #s4 .t .b { color: var(--bordo); }
+  #s4 .sub { position: absolute; left: 60px; top: 360px; font: 500 46px/1.2 var(--pop); color: var(--muted); }
+  #s4 .sub b { color: var(--wa); filter: saturate(1.1) brightness(0.82); }
+  #s4 .ph { left: 220px; top: 470px; width: 640px; height: 1340px; }
+  .mp { position: absolute; display: flex; align-items: center; gap: 18px; background: #009EE3; color: #fff; border-radius: 999px; padding: 20px 34px 20px 22px; font: 700 34px/1 var(--pop); box-shadow: 0 20px 50px rgba(0,158,227,0.4); white-space: nowrap; z-index: 20; }
+  .mp i { width: 58px; height: 58px; border-radius: 50%; background: #fff; color: #009EE3; display: grid; place-items: center; font-style: normal; font: 900 30px/1 var(--pop); }
+
+  /* ---------- panel (pantalla del teléfono a 390px) ---------- */
+  .pn { background: var(--p-bg); color: var(--p-cream); font-family: var(--dm); font-size: 15px; }
+  .pn .ph1 { padding: 50px 14px 10px; display: flex; align-items: center; gap: 9px; font: 500 13.5px/1 var(--osw); letter-spacing: 0.12em; text-transform: uppercase; border-bottom: 1px solid var(--p-line); }
+  .pn .ph1 img { width: 30px; height: 30px; border-radius: 50%; background: #fff; padding: 2px; }
+  .pn .ph1 .sp { flex: 1; }
+  .pn .gh { border: 1px solid var(--p-line); border-radius: 7px; padding: 6px 10px; font: 500 10.5px/1 var(--osw); letter-spacing: 0.08em; }
+  .pn .tabs { display: flex; gap: 2px; padding: 0 10px; border-bottom: 1px solid var(--p-line); white-space: nowrap; }
+  .pn .tabs span { padding: 11px 9px; font: 400 11.5px/1 var(--osw); letter-spacing: 0.1em; text-transform: uppercase; color: var(--p-muted); border-bottom: 2px solid transparent; }
+  .pn .tabs span.on { color: var(--gold); border-bottom-color: var(--gold); }
+  .pn .mn { padding: 16px 12px; }
+  .pn h2 { font: 500 17px/1 var(--osw); letter-spacing: 0.08em; text-transform: uppercase; }
+  .pn .sub2 { color: var(--p-muted); font-size: 12px; margin: 4px 0 12px; }
+  .pn .tb { display: flex; gap: 7px; margin-bottom: 12px; }
+  .pn .inp { flex: 1; background: var(--p-panel2); border: 1px solid var(--p-line); border-radius: 7px; padding: 9px 11px; font-size: 12.5px; color: var(--p-muted); }
+  .pn .btn { background: var(--gold); color: #1a1207; border-radius: 7px; padding: 9px 11px; font: 600 10.5px/1.2 var(--osw); letter-spacing: 0.07em; text-transform: uppercase; white-space: nowrap; }
+  .pn .btn.g { background: transparent; color: var(--p-cream); border: 1px solid var(--p-line); }
+  .prow { display: flex; align-items: center; gap: 10px; background: var(--p-panel); border: 1px solid var(--p-line); border-radius: 10px; padding: 8px 10px; margin-bottom: 7px; position: relative; }
+  .prow img { width: 48px; height: 48px; border-radius: 7px; object-fit: cover; flex: none; background: var(--p-panel2); }
+  .prow .nfo { flex: 1; min-width: 0; }
+  .prow .nm { font-weight: 600; font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .prow .mt { font-size: 10.5px; color: var(--p-muted); display: flex; gap: 6px; align-items: center; margin-top: 2px; }
+  .chipx { font-size: 8.5px; letter-spacing: 0.06em; text-transform: uppercase; padding: 1px 5px; border-radius: 3px; border: 1px solid var(--p-line); color: var(--p-muted); }
+  .chipx.ok { color: var(--green); border-color: var(--green); } .chipx.lo { color: var(--gold); border-color: var(--gold); } .chipx.no { color: var(--red); border-color: var(--red); }
+  .prow .pr { font: 500 14px/1 var(--osw); color: var(--gold); text-align: right; }
+  .prow .pr small { display: block; font: 400 9.5px/1.3 var(--dm); color: var(--p-muted); margin-top: 3px; }
+  .prow .ed { border: 1px solid var(--p-line); border-radius: 6px; padding: 6px 8px; font: 500 9.5px/1 var(--osw); letter-spacing: 0.08em; text-transform: uppercase; }
+  .prow .flash { position: absolute; inset: -2px; border-radius: 11px; border: 2px solid var(--gold); visibility: hidden; }
+  .sheet { position: absolute; left: 0; right: 0; bottom: 0; top: 150px; background: var(--p-panel); border-top: 1px solid var(--p-line); border-radius: 18px 18px 0 0; padding: 18px 16px; box-shadow: 0 -20px 60px rgba(0,0,0,0.6); }
+  .veil { position: absolute; inset: 0; background: rgba(0,0,0,0.65); }
+  .sheet h3 { font: 500 15px/1 var(--osw); letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 14px; }
+  .lab { font: 400 9.5px/1 var(--osw); letter-spacing: 0.12em; text-transform: uppercase; color: var(--p-muted); margin: 12px 0 5px; }
+  .fld { background: var(--p-panel2); border: 1px solid var(--p-line); border-radius: 7px; padding: 9px 11px; font-size: 14px; color: var(--p-cream); height: 38px; position: relative; }
+  .fld.on { border-color: var(--gold); box-shadow: 0 0 0 3px rgba(201,162,39,0.18); }
+  .imgbox { display: flex; gap: 12px; align-items: center; }
+  .imgbox .pv { width: 118px; height: 118px; border-radius: 10px; overflow: hidden; position: relative; background: var(--p-panel2); border: 1px solid var(--p-line); flex: none; }
+  .imgbox .pv img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .imgbox .pv .fl { position: absolute; inset: 0; background: #fff; visibility: hidden; }
+  .seg { display: flex; background: var(--p-panel2); border: 1px solid var(--p-line); border-radius: 8px; padding: 3px; position: relative; }
+  .seg span { flex: 1; text-align: center; font: 500 9.5px/30px var(--osw); letter-spacing: 0.07em; text-transform: uppercase; color: var(--p-muted); position: relative; z-index: 2; }
+  .seg .knob { position: absolute; top: 3px; bottom: 3px; left: 3px; width: calc((100% - 6px) / 3); border-radius: 6px; background: var(--green); z-index: 1; }
+  .toast { position: absolute; left: 0; right: 0; margin: 0 auto; width: fit-content; bottom: 40px; background: var(--p-cream); color: #1a1207; border-radius: 10px; padding: 11px 16px; font: 600 12px/1.2 var(--dm); white-space: nowrap; box-shadow: 0 10px 30px rgba(0,0,0,0.5); visibility: hidden; z-index: 30; }
+  .toast b { color: var(--green); }
+  .adj .r { display: flex; align-items: center; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid var(--p-line); font-size: 12px; }
+  .adj .r s { color: var(--p-muted); font-size: 11px; margin-right: 6px; }
+  .adj .r b { font: 500 13.5px/1 var(--osw); color: var(--gold); display: inline-block; min-width: 64px; text-align: right; }
+
+  #s5 { background: radial-gradient(110% 70% at 50% 60%, #0B4546 0%, #003334 50%, #001718 100%); }
+  #s5 .chap { background: var(--gold); color: #1a1207; z-index: 10; }
+  #s5 .t { position: absolute; left: 60px; right: 60px; top: 230px; font-size: 104px; color: #fff; }
+  #s5 .t .g { color: var(--gold2); }
+  #s5 .ph { left: 220px; top: 520px; width: 640px; height: 1340px; }
+  #s5 .step { position: absolute; left: 60px; right: 60px; bottom: 70px; height: 120px; z-index: 30; }
+  .stepc { position: absolute; left: 0; right: 0; margin: 0 auto; width: fit-content; top: 0; display: flex; align-items: center; gap: 22px; background: #fff; color: var(--ink); border-radius: 999px; padding: 18px 40px 18px 18px; font: 800 44px/1 var(--pop); text-transform: uppercase; white-space: nowrap; box-shadow: 0 20px 60px rgba(0,0,0,0.45); visibility: hidden; }
+  .stepc i { width: 84px; height: 84px; border-radius: 50%; background: var(--gold); color: #1a1207; font: 900 44px/84px var(--pop); text-align: center; font-style: normal; }
+  #s5 .ph2 { left: 220px; top: 520px; width: 640px; height: 1340px; }
+  #s5 .zap { position: absolute; left: 0; right: 0; top: 230px; text-align: center; color: #fff; font-size: 100px; visibility: hidden; }
+  #s5 .zap .g { color: var(--gold2); }
+  #s5 .zring { position: absolute; border: 6px solid var(--gold2); border-radius: 22px; visibility: hidden; z-index: 30; }
+
+  /* ---------- S6 números ---------- */
+  #s6 { background: radial-gradient(90% 50% at 50% 30%, #2A1F15 0%, #120D0B 45%, #0A0706 100%); color: var(--p-cream); }
+  #s6 .chap { background: var(--gold); color: #1a1207; z-index: 10; }
+  #s6 .t { position: absolute; left: 60px; right: 40px; top: 230px; font-size: 108px; color: #fff; }
+  #s6 .t .g { color: var(--gold2); }
+  #s6 .cam { position: absolute; left: 0; top: 0; width: 1080px; height: 4000px; }
+  .dc { position: absolute; left: 60px; width: 960px; background: linear-gradient(180deg, #1D1714, #15100E); border: 2px solid #2E2724; border-radius: 40px; padding: 44px 48px; box-shadow: 0 40px 90px rgba(0,0,0,0.5); }
+  .dc h5 { font: 500 34px/1 var(--osw); letter-spacing: 0.1em; text-transform: uppercase; color: var(--p-cream); }
+  .dc .ds { font: 400 26px/1.3 var(--dm); color: var(--p-muted); margin-top: 8px; }
+  .kp .lbl { font: 500 28px/1 var(--osw); letter-spacing: 0.14em; text-transform: uppercase; color: var(--p-muted); }
+  .kp .big { font: 600 150px/1 var(--osw); color: var(--gold2); margin-top: 18px; font-variant-numeric: tabular-nums; letter-spacing: -0.01em; }
+  .kp .up { display: inline-block; margin-top: 14px; font: 700 28px/1 var(--dm); color: #0f2a1a; background: var(--green); padding: 10px 16px; border-radius: 999px; }
+  .kp .row2 { display: flex; gap: 24px; margin-top: 34px; }
+  .kp .row2 > div { flex: 1; background: #0E0A09; border: 2px solid #2E2724; border-radius: 26px; padding: 26px 28px; }
+  .kp .row2 .v { font: 600 74px/1 var(--osw); color: var(--p-cream); margin-top: 12px; font-variant-numeric: tabular-nums; }
+  .bars { position: relative; height: 330px; margin-top: 40px; display: flex; align-items: flex-end; gap: 14px; }
+  .bars .bw { flex: 1; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; position: relative; }
+  .bars .b { width: 100%; border-radius: 10px 10px 4px 4px; background: linear-gradient(180deg, #8C7420, #5E4D15); transform-origin: 50% 100%; }
+  .bars .b.hi { background: linear-gradient(180deg, var(--gold2), var(--gold)); }
+  .bars .d { position: absolute; bottom: -40px; font: 400 22px/1 var(--osw); color: var(--p-muted); letter-spacing: 0.04em; }
+  .tip { position: absolute; background: var(--p-cream); color: #1a1207; border-radius: 16px; padding: 14px 20px; font: 600 26px/1.2 var(--dm); white-space: nowrap; box-shadow: 0 16px 40px rgba(0,0,0,0.5); }
+  .tip b { font: 600 40px/1 var(--osw); display: block; margin-top: 4px; }
+  .rk { display: flex; align-items: center; gap: 24px; margin-top: 26px; }
+  .rk img { width: 92px; height: 92px; border-radius: 18px; object-fit: cover; flex: none; }
+  .rk .x { flex: 1; }
+  .rk .nm { display: flex; justify-content: space-between; font: 600 32px/1 var(--dm); }
+  .rk .nm span { color: var(--p-muted); font-weight: 500; font-variant-numeric: tabular-nums; }
+  .rk .tr { height: 16px; border-radius: 8px; background: #2E2724; margin-top: 14px; overflow: hidden; }
+  .rk .tr i { display: block; height: 100%; border-radius: 8px; background: linear-gradient(90deg, var(--gold), var(--gold2)); transform-origin: 0 50%; }
+  .two { position: absolute; left: 60px; width: 960px; display: flex; gap: 24px; }
+  .two .dc { position: relative; left: 0; flex: 1; width: auto; padding: 40px 36px; }
+  .donut { width: 280px; height: 280px; margin: 30px auto 0; position: relative; }
+  .donut svg { width: 280px; height: 280px; transform: rotate(-90deg); }
+  .donut .c { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; font: 600 54px/1 var(--osw); }
+  .donut .c small { display: block; font: 400 20px/1 var(--dm); color: var(--p-muted); margin-top: 6px; }
+  #s6 .topfade { position: absolute; left: 0; right: 0; top: 0; height: 300px; background: linear-gradient(#0A0706 55%, rgba(10,7,6,0)); z-index: 9; visibility: hidden; }
+  .camw { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 0 0; }
+  .lg { margin-top: 24px; font: 500 24px/1.9 var(--dm); }
+  .lg i { display: inline-block; width: 18px; height: 18px; border-radius: 5px; margin-right: 10px; vertical-align: -2px; }
+  .lg span { float: right; color: var(--p-muted); font-variant-numeric: tabular-nums; }
+  .split { height: 64px; border-radius: 16px; overflow: hidden; display: flex; margin-top: 36px; }
+  .split i { display: block; height: 100%; transform-origin: 0 50%; }
+  .srch .q { display: flex; align-items: center; justify-content: space-between; background: #0E0A09; border: 2px solid #2E2724; border-radius: 22px; padding: 22px 28px; margin-top: 18px; font: 600 36px/1 var(--dm); }
+  .srch .q span { font: 500 28px/1 var(--dm); color: var(--red); background: rgba(196,85,61,0.14); padding: 10px 16px; border-radius: 999px; }
+  .srch.dc { border-color: var(--gold); }
+  .note6 { position: absolute; right: 40px; bottom: 34px; font: 400 22px/1 var(--dm); color: rgba(244,239,232,0.45); z-index: 10; }
+
+  /* ---------- S7 / S8 ---------- */
+  #s7 { background: var(--bordo); }
+  #s7 .row { position: absolute; left: 80px; right: 60px; display: flex; gap: 34px; align-items: flex-start; }
+  #s7 .ck { width: 120px; height: 120px; border-radius: 50%; background: var(--orange); flex: none; display: grid; place-items: center; margin-top: 8px; }
+  #s7 .ck svg { width: 70px; height: 70px; stroke: var(--ink); stroke-width: 3.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  #s7 .tx { font-size: 104px; color: #fff; }
+  #s7 .tx .o { color: #FFC27A; }
+  #s8 { background: radial-gradient(90% 60% at 50% 40%, #fff 0%, var(--bg) 55%, var(--deep) 100%); }
+  #s8 .t { position: absolute; left: 40px; right: 40px; top: 400px; font-size: 128px; text-align: center; }
+  #s8 .t .b { color: var(--bordo); }
+  #s8 .sub { position: absolute; left: 90px; right: 90px; top: 830px; text-align: center; font: 500 46px/1.35 var(--pop); color: var(--muted); }
+  #s8 .cta { position: absolute; left: 0; right: 0; margin: 0 auto; width: fit-content; top: 1120px; display: flex; align-items: center; gap: 24px; background: var(--wa); color: #fff; border-radius: 999px; padding: 40px 66px 40px 48px; font: 800 54px/1 var(--pop); text-transform: uppercase; white-space: nowrap; box-shadow: 0 30px 70px rgba(37,211,102,0.45); }
+  #s8 .cta svg { width: 72px; height: 72px; fill: #fff; }
+  #s8 .rings i { position: absolute; border-radius: 999px; border: 5px solid var(--wa); visibility: hidden; }
+  #s8 .case { position: absolute; left: 0; right: 0; bottom: 120px; display: flex; align-items: center; justify-content: center; gap: 20px; font: 600 30px/1 var(--pop); color: var(--muted); letter-spacing: 0.04em; }
+  #s8 .case img { width: 72px; height: 72px; border-radius: 50%; background: #fff; padding: 4px; box-shadow: 0 6px 16px rgba(0,0,0,0.12); }
+</style>
+</head>
+<body>
+<div id="stage">
+
+  <!-- S1 · Gancho -->
+  <section class="scene" id="s1">
+    <div class="unread"><span>Mensajes sin leer</span><b id="unreadN">0</b></div>
+    <div class="chatwrap"><div class="chat" id="chat"></div></div>
+    <div class="dim" id="s1dim"></div>
+    <div class="big title" id="s1big">
+      <div class="ln">¿Todo el día</div>
+      <div class="ln">pasando</div>
+      <div class="ln o">precios por</div>
+      <div class="ln o">WhatsApp?</div>
+    </div>
+  </section>
+
+  <!-- S2 · Marca -->
+  <section class="scene" id="s2">
+    <div class="eyebrow top" id="s2eb">Mirá cómo lo resolvió</div>
+    <div class="logo" id="s2logo">
+      <div class="disc"></div>
+      <svg viewBox="0 0 432 432"><circle id="s2ring" cx="216" cy="216" r="208" fill="none" stroke="#73363A" stroke-width="10" stroke-linecap="round" stroke-dasharray="1307" stroke-dashoffset="1307" transform="rotate(-90 216 216)"/></svg>
+      <img src="img/anselmo-icono.png" alt="" />
+    </div>
+    <img class="word" id="s2word" src="img/anselmo-nombre-bordo.png" alt="" />
+    <div class="eyebrow city" id="s2city">La Plata · City Bell</div>
+    <div class="pillars" id="s2p">
+      <div class="pill"><div class="ic"><svg viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></div><div><h4>Tienda online</h4><p>con todos sus productos</p></div></div>
+      <div class="pill"><div class="ic" style="background:var(--teal)"><svg viewBox="0 0 24 24"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></svg></div><div><h4>Panel de control</h4><p>para cambiar todo, cuando quiera</p></div></div>
+      <div class="pill"><div class="ic" style="background:var(--orange)"><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 16v-4M12 16V8M17 16v-7"/></svg></div><div><h4>Ventas y números</h4><p>para saber cuánta plata entra</p></div></div>
+    </div>
+  </section>
+
+  <!-- S3 · Catálogo -->
+  <section class="scene" id="s3">
+    <div class="wallbox" id="wallbox"><div class="wall" id="wall"></div></div>
+    
+    <div class="chap" id="s3chap">01 · Tu tienda online</div>
+    <div class="t1 title" id="s3t1">
+      <div class="ln">Todos tus</div>
+      <div class="ln">productos,</div>
+      <div class="ln b">en un solo lugar</div>
+    </div>
+    <div class="chips" id="chips"></div>
+    <div class="count" id="count">
+      <div class="n" id="countN">0</div>
+      <div class="l">productos</div>
+      <div class="s">en 12 categorías, con foto y precio</div>
+    </div>
+    <div class="t2 title" id="s3t2">
+      <div class="ln">Tus clientes</div>
+      <div class="ln">ven todo,</div>
+      <div class="ln b">sin preguntarte</div>
+    </div>
+    <div class="phone ph" id="s3ph"><div class="screen"><img class="shot" id="s3shot" src="../shots/anselmo-tienda-full.png" alt="" /><div class="island"></div></div><div class="glare"></div></div>
+    <div class="callout" id="c1" style="left:40px;top:760px"><i>✓</i>Foto de cada producto</div>
+    <div class="callout" id="c2" style="right:40px;top:1000px"><i>✓</i>Precio efectivo y tarjeta</div>
+    <div class="callout" id="c3" style="left:40px;top:1240px"><i>✓</i>Buscador y categorías</div>
+    <div class="callout" id="c4" style="right:40px;top:1480px"><i>✓</i>Envío o retiro en el local</div>
+  </section>
+
+  <!-- S4 · Pedido -->
+  <section class="scene" id="s4">
+    <div class="t title" id="s4t"><div class="ln">Arman el</div><div class="ln b">pedido solos</div></div>
+    <div class="sub" id="s4sub">y te llega <b>listo por WhatsApp</b></div>
+    <div class="camw" id="cam4"><div class="phone ph" id="s4ph"><div class="screen">
+      <div class="z st" id="scrA">
+        <div class="hd"><img src="img/anselmo-nombre-bordo.png" alt="" /><div class="ib">
+          <div class="sq"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></div>
+          <div class="sq" id="cartBtn"><svg viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></svg><span class="badge" id="badge">0</span></div>
+        </div></div>
+        <div class="cats"><span>Todos</span><span class="on">Ofertas</span><span>Cervezas</span><span>Aperitivos</span></div>
+        <div class="h2">Lo más pedido</div>
+        <div class="grid">
+          <div class="card" id="k1"><img class="im" src="img/p/promo-branca.webp" alt="" /><div class="ct">Ofertas</div><div class="nm">Promo Fernet Branca</div><div class="pr">$42.000<small>EFECTIVO</small></div><div class="pt">$50.500 con pago electrónico</div><div class="ad">+ AGREGAR<div class="stp"><span>−</span><span>1</span><span>+</span></div></div></div>
+          <div class="card" id="k2"><img class="im" src="img/p/heineken-x6-473ml.webp" alt="" /><div class="ct">Cervezas</div><div class="nm">Heineken x6 473ml</div><div class="pr">$21.000<small>EFECTIVO</small></div><div class="pt">$25.000 con pago electrónico</div><div class="ad">+ AGREGAR<div class="stp"><span>−</span><span>1</span><span>+</span></div></div></div>
+          <div class="card" id="k3"><img class="im" src="img/p/jack-daniels-tennessee-1l.webp" alt="" /><div class="ct">Whiskies y licores</div><div class="nm">Jack Daniels Tennessee 1L</div><div class="pr">$55.000<small>EFECTIVO</small></div><div class="pt">$66.000 con pago electrónico</div><div class="ad">+ AGREGAR</div></div>
+          <div class="card" id="k4"><img class="im" src="img/p/hielo-bolsa.webp" alt="" /><div class="ct">Sin alcohol</div><div class="nm">Hielo bolsa</div><div class="pr">$5.000<small>EFECTIVO</small></div><div class="pt">$6.000 con pago electrónico</div><div class="ad">+ AGREGAR<div class="stp"><span>−</span><span>1</span><span>+</span></div></div></div>
+        </div>
+        <div class="bar" id="cbar"><span>VER MI PEDIDO · <span id="cbarN">1</span></span><b id="cbarT">$42.000</b></div>
+        <img class="fly" id="fly1" src="img/p/promo-branca.webp" alt="" />
+        <img class="fly" id="fly2" src="img/p/heineken-x6-473ml.webp" alt="" />
+        <img class="fly" id="fly3" src="img/p/hielo-bolsa.webp" alt="" />
+      </div>
+      <div class="z co" id="scrB">
+        <h3>Tu pedido</h3>
+        <div class="it"><img src="img/p/promo-branca.webp" alt="" /><div>1× Promo Fernet Branca</div><b>$42.000</b></div>
+        <div class="it"><img src="img/p/heineken-x6-473ml.webp" alt="" /><div>1× Heineken x6 473ml</div><b>$21.000</b></div>
+        <div class="it"><img src="img/p/hielo-bolsa.webp" alt="" /><div>1× Hielo bolsa</div><b>$5.000</b></div>
+        <div class="lbl">¿Cómo lo recibís?</div>
+        <div class="opt"><span class="on">🛵 Envío a domicilio</span><span>🏪 Retiro en local</span></div>
+        <div class="lbl">¿Cómo pagás?</div>
+        <div class="opt"><span class="on">Efectivo</span><span>Transferencia</span><span>Mercado Pago</span></div>
+        <div class="tot"><span>Total</span><b>$68.000</b></div>
+        <div class="wab" id="wab"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9 0-1.4.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.2.2.2.7-.1 1.2z"/></svg>Enviar pedido por WhatsApp</div>
+      </div>
+      <div class="z wa" id="scrC">
+        <div class="wh"><span style="font-size:22px;margin-right:2px">‹</span><img src="img/anselmo-icono.png" alt="" /><div><b>Lo de Anselmo</b><span>en línea</span></div></div>
+        <div class="msg" id="wmsg">¡Hola! Quiero hacer este pedido <b>(ref. K7F2QM)</b>:<br>• 1× Promo Fernet Branca — $42.000<br>• 1× Heineken x6 473ml — $21.000<br>• 1× Hielo bolsa — $5.000<br><b>Total: $68.000</b><br>🛵 Envío a domicilio<br>💵 Pago: efectivo<div class="tm">21:47 <span class="tk" id="ticks">✓✓</span></div></div>
+        <div class="rep" id="wrep" style="top:330px">¡Recibido! Ya te lo preparamos 🙌<div class="tm">21:48</div></div>
+      </div>
+      <div class="island"></div></div><div class="glare"></div></div></div>
+    <div class="callout" id="c5" style="left:50px;top:1450px"><i>✓</i>Con total y código</div>
+    <div class="mp" id="mp" style="right:50px;top:1600px"><i>$</i>o pagan con Mercado Pago</div>
+  </section>
+
+  <!-- S5 · Panel -->
+  <section class="scene" id="s5">
+    <div class="chap" id="s5chap">02 · Tu panel</div>
+    <div class="t title" id="s5t"><div class="ln">Vos cambiás</div><div class="ln g">lo que quieras</div></div>
+    <div class="zap title" id="zap"><div class="ln">Se ve en tu web</div><div class="ln g">al instante ⚡</div></div>
+    <div class="camw" id="cam5"><div class="phone ph" id="s5ph"><div class="screen">
+      <div class="z pn" id="adm">
+        <div class="ph1"><img src="img/anselmo-icono.png" alt="" /> Panel <span class="sp"></span><span class="gh">Ver tienda</span></div>
+        <div class="tabs"><span class="on">Catálogo</span><span>Ventas</span><span>Portada</span><span>Qué se mueve</span></div>
+        <div class="mn">
+          <h2>Catálogo</h2>
+          <div class="sub2">Los cambios se ven en la tienda apenas guardás.</div>
+          <div class="tb"><div class="inp">Buscar producto…</div><div class="btn g" id="adjBtn">Ajuste de precios</div><div class="btn">+ Nuevo</div></div>
+          <div id="plist"></div>
+        </div>
+        <div class="veil" id="veil1"></div>
+        <div class="sheet" id="sheet1">
+          <h3>Editar producto</h3>
+          <div class="imgbox"><div class="pv"><img id="pvA" src="img/sin-foto.png" alt="" /><img id="pvB" src="img/p/fernet-1882.webp" alt="" /><div class="fl" id="pvFl"></div></div>
+            <div><div class="btn" id="upBtn" style="display:inline-block">Subir foto</div><div style="color:var(--p-muted);font-size:10.5px;margin-top:8px;line-height:1.35">Cuadrada y con el<br>producto centrado</div></div></div>
+          <div class="lab">Nombre</div><div class="fld">Fernet 1882</div>
+          <div class="lab">Precio en efectivo</div><div class="fld" id="fPrice"><span id="fPriceT">9.000</span></div>
+          <div class="lab">Precio con tarjeta</div>
+          <div style="display:flex;gap:7px"><div class="fld" style="flex:1" id="fCard"><span id="fCardT">11.000</span></div><div class="btn g" id="pctBtn" style="line-height:20px">+20%</div></div>
+          <div class="lab">Stock</div>
+          <div class="seg" id="seg"><div class="knob" id="knob"></div><span>Disponible</span><span>Últimas</span><span>Agotado</span></div>
+          <div class="btn" id="saveBtn" style="margin-top:18px;text-align:center;padding:12px">Guardar</div>
+        </div>
+        <div class="veil" id="veil2"></div>
+        <div class="sheet adj" id="sheet2" style="top:110px">
+          <h3>Ajuste de precios</h3>
+          <div style="display:flex;gap:8px"><div style="flex:2"><div class="lab" style="margin-top:0">Categoría</div><div class="fld">Vinos ▾</div></div><div style="flex:1"><div class="lab" style="margin-top:0">Porcentaje</div><div class="fld" id="pctF"><span id="pctT"></span></div></div></div>
+          <div class="btn g" id="prevBtn" style="margin:12px 0 6px;text-align:center">Previsualizar</div>
+          <div id="adjList"></div>
+          <div class="btn" id="applyBtn" style="margin-top:12px;text-align:center;padding:12px">Aplicar a 47 productos</div>
+        </div>
+        <div class="toast" id="toast1"><b>✓</b> Guardado · ya está en la tienda</div>
+        <div class="toast" id="toast2" style="bottom:auto;top:600px"><b>✓</b> 47 productos actualizados</div>
+      </div>
+      <div class="island"></div></div><div class="glare"></div></div></div>
+    <div class="phone ph2" id="s5ph2"><div class="screen">
+      <div class="z st">
+        <div class="hd"><img src="img/anselmo-nombre-bordo.png" alt="" /><div class="ib"><div class="sq"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></div><div class="sq"><svg viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></svg></div></div></div>
+        <div class="cats"><span>Todos</span><span>Ofertas</span><span class="on">Aperitivos</span><span>Vinos</span></div>
+        <div class="h2">Aperitivos</div>
+        <div class="grid">
+          <div class="card" id="liveCard"><div style="position:relative"><img class="im" id="liveA" src="img/sin-foto.png" alt="" /><img class="im" id="liveB" src="img/p/fernet-1882.webp" alt="" style="position:absolute;inset:0" /></div><div class="ct">Aperitivos</div><div class="nm">Fernet 1882</div><div class="pr"><span id="livePrice">$9.000</span><small>EFECTIVO</small></div><div class="pt" id="livePt">$11.000 con pago electrónico</div><div class="ad">+ AGREGAR</div></div>
+          <div class="card"><img class="im" src="img/p/branca-750ml.webp" alt="" /><div class="ct">Aperitivos</div><div class="nm">Fernet Branca 750ml</div><div class="pr">$21.000<small>EFECTIVO</small></div><div class="pt">$25.000 con pago electrónico</div><div class="ad">+ AGREGAR</div></div>
+          <div class="card"><img class="im" src="img/p/jagermeister-700ml.webp" alt="" /><div class="ct">Aperitivos</div><div class="nm">Jagermeister 700ml</div><div class="pr">$40.000<small>EFECTIVO</small></div><div class="pt">$48.000 con pago electrónico</div><div class="ad">+ AGREGAR</div></div>
+          <div class="card"><img class="im" src="img/p/cynar.webp" alt="" /><div class="ct">Aperitivos</div><div class="nm">Cynar</div><div class="pr">$12.000<small>EFECTIVO</small></div><div class="pt">$14.500 con pago electrónico</div><div class="ad">+ AGREGAR</div></div>
+        </div>
+      </div>
+      <div class="island"></div></div><div class="glare"></div></div>
+    <div class="zring" id="zring"></div>
+    <div class="step" id="steps">
+      <div class="stepc" id="st1"><i>1</i>Cambiá la foto</div>
+      <div class="stepc" id="st2"><i>2</i>Cambiá el precio</div>
+      <div class="stepc" id="st3"><i>3</i>Manejá el stock</div>
+      <div class="stepc" id="st4"><i>4</i>Aumentá todo de una</div>
+    </div>
+  </section>
+
+  <!-- S6 · Números -->
+  <section class="scene" id="s6">
+    <div class="chap" id="s6chap">03 · Tus números</div><div class="topfade" id="topfade"></div>
+    <div class="cam" id="cam">
+      <div class="t title" id="s6t"><div class="ln">Sabés cuánto</div><div class="ln">vendiste.</div><div class="ln g">Al peso.</div></div>
+      <div class="dc kp" id="d1" style="top:640px">
+        <div class="lbl">Vendido · últimos 30 días</div>
+        <div class="big" id="kV">$0</div>
+        <div class="up">▲ 18% vs. el mes pasado</div>
+        <div class="row2"><div><div class="lbl">Pedidos</div><div class="v" id="kP">0</div></div><div><div class="lbl">Ticket promedio</div><div class="v" id="kT">$0</div></div></div>
+      </div>
+      <div class="dc" id="d2" style="top:1225px">
+        <h5>Por día</h5><div class="ds">Tocá un día y ves cada pedido.</div>
+        <div class="bars" id="bars"></div>
+        <div style="height:40px"></div>
+      </div>
+      <div class="dc" id="d3" style="top:1850px">
+        <h5>Más vendidos</h5><div class="ds">Unidades en el mes.</div>
+        <div id="rank"></div>
+      </div>
+      <div class="two" id="d4" style="top:2650px">
+        <div class="dc"><h5>Cómo pagan</h5>
+          <div class="donut"><svg viewBox="0 0 280 280" id="donut"></svg><div class="c" id="donutC">148<small>pedidos</small></div></div>
+          <div class="lg"><div><i style="background:#E0BF4A"></i>Efectivo<span>44%</span></div><div><i style="background:#3FA96B"></i>Transferencia<span>35%</span></div><div><i style="background:#3D7FC4"></i>Tarjeta / MP<span>21%</span></div></div>
+        </div>
+        <div class="dc"><h5>Por sucursal</h5>
+          <div class="ds">Vendido en el mes</div>
+          <div class="split"><i id="spA" style="width:62%;background:linear-gradient(90deg,#C9A227,#E0BF4A)"></i><i id="spB" style="width:38%;background:#73363A"></i></div>
+          <div class="lg" style="margin-top:30px"><div><i style="background:#E0BF4A"></i>La Plata<span>62%</span></div><div><i style="background:#73363A"></i>City Bell<span>38%</span></div></div>
+          <h5 style="margin-top:40px">Hora pico</h5>
+          <div style="font:600 96px/1 var(--osw);color:var(--gold2);margin-top:14px">22 hs</div>
+          <div class="ds">viernes y sábados</div>
+        </div>
+      </div>
+      <div class="dc srch" id="d5" style="top:3300px">
+        <h5>👀 Buscaron y no encontraron</h5><div class="ds">Es plata que se está yendo: cargalo y vendelo.</div>
+        <div class="q">gancia <span>14 búsquedas</span></div>
+        <div class="q">campari <span>9 búsquedas</span></div>
+      </div>
+    </div>
+    <div class="note6">Datos de ejemplo</div>
+  </section>
+
+  <!-- S7 · Resumen -->
+  <section class="scene" id="s7">
+    <div class="row r1" style="top:420px"><div class="ck"><svg viewBox="0 0 24 24"><path d="M5 12.5 10 17 19 7"/></svg></div><div class="tx title"><div class="ln">Tus productos,</div><div class="ln o">ordenados.</div></div></div>
+    <div class="row r2" style="top:820px"><div class="ck"><svg viewBox="0 0 24 24"><path d="M5 12.5 10 17 19 7"/></svg></div><div class="tx title"><div class="ln">Tus precios,</div><div class="ln o">al día.</div></div></div>
+    <div class="row r3" style="top:1220px"><div class="ck"><svg viewBox="0 0 24 24"><path d="M5 12.5 10 17 19 7"/></svg></div><div class="tx title"><div class="ln">Tus ventas,</div><div class="ln o">a la vista.</div></div></div>
+  </section>
+
+  <!-- S8 · Cierre -->
+  <section class="scene" id="s8">
+    <div class="t title" id="s8t"><div class="ln">¿Querés</div><div class="ln">esto para</div><div class="ln b">tu negocio?</div></div>
+    <div class="sub" id="s8sub">Tienda online, panel y estadísticas.<br>Todo listo para vender.</div>
+    <div class="rings"><i></i><i></i></div>
+    <div class="cta" id="cta"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9 0-1.4.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.2.2.2.7-.1 1.2z"/></svg>Escribinos</div>
+    <div class="case" id="case"><img src="img/anselmo-icono.png" alt="" />Caso real: Lo de Anselmo · La Plata</div>
+  </section>
+
+  <div class="wipe" id="wA" style="background:#73363A"></div>
+  <div class="wipe" id="wB" style="background:#EE8C18"></div>
+  <div class="wipe" id="wC" style="background:#F8F5F2"></div>
+  <div id="grain"></div>
+</div>
+
+<script src="../lib/gsap.min.js"></script>
+<script src="../lib/engine.js"></script>
+<script>
+const { tl, $, $$ } = V;
+V.duration = 63;
+V.build(() => {
+const EXPO = 'expo.out', BACK = 'back.out(1.6)';
+
+/* ---------- utilidades de escena ---------- */
+function show(sel, a, b) {
+  tl.set(sel, { autoAlpha: 1 }, a);
+  if (b != null) tl.set(sel, { autoAlpha: 0 }, b);
+}
+function lines(sel, t, opts = {}) {
+  const ls = $$(sel + ' .ln');
+  ls.forEach((l) => { if (!l.querySelector('.mask')) { const m = document.createElement('span'); m.className = 'mask'; const p = document.createElement('span'); p.className = 'piece'; p.innerHTML = l.innerHTML; l.innerHTML = ''; m.appendChild(p); l.appendChild(m); } });
+  const ps = $$(sel + ' .ln .piece');
+  tl.fromTo(ps, { yPercent: 135, rotate: opts.rot ?? 4 }, { yPercent: 0, rotate: 0, duration: opts.dur || 0.9, ease: EXPO, stagger: opts.stagger ?? 0.09 }, t);
+  if (opts.out != null) tl.to(ps, { yPercent: -110, duration: 0.5, ease: 'power3.in', stagger: 0.05 }, opts.out);
+  V.cue(t, opts.sfx || 'whoosh', 0.7);
+  return ps;
+}
+/* Cortina diagonal de tres colores. Devuelve el instante en que tapa todo. */
+function wipe(t, colors, from, to) {
+  const ids = ['#wA', '#wB', '#wC'];
+  ids.forEach((id, i) => {
+    tl.set(id, { background: colors[i], rotate: -8, autoAlpha: 1 }, t);
+    tl.fromTo(id, { y: 3000 }, { y: -3000, duration: 1.0, ease: 'power3.inOut' }, t + i * 0.08);
+    tl.set(id, { autoAlpha: 0 }, t + i * 0.08 + 1.0);
+  });
+  const cover = t + 0.16 + 0.5;
+  if (from) tl.set(from, { autoAlpha: 0 }, cover);
+  if (to) tl.set(to, { autoAlpha: 1 }, cover);
+  V.cue(t + 0.05, 'swoosh', 0.9);
+  return cover;
+}
+/* Cámara: lleva el punto F (px de escena) al punto T con zoom s. El contenedor tiene origen 0 0. */
+function cam(sel, t, s, F, T, dur = 0.9, ease = 'power3.inOut') {
+  F = F || { x: 540, y: 960 }; T = T || F;
+  tl.to(sel, { scale: s, x: T.x - F.x * s, y: T.y - F.y * s, duration: dur, ease }, t);
+  V.cue(t, 'zoom', 0.35);
+}
+/* Posición (en px del escenario) de un elemento dentro de la pantalla del teléfono */
+function at(el, phoneSel, dx = 0.5, dy = 0.5) {
+  const ph = $(phoneSel);
+  const z = 1.5487;
+  let x = 0, y = 0, n = el;
+  while (n && !n.classList.contains('z')) { x += n.offsetLeft; y += n.offsetTop; n = n.offsetParent; }
+  return { x: ph.offsetLeft + 18 + (x + el.offsetWidth * dx) * z, y: ph.offsetTop + 18 + (y + el.offsetHeight * dy) * z };
+}
+const stage = $('#stage');
+
+/* =========================================================
+   S1 · GANCHO  (0 – 5.0)
+   ========================================================= */
+const MSGS = [
+  ['Martín', '#E36B3C', '¿Tenés Fernet de 1 litro?', '21:02'],
+  ['Sofi', '#3D7FC4', '¿A cuánto está el Jack?', '21:03'],
+  ['Juan Cruz', '#3FA96B', '¿Hacen envío a City Bell?', '21:03'],
+  ['Lu', '#B04BD0', 'Pasame la lista de precios 🙏', '21:05'],
+  ['Nico', '#E3A13C', '¿Hasta qué hora abren?', '21:06'],
+  ['Caro', '#D94B6A', '¿Tenés hielo?', '21:06'],
+  ['Pablo', '#2EA8A0', '¿Aceptan tarjeta?', '21:07'],
+  ['Agus', '#6B6BD9', '¿Precio de la promo? 🍾', '21:08'],
+  ['Fede', '#E36B3C', '¿Tenés Sky de maracuyá?', '21:08'],
+];
+const chat = $('#chat');
+MSGS.forEach(([w, c, txt, h]) => {
+  const b = document.createElement('div');
+  b.className = 'bub';
+  b.innerHTML = `<div class="who" style="color:${c}">${w}</div><div class="txt">${txt}</div><div class="hr">${h}</div>`;
+  chat.appendChild(b);
+});
+show('#s1', 0, null);
+gsap.set(['#s1big', '#s1dim', '#s3t2'], { autoAlpha: 0 });
+const bubs = $$('#chat .bub');
+const times = [0.12, 0.45, 0.75, 1.02, 1.26, 1.47, 1.66, 1.83, 1.98];
+bubs.forEach((b, i) => {
+  const t = times[i];
+  tl.fromTo(b, { scale: 0.5, autoAlpha: 0, y: 40 }, { scale: 1, autoAlpha: 1, y: 0, duration: 0.45, ease: BACK }, t);
+  V.cue(t, 'pop', 0.55 + 0.03 * i);
+});
+// la lista sube a medida que llegan mensajes (alto de burbuja + separación ≈ 170px)
+V.hook((t) => {
+  let n = 0; times.forEach((x) => { if (t >= x) n++; });
+  const prev = times[Math.max(0, n - 1)] || 0;
+  const k = V.ease('power3.out')(V.clamp((t - prev) / 0.4));
+  const vis = 7; // burbujas que entran en pantalla
+  const shift = Math.max(0, n - vis) - (n > vis ? 1 - k : 0);
+  chat.style.transform = `translateY(${-Math.max(0, shift) * 186}px)`;
+});
+V.counter($('#unreadN'), { from: 0, to: 47, start: 0.1, dur: 2.3, ease: 'power1.in' });
+tl.fromTo('.unread', { y: -80, autoAlpha: 0 }, { y: 0, autoAlpha: 1, duration: 0.6, ease: EXPO }, 0);
+tl.fromTo('#s1dim', { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.5 }, 2.25);
+tl.to('.chatwrap', { scale: 0.92, filter: 'blur(8px)', duration: 0.8, ease: 'power2.out' }, 2.25);
+tl.set('#s1big', { autoAlpha: 1 }, 2.3);
+lines('#s1big', 2.32, { stagger: 0.11, sfx: 'impact' });
+tl.fromTo('#s1big', { scale: 1.06 }, { scale: 1, duration: 2.6, ease: 'power2.out' }, 2.32);
+
+/* =========================================================
+   S2 · MARCA  (4.4 – 9.3)
+   ========================================================= */
+let c = wipe(4.3, ['#73363A', '#EE8C18', '#F8F5F2'], '#s1', '#s2');
+tl.fromTo('#s2eb', { autoAlpha: 0, letterSpacing: '0.6em' }, { autoAlpha: 1, letterSpacing: '0.32em', duration: 1.1, ease: EXPO }, c + 0.15);
+tl.fromTo('#s2logo', { scale: 0, rotate: -25 }, { scale: 1, rotate: 0, duration: 0.9, ease: 'back.out(1.7)' }, c + 0.25);
+tl.to('#s2ring', { attr: { 'stroke-dashoffset': 0 }, duration: 1.1, ease: 'power3.inOut' }, c + 0.4);
+V.cue(c + 0.25, 'pop', 0.9);
+tl.fromTo('#s2word', { clipPath: 'inset(0 100% 0 0)', x: -30 }, { clipPath: 'inset(0 0% 0 0)', x: 0, duration: 0.9, ease: 'power3.out' }, c + 0.65);
+V.cue(c + 0.65, 'whoosh', 0.5);
+tl.fromTo('#s2city', { autoAlpha: 0, y: 20 }, { autoAlpha: 1, y: 0, duration: 0.6, ease: EXPO }, c + 1.1);
+// el logo sube y aparecen los tres pilares
+const P2 = c + 2.1;
+tl.to('#s2eb', { autoAlpha: 0, y: -40, duration: 0.4 }, P2);
+tl.to('#s2logo', { y: -250, scale: 0.62, duration: 0.8, ease: 'power3.inOut' }, P2);
+tl.to('#s2word', { y: -400, scale: 0.7, duration: 0.8, ease: 'power3.inOut' }, P2);
+tl.to('#s2city', { autoAlpha: 0, duration: 0.3 }, P2);
+tl.fromTo('#s2p .pill', { x: 900, rotate: 6, autoAlpha: 0 }, { x: 0, rotate: 0, autoAlpha: 1, duration: 0.8, ease: EXPO, stagger: 0.18 }, P2 + 0.35);
+[0, 1, 2].forEach((i) => V.cue(P2 + 0.35 + i * 0.18, 'swish', 0.45));
+tl.from('#s2p .ic', { scale: 0, rotate: -90, duration: 0.6, ease: BACK, stagger: 0.18 }, P2 + 0.55);
+
+/* =========================================================
+   S3 · CATÁLOGO  (9.3 – 19.4)
+   ========================================================= */
+c = wipe(8.8, ['#003334', '#73363A', '#F8F5F2'], '#s2', '#s3');
+const S3 = c;
+// pared de productos
+const PRODS = [
+  ['branca-750ml', 'Fernet Branca 750ml', 21000], ['jack-daniels-tennessee-1l', 'Jack Daniels 1L', 55000], ['heineken-x6-473ml', 'Heineken x6', 21000], ['rutini-malbec', 'Rutini Malbec', 32600],
+  ['sheridans', 'Sheridans', 54500], ['corona-710ml', 'Corona 710ml', 6500], ['tanqueray', 'Tanqueray', 32600], ['chandon-aperitif-extra-brut-delice', 'Chandon', 21500],
+  ['jagermeister-700ml', 'Jagermeister', 40000], ['absolut-saborizados', 'Absolut', 30500], ['malibu', 'Ron Malibu', 19500], ['sky-regular', 'Sky Regular', 11000],
+  ['johnnie-walker-red-label-750ml', 'Red Label 750', 42000], ['monster', 'Monster', 4500], ['jameson-750ml', 'Jameson 750ml', 49000], ['glenfiddich', 'Glenfiddich', 157500],
+  ['beefeater-clasico-1lt', 'Beefeater 1L', 37000], ['santa-julia-malbec', 'Santa Julia Malbec', 8500], ['amstel-x6-473ml', 'Amstel x6', 12500], ['cynar', 'Cynar', 12000],
+  ['chivas-xv', 'Chivas XV', 132000], ['baron-b-extra-brut', 'Barón B', 40000], ['trumpeter', 'Trumpeter', 10700], ['martini-bianco', 'Martini Bianco', 11000],
+  ['promo-branca', 'Promo Fernet', 42000], ['schneider-710ml', 'Schneider 710', 4000], ['perro-callejero', 'Perro Callejero', 8300], ['promo-gin-tonic', 'Promo Gin Tonic', 23000],
+];
+const wall = $('#wall');
+const cols = [0, 1, 2, 3].map(() => { const d = document.createElement('div'); d.className = 'col'; wall.appendChild(d); return d; });
+PRODS.forEach((p, i) => {
+  const d = document.createElement('div');
+  d.className = 'pc';
+  d.innerHTML = `<img src="img/p/${p[0]}.webp" alt=""><div class="nm">${p[1]}</div><div class="pr">${V.money(p[2])}</div>`;
+  cols[i % 4].appendChild(d);
+});
+const rnd = V.rng(7);
+$$('#wall .pc').forEach((el, i) => {
+  const t = S3 + 0.15 + (i % 4) * 0.06 + Math.floor(i / 4) * 0.09 + rnd() * 0.08;
+  tl.fromTo(el, { autoAlpha: 0, y: 260, scale: 0.7 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.9, ease: EXPO }, t);
+});
+V.hook((t) => {
+  const k = t - S3;
+  cols.forEach((cl, i) => { cl.style.transform = `translateY(${(i % 2 ? -1 : 1) * k * 38 - (i % 2 ? 0 : 260)}px)`; });
+});
+show('#s3chap', S3, null);
+tl.fromTo('#s3chap', { x: -400 }, { x: 0, duration: 0.8, ease: EXPO }, S3 + 0.1);
+lines('#s3t1', S3 + 0.2, { out: S3 + 4.7 });
+// contador
+tl.fromTo('#count', { scale: 0.4, autoAlpha: 0, y: 120 }, { scale: 1, autoAlpha: 1, y: 0, duration: 0.8, ease: 'back.out(1.5)' }, S3 + 1.4);
+V.counter($('#countN'), { from: 0, to: 278, start: S3 + 1.5, dur: 1.7, ease: 'power2.out' });
+for (let i = 0; i < 14; i++) V.cue(S3 + 1.5 + Math.pow(i / 14, 1.8) * 1.6, 'tick', 0.35);
+V.cue(S3 + 3.2, 'ding', 0.6);
+// chips de categorías
+const CATS = [['Cervezas', '', 80, 760], ['Vinos', 'b', 720, 790], ['Whiskies', 't', 650, 950], ['Aperitivos', 'o', 60, 940],
+  ['Espumantes', '', 90, 1560], ['Gin y vodka', 'b', 600, 1590], ['Kiosco', 'o', 790, 1460], ['Ofertas', 'b', 140, 1700],
+  ['Regalería', 't', 560, 1730], ['Sin alcohol', '', 380, 1880], ['Tabaco', 'o', 40, 1440], ['Cigarrillos', '', 740, 1860]];
+const chips = $('#chips');
+CATS.forEach(([n, cl, x, y], i) => {
+  const d = document.createElement('div');
+  d.className = 'chip ' + cl; d.textContent = n; d.style.left = x + 'px'; d.style.top = (y - 60) + 'px';
+  chips.appendChild(d);
+  const t = S3 + 2.0 + i * 0.09;
+  tl.fromTo(d, { scale: 0, rotate: (i % 2 ? 1 : -1) * 20, autoAlpha: 0 }, { scale: 1, rotate: (i % 2 ? 1 : -1) * 4, autoAlpha: 1, duration: 0.6, ease: 'back.out(2.2)' }, t);
+  V.cue(t, 'bubble', 0.3);
+});
+V.hook((t) => { const k = t - S3; $$('#chips .chip').forEach((d, i) => { d.style.translate = `0 ${Math.sin(k * 1.6 + i) * 8}px`; }); });
+// salida: todo vuela hacia la cámara y entra el teléfono
+const S3b = S3 + 4.6;
+tl.to('#count', { scale: 1.6, autoAlpha: 0, duration: 0.6, ease: 'power3.in' }, S3b);
+tl.to('#chips .chip', { scale: 1.8, autoAlpha: 0, duration: 0.5, ease: 'power3.in', stagger: 0.02 }, S3b);
+tl.to('#wallbox', { scale: 1.5, autoAlpha: 0, y: 200, duration: 0.8, ease: 'power3.in' }, S3b + 0.05);
+V.cue(S3b, 'swoosh', 0.7);
+tl.set('#s3t2', { autoAlpha: 1 }, S3b + 0.4);
+lines('#s3t2', S3b + 0.45);
+tl.fromTo('#s3ph', { y: 1500, rotate: 8, autoAlpha: 1 }, { y: 0, rotate: 0, duration: 1.1, ease: 'expo.out' }, S3b + 0.5);
+tl.to('#s3shot', { y: -1050, duration: 1.6, ease: 'power2.inOut' }, S3b + 1.5);
+tl.to('#s3shot', { y: -2420, duration: 1.7, ease: 'power2.inOut' }, S3b + 3.4);
+['#c1', '#c2', '#c3', '#c4'].forEach((id, i) => {
+  const t = S3b + 1.4 + i * 0.55;
+  tl.fromTo(id, { scale: 0, autoAlpha: 0 }, { scale: 1, autoAlpha: 1, duration: 0.6, ease: 'back.out(2)' }, t);
+  tl.from(id + ' i', { rotate: -180, duration: 0.6, ease: BACK }, t + 0.1);
+  V.cue(t, 'pop', 0.5);
+});
+
+/* =========================================================
+   S4 · PEDIDO  (19.0 – 28.4)
+   ========================================================= */
+c = wipe(S3b + 5.0, ['#73363A', '#EFE9E1', '#EFE9E1'], '#s3', '#s4');
+const S4 = c;
+lines('#s4t', S4 + 0.1);
+tl.fromTo('#s4sub', { autoAlpha: 0, y: 30 }, { autoAlpha: 1, y: 0, duration: 0.7, ease: EXPO }, S4 + 0.55);
+tl.fromTo('#s4ph', { y: 1400, rotate: -6 }, { y: 0, rotate: 0, duration: 1.0, ease: EXPO }, S4 + 0.2);
+gsap.set(['#scrB', '#scrC', '#cbar'], { autoAlpha: 0 });
+// agregar al carrito
+const adds = [['#k1', '#fly1', 42000], ['#k2', '#fly2', 63000], ['#k4', '#fly3', 68000]];
+const cart = $('#cartBtn');
+adds.forEach(([k, fly, tot], i) => {
+  const t = S4 + 1.35 + i * 0.82;
+  const btn = $(k + ' .ad');
+  const p = at(btn, '#s4ph');
+  V.tap($('#cam4'), p.x, p.y, t, { sfx: 'tap' });
+  const stp = $(k + ' .ad .stp');
+  if (stp) tl.set(stp, { autoAlpha: 1 }, t + 0.05);
+  tl.fromTo(btn, { scale: 1 }, { scale: 0.92, duration: 0.08, yoyo: true, repeat: 1 }, t);
+  // la miniatura vuela al carrito (coordenadas internas de la pantalla, en px de 390)
+  const im = $(k + ' .im');
+  let x0 = 0, y0 = 0, n = im; while (n && n.id !== 'scrA') { x0 += n.offsetLeft; y0 += n.offsetTop; n = n.offsetParent; }
+  let x1 = 0, y1 = 0; n = cart; while (n && n.id !== 'scrA') { x1 += n.offsetLeft; y1 += n.offsetTop; n = n.offsetParent; }
+  const f = $(fly);
+  const sx = x0 + im.offsetWidth / 2 - 32, sy = y0 + im.offsetHeight / 2 - 32, ex = x1 + 19 - 32, ey = y1 + 19 - 32;
+  tl.set(f, { autoAlpha: 1, left: sx, top: sy, scale: 1.6 }, t + 0.05);
+  V.hook((tt) => {
+    const kk = V.clamp((tt - t - 0.05) / 0.55);
+    if (kk <= 0 || kk >= 1) return;
+    const e = V.ease('power2.inOut')(kk);
+    f.style.left = V.lerp(sx, ex, e) + 'px';
+    f.style.top = V.lerp(sy, ey, e) - Math.sin(e * Math.PI) * 120 + 'px';
+  });
+  tl.to(f, { scale: 0.3, rotate: 25, duration: 0.55, ease: 'power2.in' }, t + 0.05);
+  tl.set(f, { autoAlpha: 0 }, t + 0.6);
+  tl.set('#badge', { textContent: String(i + 1) }, t + 0.6);
+  tl.fromTo('#cartBtn', { scale: 1.35 }, { scale: 1, duration: 0.5, ease: 'elastic.out(1, 0.4)' }, t + 0.6);
+  V.cue(t + 0.6, 'blip', 0.6);
+  if (i === 0) tl.fromTo('#cbar', { autoAlpha: 0, y: 80 }, { autoAlpha: 1, y: 0, duration: 0.5, ease: BACK }, t + 0.6);
+  tl.set('#cbarN', { textContent: String(i + 1) }, t + 0.6);
+  if (i > 0) V.counter($('#cbarT'), { from: adds[i - 1][2], to: tot, start: t + 0.6, dur: 0.5, fmt: V.money });
+});
+// ver pedido → checkout → WhatsApp
+const T4a = S4 + 3.95;
+cam('#cam4', S4 + 1.0, 1.13, { x: 540, y: 1060 });
+cam('#cam4', T4a - 0.45, 1, { x: 540, y: 960 }, null, 0.5);
+V.tap($('#cam4'), at($('#cbar'), '#s4ph').x, at($('#cbar'), '#s4ph').y, T4a);
+tl.set('#scrB', { autoAlpha: 1 }, T4a + 0.15);
+tl.fromTo('#scrB', { xPercent: 100 }, { xPercent: 0, duration: 0.55, ease: 'power3.out' }, T4a + 0.15);
+tl.to('#scrA', { xPercent: -30, duration: 0.55, ease: 'power3.out' }, T4a + 0.15);
+V.cue(T4a + 0.15, 'swish', 0.4);
+const T4b = T4a + 1.35;
+V.tap($('#cam4'), at($('#wab'), '#s4ph').x, at($('#wab'), '#s4ph').y, T4b);
+// zoom al mensaje de WhatsApp
+cam('#cam4', T4b + 0.55, 1.62, { x: 560, y: 840 }, { x: 540, y: 1000 }, 1.0);
+tl.set('#scrC', { autoAlpha: 1 }, T4b + 0.15);
+tl.fromTo('#scrC', { yPercent: 100 }, { yPercent: 0, duration: 0.6, ease: 'power3.out' }, T4b + 0.15);
+V.cue(T4b + 0.15, 'swish', 0.4);
+tl.fromTo('#wmsg', { scale: 0.3, autoAlpha: 0 }, { scale: 1, autoAlpha: 1, duration: 0.55, ease: 'back.out(1.4)' }, T4b + 0.75);
+V.cue(T4b + 0.75, 'send', 0.9);
+tl.to('#ticks', { color: '#34B7F1', duration: 0.2 }, T4b + 1.5);
+tl.fromTo('#wrep', { scale: 0.3, autoAlpha: 0 }, { scale: 1, autoAlpha: 1, duration: 0.5, ease: BACK }, T4b + 2.2);
+V.cue(T4b + 2.2, 'receive', 0.8);
+tl.fromTo('#c5', { scale: 0, autoAlpha: 0 }, { scale: 1, autoAlpha: 1, duration: 0.6, ease: 'back.out(2)' }, T4b + 1.0);
+V.cue(T4b + 1.0, 'pop', 0.5);
+tl.fromTo('#mp', { scale: 0, autoAlpha: 0 }, { scale: 1, autoAlpha: 1, duration: 0.6, ease: 'back.out(2)' }, T4b + 1.7);
+V.cue(T4b + 1.7, 'pop', 0.5);
+
+/* =========================================================
+   S5 · PANEL  (28.6 – 44.4)
+   ========================================================= */
+c = wipe(T4b + 3.0, ['#C9A227', '#003334', '#003334'], '#s4', '#s5');
+const S5 = c;
+const ROWS = [
+  ['sin-foto.png', 'Fernet 1882', 'Aperitivos', 'ok', 'Disponible', 9000, 11000, 'r0'],
+  ['p/branca-750ml.webp', 'Fernet Branca 750ml', 'Aperitivos', 'ok', 'Disponible', 21000, 25000],
+  ['p/jagermeister-700ml.webp', 'Jagermeister 700ml', 'Aperitivos', 'lo', 'Últimas', 40000, 48000],
+  ['p/cynar.webp', 'Cynar', 'Aperitivos', 'ok', 'Disponible', 12000, 14500],
+  ['p/martini-bianco.webp', 'Martini Bianco', 'Aperitivos', 'ok', 'Disponible', 11000, 13200],
+  ['p/cinzano-rosso-y-bianco.webp', 'Cinzano Rosso y Bianco', 'Aperitivos', 'no', 'Sin stock', 10500, 12500],
+  ['p/johnnie-walker-red-label-750ml.webp', 'Red Label 750ml', 'Whiskies', 'ok', 'Disponible', 42000, 50500],
+  ['p/jameson-750ml.webp', 'Jameson 750ml', 'Whiskies', 'ok', 'Disponible', 49000, 59000],
+];
+$('#plist').innerHTML = ROWS.map((r) => `<div class="prow" ${r[7] ? 'id="' + r[7] + '"' : ''}><div style="position:relative;width:48px;height:48px;flex:none">${r[7] ? '<img id="r0a" src="img/' + r[0] + '"><img id="r0b" src="img/p/fernet-1882.webp" style="position:absolute;inset:0">' : '<img src="img/' + r[0] + '">'}</div><div class="nfo"><div class="nm">${r[1]}</div><div class="mt">${r[2]} <span class="chipx ${r[3]}" ${r[7] ? 'id="r0chip"' : ''}>${r[4]}</span></div></div><div class="pr"><span ${r[7] ? 'id="r0p"' : ''}>${V.money(r[5])}</span><small ${r[7] ? 'id="r0t"' : ''}>${V.money(r[6])} tarj.</small></div><div class="ed">Editar</div>${r[7] ? '<div class="flash" id="r0fl"></div>' : ''}</div>`).join('');
+gsap.set(['#r0b', '#veil1', '#sheet1', '#veil2', '#sheet2', '#pvB', '#s5ph2', '#zap'], { autoAlpha: 0 });
+show('#s5chap', S5, null);
+tl.fromTo('#s5chap', { x: -400 }, { x: 0, duration: 0.8, ease: EXPO }, S5 + 0.1);
+lines('#s5t', S5 + 0.15, { out: S5 + 2.2 });
+tl.fromTo('#s5ph', { y: 1500, rotate: 6 }, { y: 0, rotate: 0, duration: 1.1, ease: EXPO }, S5 + 0.35);
+tl.from('#plist .prow', { x: 120, autoAlpha: 0, duration: 0.6, ease: EXPO, stagger: 0.06 }, S5 + 0.9);
+// pasos
+function step(id, t0, t1) {
+  tl.fromTo(id, { autoAlpha: 0, y: 80, scale: 0.8 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.55, ease: 'back.out(1.8)' }, t0);
+  tl.to(id, { autoAlpha: 0, y: -40, duration: 0.3, ease: 'power2.in' }, t1);
+  V.cue(t0, 'swish', 0.45);
+}
+const L5 = $('#cam5');
+const PH5 = (el, dx, dy) => at(el, '#s5ph', dx, dy);
+// 1 · foto
+const T5a = S5 + 2.4;
+step('#st1', T5a - 0.2, T5a + 2.75);
+let p = PH5($('#r0 .ed')); V.tap(L5, p.x, p.y, T5a + 0.25);
+tl.to('#veil1', { autoAlpha: 1, duration: 0.3 }, T5a + 0.4);
+tl.set('#sheet1', { autoAlpha: 1 }, T5a + 0.4);
+tl.fromTo('#sheet1', { yPercent: 100 }, { yPercent: 0, duration: 0.6, ease: 'power3.out' }, T5a + 0.4);
+V.cue(T5a + 0.4, 'swish', 0.35);
+cam('#cam5', T5a + 0.45, 1.42, { x: 540, y: 1146 }, { x: 540, y: 1010 }, 0.8);
+p = PH5($('#upBtn')); V.tap(L5, p.x, p.y, T5a + 1.3);
+tl.set('#pvFl', { autoAlpha: 1 }, T5a + 1.5);
+tl.to('#pvFl', { autoAlpha: 0, duration: 0.5 }, T5a + 1.55);
+tl.set('#pvB', { autoAlpha: 1 }, T5a + 1.5);
+tl.fromTo('#pvB', { scale: 1.4 }, { scale: 1, duration: 0.6, ease: 'back.out(1.6)' }, T5a + 1.5);
+V.cue(T5a + 1.5, 'shutter', 0.8);
+// 2 · precio
+const T5b = T5a + 2.8;
+step('#st2', T5b, T5b + 2.55);
+p = PH5($('#fPrice')); V.tap(L5, p.x, p.y, T5b + 0.3);
+tl.set('#fPrice', { attr: { class: 'fld on' } }, T5b + 0.35);
+V.hook((t) => {
+  const el = $('#fPriceT');
+  const k = t - (T5b + 0.5);
+  let s = '9.000';
+  if (k > 0) { const del = Math.min(5, Math.floor(k * 14)); s = '9.000'.slice(0, 5 - del); }
+  if (k > 0.45) { const ty = Math.min(5, Math.floor((k - 0.45) * 9)); s = '9.800'.slice(0, ty); }
+  const caret = t > T5b + 0.35 && t < T5b + 1.6 ? '<i class="caret" style="height:15px;width:1.5px;vertical-align:-2px"></i>' : '';
+  el.innerHTML = s + caret;
+});
+for (let i = 0; i < 4; i++) V.cue(T5b + 0.96 + i * 0.11, 'key', 0.35);
+tl.set('#fPrice', { attr: { class: 'fld' } }, T5b + 1.6);
+p = PH5($('#pctBtn')); V.tap(L5, p.x, p.y, T5b + 1.7);
+tl.set('#fCard', { attr: { class: 'fld on' } }, T5b + 1.75);
+V.counter($('#fCardT'), { from: 11000, to: 11760, start: T5b + 1.8, dur: 0.6, ease: 'power2.out' });
+V.cue(T5b + 1.8, 'tick', 0.4);
+tl.set('#fCard', { attr: { class: 'fld' } }, T5b + 2.55);
+// 3 · stock
+const T5c = T5b + 2.6;
+step('#st3', T5c, T5c + 1.15);
+p = PH5($('#seg span:nth-child(3)')); V.tap(L5, p.x, p.y, T5c + 0.3);
+tl.to('#knob', { left: 'calc(3px + (100% - 6px) / 3)', backgroundColor: '#C9A227', duration: 0.45, ease: 'back.out(1.4)' }, T5c + 0.35);
+tl.to('#seg span:nth-child(3)', { color: '#1a1207', duration: 0.2 }, T5c + 0.4);
+p = PH5($('#saveBtn')); V.tap(L5, p.x, p.y, T5c + 1.05);
+tl.to('#sheet1', { yPercent: 100, duration: 0.45, ease: 'power3.in' }, T5c + 1.2);
+tl.to('#veil1', { autoAlpha: 0, duration: 0.3 }, T5c + 1.4);
+tl.set('#sheet1', { autoAlpha: 0 }, T5c + 1.66);
+cam('#cam5', T5c + 1.2, 1, { x: 540, y: 960 }, null, 0.7);
+tl.set('#r0b', { autoAlpha: 1 }, T5c + 1.5);
+tl.set('#r0p', { textContent: '$9.800' }, T5c + 1.5);
+tl.set('#r0t', { textContent: '$11.760 tarj.' }, T5c + 1.5);
+tl.set('#r0chip', { attr: { class: 'chipx lo' }, textContent: 'Últimas' }, T5c + 1.5);
+tl.fromTo('#r0fl', { autoAlpha: 1, scale: 1 }, { autoAlpha: 0, scale: 1.06, duration: 0.9, ease: 'power2.out' }, T5c + 1.5);
+tl.fromTo('#toast1', { autoAlpha: 0, y: 30 }, { autoAlpha: 1, y: 0, duration: 0.4, ease: BACK }, T5c + 1.45);
+tl.to('#toast1', { autoAlpha: 0, duration: 0.3 }, T5c + 2.6);
+V.cue(T5c + 1.45, 'success', 0.7);
+// 4 · aumento masivo
+const T5d = T5c + 2.4;
+step('#st4', T5d, T5d + 3.5);
+p = PH5($('#adjBtn')); V.tap(L5, p.x, p.y, T5d + 0.3);
+tl.to('#veil2', { autoAlpha: 1, duration: 0.3 }, T5d + 0.45);
+tl.set('#sheet2', { autoAlpha: 1 }, T5d + 0.45);
+tl.fromTo('#sheet2', { yPercent: 100 }, { yPercent: 0, duration: 0.55, ease: 'power3.out' }, T5d + 0.45);
+cam('#cam5', T5d + 0.5, 1.4, { x: 540, y: 1056 }, { x: 540, y: 990 }, 0.8);
+V.type($('#pctT'), '+12 %', T5d + 1.0, 12, false);
+for (let i = 0; i < 4; i++) V.cue(T5d + 1.02 + i * 0.085, 'key', 0.35);
+const WINES = [['rutini-malbec', 'Rutini Malbec', 32600], ['trumpeter', 'Trumpeter', 10700], ['santa-julia-malbec', 'Santa Julia Malbec', 8500], ['perro-callejero', 'Perro Callejero', 8300], ['alamos-malbec', 'Alamos Malbec', 7000], ['esmeralda-malbec', 'Esmeralda Malbec', 6000]];
+$('#adjList').innerHTML = WINES.map((w, i) => `<div class="r"><span style="display:flex;align-items:center;gap:8px"><img src="img/p/${w[0]}.webp" style="width:30px;height:30px;border-radius:6px;object-fit:cover">${w[1]}</span><span><s>${V.money(w[2])}</s><b id="wv${i}">${V.money(w[2])}</b></span></div>`).join('');
+p = PH5($('#prevBtn')); V.tap(L5, p.x, p.y, T5d + 1.55);
+tl.from('#adjList .r', { autoAlpha: 0, x: 60, duration: 0.45, ease: EXPO, stagger: 0.06 }, T5d + 1.7);
+WINES.forEach((w, i) => V.counter($('#wv' + i), { from: w[2], to: Math.round(w[2] * 1.12 / 100) * 100, start: T5d + 1.85 + i * 0.06, dur: 0.9, fmt: V.money }));
+V.cue(T5d + 1.85, 'riser', 0.5);
+p = PH5($('#applyBtn')); V.tap(L5, p.x, p.y, T5d + 2.95);
+tl.fromTo('#toast2', { autoAlpha: 0, y: 30 }, { autoAlpha: 1, y: 0, duration: 0.4, ease: BACK }, T5d + 3.1);
+V.cue(T5d + 3.1, 'success', 0.7);
+// 5 · se ve al instante en la web
+const T5e = T5d + 3.8;
+tl.to('#sheet2', { yPercent: 100, duration: 0.4, ease: 'power3.in' }, T5e - 0.2);
+tl.to(['#veil2', '#toast2'], { autoAlpha: 0, duration: 0.3 }, T5e - 0.1);
+cam('#cam5', T5e - 0.2, 1, { x: 540, y: 960 }, null, 0.6);
+tl.to('#s5ph', { x: -245, y: -50, rotate: -5, scale: 0.84, duration: 0.9, ease: 'power3.inOut' }, T5e + 0.15);
+tl.set('#s5ph2', { autoAlpha: 1 }, T5e + 0.25);
+tl.fromTo('#s5ph2', { x: 900, y: -50, rotate: 14, scale: 0.84 }, { x: 245, y: -50, rotate: 5, scale: 0.84, duration: 1.0, ease: 'expo.out' }, T5e + 0.25);
+V.cue(T5e + 0.25, 'swoosh', 0.6);
+tl.set('#zap', { autoAlpha: 1 }, T5e + 0.4);
+lines('#zap', T5e + 0.4, { sfx: 'whoosh' });
+gsap.set(['#liveB'], { autoAlpha: 0 });
+tl.set('#liveB', { autoAlpha: 1 }, T5e + 1.4);
+tl.fromTo('#liveB', { scale: 1.3 }, { scale: 1, duration: 0.6, ease: BACK }, T5e + 1.4);
+tl.set('#livePrice', { textContent: '$9.800' }, T5e + 1.4);
+tl.set('#livePt', { textContent: '$11.760 con pago electrónico' }, T5e + 1.4);
+V.cue(T5e + 1.4, 'zap', 0.9);
+// anillo que marca la tarjeta actualizada (posición calculada a mano sobre el segundo teléfono)
+V.hook((t) => {
+  const r = $('#zring');
+  const k = t - (T5e + 1.4);
+  if (k < 0 || k > 1.6) { r.style.visibility = 'hidden'; return; }
+  const ph = $('#s5ph2');
+  const card = $('#liveCard');
+  // el teléfono está escalado 0.72 alrededor de su centro y rotado 5°: aproximamos sin rotación
+  const s = 0.84, z = 1.5487;
+  const cx = ph.offsetLeft + 320 + 245, cy = ph.offsetTop + 670 - 50;
+  const lx = (18 + (card.offsetLeft + card.offsetWidth / 2) * z - 320) * s, ly = (18 + (card.offsetTop + card.offsetHeight / 2) * z - 670) * s;
+  const ang = 5 * Math.PI / 180;
+  const x = cx + lx * Math.cos(ang) - ly * Math.sin(ang), y = cy + lx * Math.sin(ang) + ly * Math.cos(ang);
+  const w = card.offsetWidth * z * s, h = card.offsetHeight * z * s;
+  const e = V.ease('expo.out')(V.clamp(k / 0.8));
+  const grow = 1 + e * 0.12;
+  r.style.visibility = 'visible';
+  r.style.width = w * grow + 'px'; r.style.height = h * grow + 'px';
+  r.style.left = x - (w * grow) / 2 + 'px'; r.style.top = y - (h * grow) / 2 + 'px';
+  r.style.transform = 'rotate(5deg)';
+  r.style.opacity = String(1 - V.clamp((k - 0.6) / 1.0));
+});
+
+/* =========================================================
+   S6 · NÚMEROS  (44.4 – 55.4)
+   ========================================================= */
+c = wipe(T5e + 3.0, ['#C9A227', '#0E0A09', '#0E0A09'], '#s5', '#s6');
+const S6 = c;
+show('#s6chap', S6, null);
+tl.fromTo('#s6chap', { x: -400 }, { x: 0, duration: 0.8, ease: EXPO }, S6 + 0.1);
+lines('#s6t', S6 + 0.15);
+// KPIs
+tl.fromTo('#d1', { y: 300, autoAlpha: 0, rotateX: -20 }, { y: 0, autoAlpha: 1, rotateX: 0, duration: 0.9, ease: EXPO }, S6 + 0.8);
+V.counter($('#kV'), { from: 0, to: 4870500, start: S6 + 1.0, dur: 2.0, fmt: V.money, ease: 'power3.out' });
+V.counter($('#kP'), { from: 0, to: 148, start: S6 + 1.3, dur: 1.6 });
+V.counter($('#kT'), { from: 0, to: 32900, start: S6 + 1.5, dur: 1.6, fmt: V.money });
+tl.from('#d1 .up', { scale: 0, duration: 0.5, ease: 'back.out(2.5)' }, S6 + 2.4);
+V.cue(S6 + 1.0, 'riser', 0.6); V.cue(S6 + 2.95, 'cash', 0.9);
+// barras por día
+const DAYS = [['L', 98], ['M', 84], ['M', 112], ['J', 131], ['V', 268], ['S', 412], ['D', 205], ['L', 120], ['M', 102], ['M', 140], ['J', 156], ['V', 301], ['S', 396], ['D', 230]];
+$('#bars').innerHTML = DAYS.map((d, i) => `<div class="bw"><div class="b ${i === 5 ? 'hi' : ''}" style="height:${(d[1] / 412) * 100}%"></div><div class="d">${d[0]}</div></div>`).join('') + '<div class="tip" id="tip" style="left:190px;top:-118px">Sábado 22<b>$412.300</b></div>';
+tl.fromTo('#d2', { y: 300, autoAlpha: 0 }, { y: 0, autoAlpha: 1, duration: 0.9, ease: EXPO }, S6 + 2.4);
+tl.from('#bars .b', { scaleY: 0, duration: 0.8, ease: 'back.out(1.3)', stagger: 0.05 }, S6 + 2.8);
+for (let i = 0; i < 14; i += 2) V.cue(S6 + 2.8 + i * 0.05, 'tick', 0.25);
+tl.from('#tip', { scale: 0, y: 30, transformOrigin: '30% 100%', duration: 0.5, ease: 'back.out(2)' }, S6 + 3.6);
+V.cue(S6 + 3.6, 'pop', 0.5);
+// ranking
+const RANK = [['promo-branca', 'Promo Fernet Branca', 64], ['heineken-x6-473ml', 'Heineken x6', 41], ['branca-750ml', 'Fernet Branca 750', 38], ['corona-710ml', 'Corona 710ml', 33], ['jack-daniels-tennessee-1l', 'Jack Daniels 1L', 19]];
+$('#rank').innerHTML = RANK.map((r) => `<div class="rk"><img src="img/p/${r[0]}.webp"><div class="x"><div class="nm">${r[1]}<span>${r[2]} u.</span></div><div class="tr"><i style="width:${(r[2] / 64) * 100}%"></i></div></div></div>`).join('');
+tl.fromTo('#d3', { y: 300, autoAlpha: 0 }, { y: 0, autoAlpha: 1, duration: 0.9, ease: EXPO }, S6 + 4.3);
+tl.from('#rank .rk', { x: 100, autoAlpha: 0, duration: 0.6, ease: EXPO, stagger: 0.1 }, S6 + 4.6);
+tl.from('#rank .tr i', { scaleX: 0, duration: 0.9, ease: 'power3.out', stagger: 0.1 }, S6 + 4.8);
+V.cue(S6 + 4.6, 'swish', 0.35);
+// dona + sucursales
+const segs = [[0.44, '#E0BF4A'], [0.35, '#3FA96B'], [0.21, '#3D7FC4']];
+const R = 110, C = 2 * Math.PI * R;
+let acc = 0;
+$('#donut').innerHTML = segs.map(([f, col], i) => { const s = `<circle cx="140" cy="140" r="${R}" fill="none" stroke="${col}" stroke-width="44" stroke-dasharray="0 ${C}" stroke-dashoffset="${-acc * C}" id="dn${i}"/>`; acc += f; return s; }).join('');
+tl.fromTo('#d4', { y: 300, autoAlpha: 0 }, { y: 0, autoAlpha: 1, duration: 0.9, ease: EXPO }, S6 + 6.0);
+segs.forEach(([f], i) => tl.to('#dn' + i, { attr: { 'stroke-dasharray': `${f * C - 4} ${C}` }, duration: 0.7, ease: 'power2.out' }, S6 + 6.3 + i * 0.25));
+tl.from(['#spA', '#spB'], { scaleX: 0, duration: 0.8, ease: 'power3.out', stagger: 0.2 }, S6 + 6.4);
+V.cue(S6 + 6.3, 'swish', 0.4);
+// búsquedas
+tl.fromTo('#d5', { y: 300, autoAlpha: 0 }, { y: 0, autoAlpha: 1, duration: 0.9, ease: EXPO }, S6 + 7.6);
+tl.from('#d5 .q', { x: -80, autoAlpha: 0, duration: 0.6, ease: EXPO, stagger: 0.15 }, S6 + 8.0);
+V.cue(S6 + 8.0, 'pop', 0.5); V.cue(S6 + 8.15, 'pop', 0.5);
+// cámara que baja por el tablero (se mide después de cargar barras, ranking y dona)
+const camY = (id) => { const e = $(id); return Math.min(0, -(e.offsetTop + e.offsetHeight + 110 - 1920)); };
+tl.to('#s6t', { autoAlpha: 0, y: -60, duration: 0.5, ease: 'power2.in' }, S6 + 4.1);
+tl.fromTo('#topfade', { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.4 }, S6 + 4.2);
+tl.to('#cam', { y: camY('#d3'), duration: 1.0, ease: 'power3.inOut' }, S6 + 4.2);
+tl.to('#cam', { y: camY('#d4'), duration: 1.0, ease: 'power3.inOut' }, S6 + 5.9);
+tl.to('#cam', { y: camY('#d5'), duration: 1.0, ease: 'power3.inOut' }, S6 + 7.5);
+V.cue(S6 + 4.2, 'whoosh', 0.3); V.cue(S6 + 5.9, 'whoosh', 0.3); V.cue(S6 + 7.5, 'whoosh', 0.3);
+
+/* =========================================================
+   S7 · RESUMEN
+   ========================================================= */
+c = wipe(S6 + 9.4, ['#EE8C18', '#73363A', '#73363A'], '#s6', '#s7');
+const S7 = c;
+['.r1', '.r2', '.r3'].forEach((r, i) => {
+  const t = S7 + 0.1 + i * 0.7;
+  tl.fromTo(`#s7 ${r} .ck`, { scale: 0, rotate: -120 }, { scale: 1, rotate: 0, duration: 0.6, ease: 'back.out(2)' }, t);
+  lines(`#s7 ${r}`, t + 0.05, { sfx: 'pop' });
+});
+tl.to('#s7', { scale: 1.04, duration: 3.2, ease: 'none' }, S7);
+
+/* =========================================================
+   S8 · CIERRE
+   ========================================================= */
+c = wipe(S7 + 2.9, ['#F8F5F2', '#EE8C18', '#F8F5F2'], '#s7', '#s8');
+const S8 = c;
+lines('#s8t', S8 + 0.05, { sfx: 'impact' });
+tl.fromTo('#s8sub', { autoAlpha: 0, y: 30 }, { autoAlpha: 1, y: 0, duration: 0.7, ease: EXPO }, S8 + 0.7);
+tl.fromTo('#cta', { scale: 0, autoAlpha: 0 }, { scale: 1, autoAlpha: 1, duration: 0.7, ease: 'back.out(1.8)' }, S8 + 1.0);
+V.cue(S8 + 1.0, 'success', 0.8);
+const ctaEl = $('#cta');
+$$('#s8 .rings i').forEach((r, i) => {
+  Object.assign(r.style, { left: ctaEl.offsetLeft + 'px', top: ctaEl.offsetTop + 'px', width: ctaEl.offsetWidth + 'px', height: ctaEl.offsetHeight + 'px' });
+  [0, 1].forEach((k) => { const t = S8 + 1.5 + i * 0.65 + k * 1.3; tl.set(r, { scale: 1, autoAlpha: 0.9 }, t); tl.to(r, { scale: 1.45, autoAlpha: 0, duration: 1.3, ease: 'power2.out' }, t); });
+});
+tl.to('#cta', { scale: 1.05, duration: 0.6, yoyo: true, repeat: 3, ease: 'sine.inOut' }, S8 + 1.7);
+tl.fromTo('#case', { autoAlpha: 0, y: 30 }, { autoAlpha: 1, y: 0, duration: 0.7, ease: EXPO }, S8 + 1.4);
+V.duration = Math.ceil((S8 + 4.4) * 10) / 10;
+
+});
+</script>
+</body>
+</html>
