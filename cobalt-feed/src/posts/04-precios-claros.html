@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<title>Carrusel · Precios claros. Sin letra chica.</title>
+<link rel="stylesheet" href="../shared.css">
+<style>
+  .bg-paper .head .label, .bg-paper .foot .label { color: var(--paper-text-3); }
+  .bg-paper .idx { color: var(--cobalt); }
+  .glow.p { width: 1200px; height: 1200px; left: -300px; top: 520px; background: radial-gradient(closest-side, rgba(43,78,255,.16), rgba(43,78,255,0)); }
+
+  /* Portada */
+  .cv-title { position: absolute; left: 80px; right: 60px; top: 220px; font-size: 128px; }
+  .cv-sub { position: absolute; left: 80px; right: 120px; top: 560px; font-size: 38px; color: var(--paper-text-2); }
+  .rows { position: absolute; left: 80px; right: 80px; top: 760px; border-top: 1.5px solid var(--paper-line-strong); }
+  .rows .r { display: grid; grid-template-columns: 1fr auto; align-items: center; padding: 30px 0; border-bottom: 1.5px solid var(--paper-line-strong); }
+  .rows .n { font-size: 56px; }
+  .rows .d { font-size: 20px; color: var(--paper-text-3); margin-top: 8px; }
+  .rows .p { font-size: 56px; text-align: right; }
+  .rows .p small { display: block; font-family: var(--mono); font-weight: 500; font-size: 18px; letter-spacing: .14em; color: var(--paper-text-3); font-stretch: 100%; margin-bottom: 8px; }
+  .rows .r.hl .p { color: var(--cobalt); }
+
+  /* Plan */
+  .plan { position: absolute; left: 70px; right: 70px; top: 170px; bottom: 170px; border-radius: 40px; padding: 64px 64px 56px; display: flex; flex-direction: column;
+          background: #fff; border: 1.5px solid var(--paper-line); box-shadow: 0 40px 90px -40px rgba(5,6,10,.25); }
+  .plan.dark { background: var(--ink-850); color: var(--text-1); border-color: var(--line-strong); box-shadow: 0 40px 100px -30px var(--glow); }
+  .plan .top { display: flex; justify-content: space-between; align-items: center; }
+  .plan .nm { font-size: 112px; margin-top: 30px; }
+  .plan .tl { font-size: 40px; margin-top: 18px; color: var(--paper-text-2); }
+  .plan.dark .tl { color: var(--text-2); }
+  .plan .pr { display: flex; align-items: flex-end; gap: 18px; margin-top: 44px; }
+  .plan .pr .label { font-size: 20px; color: var(--paper-text-3); margin-bottom: 18px; }
+  .plan.dark .pr .label { color: var(--text-3); }
+  .plan .pr .num { font-size: 172px; }
+  .plan .pr .cur { font-family: var(--display); font-weight: 700; font-stretch: 112%; font-size: 60px; margin-bottom: 16px; letter-spacing: -.03em; }
+  .plan ul { list-style: none; margin-top: 44px; display: grid; gap: 26px; border-top: 1.5px solid var(--paper-line); padding-top: 40px; }
+  .plan.dark ul { border-color: var(--line); }
+  .plan li { display: flex; gap: 20px; align-items: flex-start; font-size: 37px; line-height: 1.3; letter-spacing: -.01em; }
+  .plan li i { width: 40px; height: 40px; flex: none; color: var(--cobalt); margin-top: 1px; }
+  .plan.dark li i { color: var(--cobalt-300); }
+  .chip.cob { background: var(--cobalt); border-color: var(--cobalt); color: #fff; }
+
+  /* Abono + pago */
+  .blk { position: absolute; left: 70px; right: 70px; border-radius: 36px; padding: 52px 60px; background: #fff; border: 1.5px solid var(--paper-line); }
+  .blk h3 { font-size: 72px; }
+  .blk .pr { display: flex; align-items: flex-end; gap: 14px; margin-top: 24px; }
+  .blk .pr .num { font-size: 120px; }
+  .blk .pr .cur { font-family: var(--display); font-weight: 700; font-stretch: 112%; font-size: 46px; margin-bottom: 12px; }
+  .blk .pr .per { font-size: 40px; margin-bottom: 14px; color: var(--paper-text-3); }
+  .blk ul { list-style: none; display: grid; gap: 18px; margin-top: 30px; }
+  .blk li { display: flex; gap: 18px; font-size: 36px; line-height: 1.3; }
+  .blk li i { width: 38px; height: 38px; flex: none; color: var(--cobalt); }
+
+  /* Cierre */
+  .end-title { position: absolute; left: 80px; right: 40px; top: 300px; font-size: 100px; }
+  .end-sub { position: absolute; left: 80px; right: 120px; top: 690px; font-size: 40px; }
+  .end-cta { position: absolute; left: 80px; top: 900px; display: flex; flex-direction: column; gap: 30px; align-items: flex-start; }
+  .swipe { font-size: 22px; }
+</style>
+</head>
+<body>
+<div class="stack">
+
+<!-- 01 · Portada -->
+<div class="frame post bg-paper">
+  <div class="grid on-paper"></div>
+  <div class="glow p"></div>
+  <div class="head"><span class="label idx">[10] Planes</span><span class="label">01 / 06</span></div>
+  <h1 class="cv-title d-xl">Precios claros.<br><span class="cob">Sin letra chica.</span></h1>
+  <p class="cv-sub lead">Precio cerrado antes de arrancar. Sin comisión por venta, nunca.</p>
+  <div class="rows">
+    <div class="r"><div><div class="n d-m">Presencia</div><div class="d label">Web a medida · ~7 días</div></div><div class="p num"><small>DESDE</small>USD 290</div></div>
+    <div class="r hl"><div><div class="n d-m">Ventas</div><div class="d label">Catálogo + pedidos · 10 días</div></div><div class="p num"><small>DESDE</small>USD 590</div></div>
+    <div class="r"><div><div class="n d-m">Sistema</div><div class="d label">App, CRM o gestión · 3–4 semanas</div></div><div class="p num"><small>DESDE</small>USD 990</div></div>
+  </div>
+  <div class="foot"><span data-wordmark="dark"></span><span class="label swipe">Deslizá →</span></div>
+</div>
+
+<!-- 02 · Presencia -->
+<div class="frame post bg-paper">
+  <div class="grid on-paper"></div>
+  <div class="head"><span class="label idx">Plan 01</span><span class="label">02 / 06</span></div>
+  <div class="plan">
+    <div class="top"><span class="chip paper">~7 días</span><span class="label" style="font-size:20px;color:var(--paper-text-3)">Presencia</span></div>
+    <h2 class="nm d-l">Presencia</h2>
+    <p class="tl lead">Para que te encuentren y te escriban.</p>
+    <div class="pr"><span class="label">Desde</span><span class="cur">USD</span><span class="num">290</span></div>
+    <ul>
+      <li><i data-icon="check" data-sw="2.4"></i>Web a medida de una página. Nada de plantillas.</li>
+      <li><i data-icon="check" data-sw="2.4"></i>Perfecta en el celular.</li>
+      <li><i data-icon="check" data-sw="2.4"></i>Botón de WhatsApp con el mensaje listo.</li>
+      <li><i data-icon="check" data-sw="2.4"></i>Google: SEO base y tu perfil de Google.</li>
+      <li><i data-icon="check" data-sw="2.4"></i>El dominio y el código son tuyos.</li>
+    </ul>
+  </div>
+  <div class="foot"><span data-wordmark="dark"></span><span class="label">Precio de lanzamiento</span></div>
+</div>
+
+<!-- 03 · Ventas -->
+<div class="frame post bg-paper">
+  <div class="grid on-paper"></div>
+  <div class="head"><span class="label idx">Plan 02 · Recomendado</span><span class="label">03 / 06</span></div>
+  <div class="plan dark">
+    <div class="top"><span class="chip">10 días</span><span class="chip cob">Gastronomía y tiendas</span></div>
+    <h2 class="nm d-l">Ventas</h2>
+    <p class="tl lead">Para vender directo, sin apps en el medio.</p>
+    <div class="pr"><span class="label">Desde</span><span class="cur">USD</span><span class="num">590</span></div>
+    <ul>
+      <li><i data-icon="check" data-sw="2.4"></i>Todo lo de Presencia.</li>
+      <li><i data-icon="check" data-sw="2.4"></i>Catálogo o menú online.</li>
+      <li><i data-icon="check" data-sw="2.4"></i>Carrito que manda el pedido armado a tu WhatsApp, o cobro con Mercado Pago.</li>
+      <li><i data-icon="check" data-sw="2.4"></i>Cambiás precios y promos desde el celular.</li>
+      <li><i data-icon="check" data-sw="2.4"></i>Los cambios se ven en tu web en segundos.</li>
+    </ul>
+  </div>
+  <div class="foot"><span data-wordmark="dark"></span><span class="label">Precio de lanzamiento</span></div>
+</div>
+
+<!-- 04 · Sistema -->
+<div class="frame post bg-paper">
+  <div class="grid on-paper"></div>
+  <div class="head"><span class="label idx">Plan 03</span><span class="label">04 / 06</span></div>
+  <div class="plan">
+    <div class="top"><span class="chip paper">~3–4 semanas</span><span class="label" style="font-size:20px;color:var(--paper-text-3)">Sistema</span></div>
+    <h2 class="nm d-l">Sistema</h2>
+    <p class="tl lead">Para ordenar todo el negocio en un solo lugar.</p>
+    <div class="pr"><span class="label">Desde</span><span class="cur">USD</span><span class="num">990</span></div>
+    <ul>
+      <li><i data-icon="check" data-sw="2.4"></i>App, CRM o sistema a medida.</li>
+      <li><i data-icon="check" data-sw="2.4"></i>Gestión, pedidos, cobranzas o turnos.</li>
+      <li><i data-icon="check" data-sw="2.4"></i>Tableros con los números de tu negocio.</li>
+      <li><i data-icon="check" data-sw="2.4"></i>Anda en el celular, la compu y la tablet.</li>
+      <li><i data-icon="check" data-sw="2.4"></i>Los datos son tuyos. Siempre.</li>
+    </ul>
+  </div>
+  <div class="foot"><span data-wordmark="dark"></span><span class="label">Precio de lanzamiento</span></div>
+</div>
+
+<!-- 05 · Abono y forma de pago -->
+<div class="frame post bg-paper">
+  <div class="grid on-paper"></div>
+  <div class="head"><span class="label idx">Abono y pagos</span><span class="label">05 / 06</span></div>
+  <div class="blk" style="top:170px">
+    <div style="display:flex;justify-content:space-between;align-items:center"><h3 class="d-m">Abono Cuidado</h3><span class="chip paper">Opcional</span></div>
+    <div class="pr"><span class="cur">USD</span><span class="num">29</span><span class="per">/mes</span></div>
+    <ul>
+      <li><i data-icon="check" data-sw="2.4"></i>Hosting, backups y soporte por WhatsApp.</li>
+      <li><i data-icon="check" data-sw="2.4"></i>Lo sumás ahora o más adelante.</li>
+    </ul>
+  </div>
+  <div class="blk" style="top:730px">
+    <h3 class="d-m">Cómo se paga</h3>
+    <ul>
+      <li><i data-icon="check" data-sw="2.4"></i>50% para arrancar, 50% al entregar.</li>
+      <li><i data-icon="check" data-sw="2.4"></i>En pesos, al dólar oficial BNA del día.</li>
+      <li><i data-icon="check" data-sw="2.4"></i>Cuotas con tarjeta por Mercado Pago.</li>
+      <li><i data-icon="check" data-sw="2.4"></i>Sin comisión por venta, nunca.</li>
+    </ul>
+  </div>
+  <div class="foot"><span data-wordmark="dark"></span><span class="label">Precio cerrado por escrito</span></div>
+</div>
+
+<!-- 06 · Cierre -->
+<div class="frame post bg-ink">
+  <div class="glow" style="width:1400px;height:1400px;left:-200px;top:300px"></div>
+  <div class="grid"></div>
+  <div class="head"><span class="label idx">// Empecemos</span><span class="label t3">06 / 06</span></div>
+  <h2 class="end-title d-xl">¿No sabés<br>cuál?<br><span class="c300">Te recomendamos<br>uno.</span></h2>
+  <div class="end-cta" style="top:800px">
+    <span class="btn">Pedí tu presupuesto en 1 minuto</span>
+    <span class="label t3" style="font-size:22px">Link en la bio · Te respondemos por WhatsApp</span>
+  </div>
+  <div class="foot"><span data-wordmark="light"></span><span class="label t3">La Plata, AR</span></div>
+  <div class="grain"></div>
+</div>
+
+</div>
+<script src="../kit.js"></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<title>Post · Tu cliente ya te eligió</title>
+<link rel="stylesheet" href="../shared.css">
+<style>
+  .glow.white { width: 1300px; height: 1300px; right: -520px; top: -520px; }
+  .head .label, .foot .label { color: rgba(255,255,255,.78); }
+  .big { position: absolute; left: 80px; right: 60px; top: 300px; font-size: 150px; color: #fff; }
+  .q { position: absolute; left: 80px; right: 80px; top: 690px; font-size: 92px; color: var(--ink); }
+  .pts { position: absolute; left: 80px; right: 80px; top: 1000px; display: grid; gap: 0; border-top: 1.5px solid rgba(255,255,255,.4); }
+  .pts div { display: flex; gap: 28px; align-items: baseline; padding: 22px 0; border-bottom: 1.5px solid rgba(255,255,255,.4); }
+  .pts .label { font-size: 20px; color: rgba(255,255,255,.75); width: 90px; flex: none; }
+  .pts .lead { font-size: 34px; color: #fff; }
+</style>
+</head>
+<body>
+<div class="stack">
+<div class="frame post bg-cobalt">
+  <div class="grid on-cobalt"></div>
+  <div class="glow white"></div>
+  <div class="head"><span class="label">[ El problema ]</span><span class="label">0% comisión por venta</span></div>
+  <h1 class="big d-xl">Tu cliente<br>ya te eligió.</h1>
+  <p class="q d-l">¿Por qué le pagás<br>a otro por eso?</p>
+  <div class="pts">
+    <div><span class="label">P-01</span><span class="lead">Hasta 30% de comisión por cada pedido.</span></div>
+    <div><span class="label">P-02</span><span class="lead">El cliente es de la app, no tuyo.</span></div>
+    <div><span class="label">P-03</span><span class="lead">Contestás “¿precio?” y “¿hay stock?” todo el día.</span></div>
+  </div>
+  <div class="foot"><span data-wordmark="white"></span><span class="label">Webs que venden</span></div>
+  <div class="grain"></div>
+</div>
+</div>
+<script src="../kit.js"></script>
+</body>
+</html>

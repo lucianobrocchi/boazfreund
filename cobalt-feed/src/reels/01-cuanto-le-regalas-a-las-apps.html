@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<title>Reel · ¿Cuánto le regalás a las apps?</title>
+<link rel="stylesheet" href="../shared.css">
+<style>
+  .frame { --e: 13.3s; }
+  .g1 { width: 1700px; height: 1700px; left: -310px; top: 120px; animation: breathe 5s ease-in-out infinite alternate; }
+  .rlabel { animation: fadeUp .6s ease-out 0s both, fadeOut .4s ease-in 7.0s forwards; }
+  .rlabel .label { font-size: 24px; }
+  .hA { top: 470px; font-size: 136px; }
+  .hA .ln:nth-child(1) { animation: lineIn .75s cubic-bezier(.2,.8,.2,1) 0s both, lineOut .45s ease-in 2.5s forwards; }
+  .hA .ln:nth-child(2) { animation: lineIn .75s cubic-bezier(.2,.8,.2,1) .14s both, lineOut .45s ease-in 2.58s forwards; }
+  .hA .ln:nth-child(3) { animation: lineIn .75s cubic-bezier(.2,.8,.2,1) .28s both, lineOut .45s ease-in 2.66s forwards; }
+
+  .calc { position: absolute; left: 40px; right: 40px; top: 520px; display: flex; flex-direction: column; align-items: center; gap: 26px; text-align: center;
+          animation: fadeOut .5s ease-in 7.1s forwards; }
+  .calc .label { font-size: 24px; }
+  .calc .row1 { animation: rise .7s cubic-bezier(.2,.8,.2,1) 2.75s both; display: flex; flex-direction: column; gap: 18px; align-items: center; }
+  .calc .n1 { font-size: 116px; white-space: nowrap; }
+  .calc .ops { display: flex; gap: 18px; }
+  .calc .ops .chip { font-size: 26px; padding: 16px 28px; }
+  .calc .ops .chip:nth-child(1) { animation: pop .6s cubic-bezier(.2,1.3,.4,1) 3.7s both; }
+  .calc .ops .chip:nth-child(2) { animation: pop .6s cubic-bezier(.2,1.3,.4,1) 4.05s both; }
+  .calc .rule { width: 860px; height: 2px; background: var(--line-strong); transform-origin: left; animation: wipeIn .6s ease-out 4.45s both; margin: 18px 0; }
+  .calc .row2 { animation: rise .7s cubic-bezier(.2,.8,.2,1) 4.7s both; display: flex; flex-direction: column; gap: 22px; align-items: center; }
+  .calc .n2 { font-size: 132px; white-space: nowrap; text-shadow: 0 0 80px rgba(43,78,255,.7); }
+  .calc .note { animation: fadeIn .6s ease-out 6.1s both; font-size: 20px; margin-top: 10px; }
+
+  .hB { top: 270px; font-size: 104px; }
+  .hB .ln:nth-child(1) { animation: lineIn .7s cubic-bezier(.2,.8,.2,1) 7.35s both, lineOut .45s ease-in 12.9s forwards; }
+  .hB .ln:nth-child(2) { animation: lineIn .7s cubic-bezier(.2,.8,.2,1) 7.5s both, lineOut .45s ease-in 12.98s forwards; }
+
+  .dev-pos { left: 271px; top: 560px; animation: devIn 1.2s cubic-bezier(.16,.9,.2,1) 7.55s both, devOut .8s cubic-bezier(.6,0,.8,.4) 12.85s forwards; }
+  .dev-scale { transform: scale(1.3); }
+  .cA { left: 40px; top: 760px; animation: pop .7s cubic-bezier(.2,1.3,.4,1) 9.0s both, popOut .4s ease-in 12.8s forwards; }
+  .cB { right: 40px; top: 1180px; animation: pop .7s cubic-bezier(.2,1.3,.4,1) 11.7s both, popOut .4s ease-in 12.85s forwards; }
+</style>
+</head>
+<body data-duration="16" data-cover="1.4">
+<div class="frame reel bg-ink">
+  <div class="glow g1"></div>
+  <div class="grid"></div>
+
+  <div class="rlabel"><span class="label idx">// Hacé la cuenta</span></div>
+  <h1 class="rhl d-xl hA"><span class="ln">¿Cuánto le</span><span class="ln">regalás a</span><span class="ln c300">las apps?</span></h1>
+
+  <div class="calc">
+    <div class="row1"><span class="label t2">Vendés en apps por mes</span><span class="num n1" data-count="0,3000000,2.8,0.9" data-pre="$ ">$ 3.000.000</span></div>
+    <div class="ops"><span class="chip">× 25% de comisión</span><span class="chip">× 12 meses</span></div>
+    <div class="rule"></div>
+    <div class="row2"><span class="label c300">Le regalás a las apps por año</span><span class="num n2" data-count="0,9000000,4.85,1.2" data-pre="$ ">$ 9.000.000</span></div>
+    <div class="note label t3">Ejemplo · Probá con tus números en la web</div>
+  </div>
+
+  <h1 class="rhl d-xl hB"><span class="ln">Con tu web:</span><span class="ln c300">0% comisión.</span></h1>
+
+  <div class="dev-pos"><div class="dev-scale"><div class="phone"><div class="island"></div><div class="screen">
+    <img data-clip="v_mr-white-burgers_mrw-order-phone-720-46193b5a" data-at="7.55" data-off="5.3" alt="">
+  </div></div></div></div>
+
+  <div class="callout cA"><span class="ic" data-icon="burger"></span><span><span class="k">Caso real · La Plata</span><span class="v" style="display:block">Mr White Burgers</span></span></div>
+  <div class="callout cB"><span class="ic wa" data-icon="wa"></span><span><span class="k">Sin apps en el medio</span><span class="v" style="display:block">El pedido llega<br>armado a tu WhatsApp</span></span></div>
+
+  <div class="endcard">
+    <span class="wm" data-wordmark="light"></span>
+    <p class="say d-xl">Webs que venden.</p>
+    <div class="chips"><span class="chip"><span class="dot"></span>0% comisión por venta</span><span class="chip">Online en ~7 días</span></div>
+    <span class="btn">Pedí tu presupuesto en 1 minuto</span>
+    <span class="bio label t3">Link en la bio · @cobalt.com.ar</span>
+  </div>
+  <div class="grain"></div>
+</div>
+<script src="../kit.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<title>Reel · Así vende Lo de Anselmo</title>
+<link rel="stylesheet" href="../shared.css">
+<style>
+  .frame { --e: 12.3s; }
+  .g1 { width: 1800px; height: 1500px; left: -360px; top: 360px; animation: breathe 5s ease-in-out infinite alternate; }
+  .rlabel { animation: fadeUp .6s ease-out 0s both, fadeOut .4s ease-in 11.9s forwards; }
+  .rlabel .label { font-size: 24px; }
+  .hA, .hB { top: 330px; font-size: 92px; }
+  .hA .ln:nth-child(1) { animation: lineIn .7s cubic-bezier(.2,.8,.2,1) 0s both, lineOut .45s ease-in 6.1s forwards; }
+  .hA .ln:nth-child(2) { animation: lineIn .7s cubic-bezier(.2,.8,.2,1) .14s both, lineOut .45s ease-in 6.18s forwards; }
+  .hB .ln:nth-child(1) { animation: lineIn .7s cubic-bezier(.2,.8,.2,1) 6.45s both, lineOut .45s ease-in 11.9s forwards; }
+  .hB .ln:nth-child(2) { animation: lineIn .7s cubic-bezier(.2,.8,.2,1) 6.59s both, lineOut .45s ease-in 11.98s forwards; }
+
+  .lap { left: 79px; top: 610px; animation: devIn 1.2s cubic-bezier(.16,.9,.2,1) .05s both, devOut .8s cubic-bezier(.6,0,.8,.4) 11.9s forwards; }
+  .lap .dev-scale { transform: scale(.72); }
+  .ph { left: 712px; top: 1010px; animation: devIn 1.1s cubic-bezier(.16,.9,.2,1) 1.4s both, devOut .8s cubic-bezier(.6,0,.8,.4) 11.95s forwards; }
+  .ph .dev-scale { transform: scale(.78); }
+
+  .callout { left: 40px; top: 1300px; }
+  .callout .v { display: block; }
+  .c1 { animation: pop .6s cubic-bezier(.2,1.3,.4,1) 2.4s both, popOut .35s ease-in 6.0s forwards; }
+  .c2 { animation: pop .6s cubic-bezier(.2,1.3,.4,1) 6.4s both, popOut .35s ease-in 9.0s forwards; }
+  .c3 { animation: pop .6s cubic-bezier(.2,1.3,.4,1) 9.2s both, popOut .35s ease-in 11.85s forwards; }
+  .endcard .say { font-size: 96px; }
+</style>
+</head>
+<body data-duration="15.3" data-cover="2.0">
+<div class="frame reel bg-ink">
+  <div class="glow g1"></div>
+  <div class="grid"></div>
+
+  <div class="rlabel"><span class="label idx">// Caso real · Tienda de bebidas · La Plata</span></div>
+  <h1 class="rhl d-xl hA"><span class="ln">Así vende</span><span class="ln c300">Lo de Anselmo.</span></h1>
+  <h1 class="rhl d-xl hB"><span class="ln">El pedido llega</span><span class="ln c300">a su WhatsApp.</span></h1>
+
+  <div class="dev-pos lap"><div class="dev-scale"><div class="laptop">
+    <div class="lid">
+      <img data-clip="v_lo-de-anselmo_lda-catalog-laptop-1280-947f5917" data-at="0.05" data-off="0" alt="">
+    </div>
+    <div class="base"></div>
+  </div></div></div>
+
+  <div class="dev-pos ph"><div class="dev-scale"><div class="phone"><div class="island"></div><div class="screen">
+    <img data-clip="v_lo-de-anselmo_lda-checkout-phone-720-9f24b1b0" data-at="1.4" data-off="0" alt="">
+  </div></div></div></div>
+
+  <div class="callout c1"><span class="ic" data-icon="store"></span><span><span class="k">Catálogo</span><span class="v">Unos 223 productos,<br>con buscador.</span></span></div>
+  <div class="callout c2"><span class="ic" data-icon="map"></span><span><span class="k">2 sucursales</span><span class="v">La Plata y City Bell,<br>una sola web.</span></span></div>
+  <div class="callout c3"><span class="ic wa" data-icon="wa"></span><span><span class="k">Checkout</span><span class="v">WhatsApp o<br>Mercado Pago.</span></span></div>
+
+  <div class="endcard">
+    <span class="wm" data-wordmark="light"></span>
+    <p class="say d-xl">Tu catálogo vende<br><span class="c300">mientras dormís.</span></p>
+    <div class="chips"><span class="chip"><span class="dot"></span>Tiendas y catálogos</span><span class="chip">0% comisión por venta</span></div>
+    <span class="btn">Quiero esto para mi negocio</span>
+    <span class="bio label t3">Link en la bio · @cobalt.com.ar</span>
+  </div>
+  <div class="grain"></div>
+</div>
+<script src="../kit.js"></script>
+</body>
+</html>
