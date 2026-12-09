@@ -12,7 +12,7 @@ texto, como la referencia.
 
 | | | |
 |---|---|---|
-| **01** Reel · ¿Cuánto le regalás a las apps? | **02** Fija · Tu cliente ya te eligió | **03** Reel · Tu panel, en tu mano |
+| **01** Reel · ¿Cuánto le regalás a las apps? | **02** Fija · Tu cliente ya te eligió | **03** Reel · Así vende Lo de Anselmo |
 | **04** Carrusel · Precios claros | **05** Reel · Trabajo real, clientes reales | **06** Fija · Negocios que ya venden |
 | **07** Reel · Todo tu negocio en un sistema | **08** Fija · Hecho para tu rubro | **09** Reel · Webs que venden |
 
@@ -60,9 +60,9 @@ abajo de Instagram.
 > No es una plantilla con tu logo encima.
 >
 > 🍔 Gastronomía: menú con extras y el pedido armado a tu WhatsApp.
-> 🛒 Tiendas y catálogos: buscador, stock y cobro con Mercado Pago.
+> 🛒 Tiendas y catálogos: buscador y cobro con Mercado Pago.
 > 🏠 Inmobiliarias: fichas con fotos grandes y WhatsApp en cada una.
-> 🚗 Concesionarias: stock con filtros y la cuota calculada al instante.
+> 🚗 Concesionarias: autos con filtros y la cuota calculada al instante.
 > 📊 Sistemas y CRM: clientes, pedidos, reparto y cobranzas juntos.
 >
 > ¿Tu rubro no está? Escribinos igual y te contamos cómo lo armaríamos.
@@ -89,7 +89,7 @@ abajo de Instagram.
 >
 > 🍔 Mr White Burgers: armás tu burger y el pedido va directo a WhatsApp, sin apps en el medio.
 > 🍔 Nao's Burgers: su propia web de pedidos, sin comisión.
-> 🥂 Lo de Anselmo: unos 223 productos, 2 sucursales y un panel en el celular.
+> 🥂 Lo de Anselmo: unos 223 productos y 2 sucursales en una sola web.
 > ⛽ Noruega Energy: web y sistema de gestión.
 >
 > Etiquetalos: @mr.whiteburgers @naosburgers @lodeanselmo
@@ -131,19 +131,19 @@ aclara igual.*
 >
 > #DiseñoWeb #PaginaWeb #Precios #LaPlata #Pymes #Emprendedores #TiendaOnline
 
-## 03 · Reel · Tu panel, en tu mano  *(7.º)*
+## 03 · Reel · Así vende Lo de Anselmo  *(7.º)*
 
-**Portada:** `out/covers/03-tu-panel-en-tu-mano.png`
+**Portada:** `out/covers/03-asi-vende-lo-de-anselmo.png`
 
-> Cambiás un precio desde el celular y en segundos se ve en tu web. 📱
+> Así vende Lo de Anselmo, tienda de bebidas de La Plata y City Bell. 🥂
 >
-> Pedidos de hoy, productos sin stock, promos, precios y tus números. Todo desde un panel que manejás vos, sin llamar a nadie.
+> Unos 223 productos con buscador, 2 sucursales en una sola web y el pedido que llega armado a su WhatsApp. El cliente paga con Mercado Pago o coordina por WhatsApp.
 >
-> Viene incluido en el Plan Ventas, desde USD 590.
+> ¿Tenés una tienda o un catálogo? Lo armamos para tu negocio. Link en la bio.
 >
-> ¿Lo querés para tu negocio? Link en la bio.
+> @lodeanselmo
 >
-> #Emprendedores #TiendaOnline #Gastronomia #LaPlata #Pymes #Ventas
+> #TiendaOnline #Catalogo #LaPlata #CityBell #Bebidas #Emprendedores #Pymes
 
 ## 02 · Fija · Tu cliente ya te eligió  *(8.º)*
 
@@ -199,7 +199,9 @@ Webs, catálogos y sistemas para tu negocio.
 ## Para tener en cuenta
 
 - Los precios son los de lanzamiento que figuran en la web. Si cambian, se corrigen en
-  `src/posts/04-precios-claros.html` y los reels 03 y 07, y se vuelve a renderizar.
+  `src/posts/04-precios-claros.html` y el reel 07, y se vuelve a renderizar.
+- Este feed es solo de Cobalt (la agencia, sus clientes y los sistemas que vende).
+  Mostrador es otra marca y no aparece acá.
 - Miami Luxe Cars y Solar son conceptos, no clientes. En la grilla solo aparece Miami
   Luxe Cars, en el reel 05, y dice "Concepto" en pantalla.
 - Las fijas y los reels usan las fotos y videos reales de la web.

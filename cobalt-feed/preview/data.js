@@ -27,11 +27,11 @@ window.FEED = [
  {
   "n": "03",
   "kind": "reel",
-  "name": "03-tu-panel-en-tu-mano",
-  "video": "media/03-tu-panel-en-tu-mano.mp4",
-  "poster": "media/03-tu-panel-en-tu-mano.jpg",
-  "title": "Tu panel, en tu mano",
-  "caption": "Cambiás un precio desde el celular y en segundos se ve en tu web. 📱\n\nPedidos de hoy, productos sin stock, promos, precios y tus números. Todo desde un panel que manejás vos, sin llamar a nadie.\n\nViene incluido en el Plan Ventas, desde USD 590.\n\n¿Lo querés para tu negocio? Link en la bio.\n\n#Emprendedores #TiendaOnline #Gastronomia #LaPlata #Pymes #Ventas",
+  "name": "03-asi-vende-lo-de-anselmo",
+  "video": "media/03-asi-vende-lo-de-anselmo.mp4",
+  "poster": "media/03-asi-vende-lo-de-anselmo.jpg",
+  "title": "Así vende Lo de Anselmo",
+  "caption": "Así vende Lo de Anselmo, tienda de bebidas de La Plata y City Bell. 🥂\n\nUnos 223 productos con buscador, 2 sucursales en una sola web y el pedido que llega armado a su WhatsApp. El cliente paga con Mercado Pago o coordina por WhatsApp.\n\n¿Tenés una tienda o un catálogo? Lo armamos para tu negocio. Link en la bio.\n\n@lodeanselmo\n\n#TiendaOnline #Catalogo #LaPlata #CityBell #Bebidas #Emprendedores #Pymes",
   "notes": [],
   "order": 7
  },
@@ -73,7 +73,7 @@ window.FEED = [
    "media/06-negocios-que-ya-venden.jpg"
   ],
   "title": "Negocios que ya venden con su propia web",
-  "caption": "Negocios de verdad, vendiendo con su propia web. 👇\n\n🍔 Mr White Burgers: armás tu burger y el pedido va directo a WhatsApp, sin apps en el medio.\n🍔 Nao's Burgers: su propia web de pedidos, sin comisión.\n🥂 Lo de Anselmo: unos 223 productos, 2 sucursales y un panel en el celular.\n⛽ Noruega Energy: web y sistema de gestión.\n\nEtiquetalos: @mr.whiteburgers @naosburgers @lodeanselmo\n\n¿El próximo es el tuyo? Link en la bio.\n\n#LaPlata #Emprendedores #Hamburgueseria #TiendaOnline #DiseñoWeb",
+  "caption": "Negocios de verdad, vendiendo con su propia web. 👇\n\n🍔 Mr White Burgers: armás tu burger y el pedido va directo a WhatsApp, sin apps en el medio.\n🍔 Nao's Burgers: su propia web de pedidos, sin comisión.\n🥂 Lo de Anselmo: unos 223 productos y 2 sucursales en una sola web.\n⛽ Noruega Energy: web y sistema de gestión.\n\nEtiquetalos: @mr.whiteburgers @naosburgers @lodeanselmo\n\n¿El próximo es el tuyo? Link en la bio.\n\n#LaPlata #Emprendedores #Hamburgueseria #TiendaOnline #DiseñoWeb",
   "notes": [],
   "order": 4
  },
@@ -96,7 +96,7 @@ window.FEED = [
    "media/08-hecho-para-tu-rubro.jpg"
   ],
   "title": "Hecho para tu rubro",
-  "caption": "No es una plantilla con tu logo encima.\n\n🍔 Gastronomía: menú con extras y el pedido armado a tu WhatsApp.\n🛒 Tiendas y catálogos: buscador, stock y cobro con Mercado Pago.\n🏠 Inmobiliarias: fichas con fotos grandes y WhatsApp en cada una.\n🚗 Concesionarias: stock con filtros y la cuota calculada al instante.\n📊 Sistemas y CRM: clientes, pedidos, reparto y cobranzas juntos.\n\n¿Tu rubro no está? Escribinos igual y te contamos cómo lo armaríamos.\n\n#LaPlata #DiseñoWeb #Gastronomia #Inmobiliaria #Concesionaria #Pymes",
+  "caption": "No es una plantilla con tu logo encima.\n\n🍔 Gastronomía: menú con extras y el pedido armado a tu WhatsApp.\n🛒 Tiendas y catálogos: buscador y cobro con Mercado Pago.\n🏠 Inmobiliarias: fichas con fotos grandes y WhatsApp en cada una.\n🚗 Concesionarias: autos con filtros y la cuota calculada al instante.\n📊 Sistemas y CRM: clientes, pedidos, reparto y cobranzas juntos.\n\n¿Tu rubro no está? Escribinos igual y te contamos cómo lo armaríamos.\n\n#LaPlata #DiseñoWeb #Gastronomia #Inmobiliaria #Concesionaria #Pymes",
   "notes": [],
   "order": 2
  },
