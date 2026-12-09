@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<title>Reel · Webs que venden</title>
+<link rel="stylesheet" href="../shared.css">
+<style>
+  .frame { --e: 6.4s; }
+  .hglow { position: absolute; inset: 0; background: radial-gradient(45% 32% at 50% 36%, #2b4eff66, transparent 70%); animation: breathe 4s ease-in-out infinite alternate; }
+  .ring { position: absolute; left: 90px; top: 250px; width: 900px; height: 900px; mix-blend-mode: screen;
+          animation: ringIn 1.4s cubic-bezier(.16,.9,.2,1) 0s both, ringOut .7s ease-in 5.9s forwards; }
+  @keyframes ringIn { from { opacity: 0; transform: scale(.6) rotate(-20deg); } to { opacity: 1; transform: none; } }
+  @keyframes ringOut { to { opacity: 0; transform: scale(1.25); } }
+  .ring img { width: 100%; height: 100%; display: block; }
+  .rlabel { top: 268px; animation: fadeUp .6s ease-out .2s both, fadeOut .4s ease-in 5.9s forwards; }
+  .rlabel .label { font-size: 24px; }
+  .hero { position: absolute; left: 60px; right: 60px; top: 1010px; text-align: center; font-size: 172px; }
+  .hero .ln { display: block; }
+  .hero .ln:nth-child(1) { animation: lineIn .8s cubic-bezier(.2,.8,.2,1) .45s both, lineOut .45s ease-in 5.85s forwards; }
+  .hero .ln:nth-child(2) { animation: lineIn .8s cubic-bezier(.2,.8,.2,1) .6s both, lineOut .45s ease-in 5.93s forwards; }
+  .lead { position: absolute; left: 120px; right: 120px; top: 1365px; text-align: center; font-size: 38px; animation: fadeUp .7s ease-out 1.5s both, fadeOut .4s ease-in 5.9s forwards; }
+  .chiprow { position: absolute; left: 60px; right: 60px; top: 1490px; display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; }
+  .chiprow .chip:nth-child(1) { animation: pop .5s cubic-bezier(.2,1.3,.4,1) 2.3s both, fadeOut .3s ease-in 5.85s forwards; }
+  .chiprow .chip:nth-child(2) { animation: pop .5s cubic-bezier(.2,1.3,.4,1) 2.6s both, fadeOut .3s ease-in 5.88s forwards; }
+  .chiprow .chip:nth-child(3) { animation: pop .5s cubic-bezier(.2,1.3,.4,1) 2.9s both, fadeOut .3s ease-in 5.91s forwards; }
+  .chiprow .chip:nth-child(4) { animation: pop .5s cubic-bezier(.2,1.3,.4,1) 3.2s both, fadeOut .3s ease-in 5.94s forwards; }
+  .endcard .say { font-size: 92px; }
+</style>
+</head>
+<body data-duration="11" data-cover="3.6">
+<div class="frame reel bg-ink">
+  <div class="hglow"></div>
+  <div class="grid"></div>
+  <div class="ring"><img data-clip="hero_hero-loop-720-a39f7d7f" data-loop data-at="0" alt=""></div>
+
+  <div class="rlabel"><span class="label t2">Webs y sistemas · La Plata, AR</span></div>
+  <h1 class="hero d-hero"><span class="ln">Webs que</span><span class="ln">venden.</span></h1>
+  <p class="lead t2">Diseño de marca grande, a precio de pyme.<br>Pedidos directo a tu WhatsApp, cero comisiones.</p>
+  <div class="chiprow"><span class="chip">Desde USD 290</span><span class="chip">Online en ~7 días</span><span class="chip">0% comisión por venta</span><span class="chip">+20 webs, apps y sistemas</span></div>
+
+  <div class="endcard">
+    <span class="wm" data-wordmark="light"></span>
+    <p class="say d-xl">Hablás con<br><span class="c300">quien lo hace.</span></p>
+    <span class="btn">Pedí tu presupuesto en 1 minuto</span>
+    <span class="bio label t3">Link en la bio · @cobalt.com.ar</span>
+  </div>
+  <div class="grain"></div>
+</div>
+<script src="../kit.js"></script>
+</body>
+</html>

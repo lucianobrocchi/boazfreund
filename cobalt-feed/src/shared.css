@@ -1,0 +1,143 @@
+/* Sistema visual tomado de cobalt-b82.pages.dev (tokens --cb-*). */
+@font-face { font-family: 'Archivo'; src: url('fonts/archivo-var.woff2') format('woff2'); font-weight: 400 800; font-stretch: 100% 112.5%; font-display: block; }
+@font-face { font-family: 'Martian Mono'; src: url('fonts/martian-mono-var.woff2') format('woff2'); font-weight: 400 600; font-display: block; }
+
+:root {
+  --cobalt-50:#f2f6ff; --cobalt-100:#e1e9ff; --cobalt-200:#c1d1ff; --cobalt-300:#8ca8fe; --cobalt-400:#4a68ff;
+  --cobalt:#2b4eff; --cobalt-600:#233ae3; --cobalt-700:#1b2eba; --cobalt-800:#12228a; --cobalt-900:#0b185b; --cobalt-950:#040c34;
+  --ink:#05060a; --ink-900:#0a0c14; --ink-850:#10131f; --ink-800:#171b2b; --ink-700:#23283b; --ink-600:#30364c;
+  --text-1:#f5f7ff; --text-2:#b4bad0; --text-3:#8a91ab;
+  --line:#ffffff1a; --line-strong:#ffffff61;
+  --paper:#f3f4f8; --paper-2:#e8eaf1; --paper-ink:#05060a; --paper-text-2:#3c4257; --paper-text-3:#5b6178; --paper-line:#05060a1a; --paper-line-strong:#05060a6b;
+  --glow:#2b4eff8c; --glow-soft:#2b4eff38; --warn:#ffb547; --whatsapp:#25d366;
+  --display: 'Archivo', 'Arial Black', Arial, sans-serif;
+  --text: 'Archivo', 'Helvetica Neue', Arial, sans-serif;
+  --mono: 'Martian Mono', ui-monospace, Menlo, monospace;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #000; }
+body { font-family: var(--text); -webkit-font-smoothing: antialiased; text-rendering: geometricPrecision; }
+.stack { display: flex; flex-direction: column; gap: 40px; align-items: flex-start; padding: 40px; }
+
+/* ── Marcos ──────────────────────────────────────────────── */
+.frame { position: relative; overflow: hidden; flex: none; }
+.post { width: 1080px; height: 1440px; }
+.reel { width: 1080px; height: 1920px; }
+
+/* ── Fondos ──────────────────────────────────────────────── */
+.bg-ink { background: var(--ink); color: var(--text-1); }
+.bg-cobalt { background: var(--cobalt); color: #fff; }
+.bg-paper { background: var(--paper); color: var(--paper-ink); }
+
+.glow { position: absolute; border-radius: 50%; pointer-events: none;
+  background: radial-gradient(closest-side, rgba(43,78,255,.55), rgba(43,78,255,.16) 52%, rgba(43,78,255,0)); }
+.glow.deep { background: radial-gradient(closest-side, rgba(18,34,138,.9), rgba(4,12,52,0)); }
+.glow.white { background: radial-gradient(closest-side, rgba(255,255,255,.22), rgba(255,255,255,0)); }
+
+/* Retícula "blueprint" de la web */
+.grid { position: absolute; inset: 0; pointer-events: none;
+  background-image: linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px);
+  background-size: 90px 90px; background-position: -1px -1px; opacity: .55;
+  -webkit-mask-image: radial-gradient(ellipse 75% 60% at 50% 45%, #000 10%, transparent 72%);
+          mask-image: radial-gradient(ellipse 75% 60% at 50% 45%, #000 10%, transparent 72%); }
+.grid.on-paper { background-image: linear-gradient(var(--paper-line) 1px, transparent 1px), linear-gradient(90deg, var(--paper-line) 1px, transparent 1px); opacity: .8; }
+.grid.on-cobalt { background-image: linear-gradient(#ffffff26 1px, transparent 1px), linear-gradient(90deg, #ffffff26 1px, transparent 1px); opacity: .7; }
+
+.grain { position: absolute; inset: 0; pointer-events: none; opacity: .06; mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+
+/* ── Tipografía (escala --cb-type-* de la web, a tamaño de post) ── */
+.d-hero { font-family: var(--display); font-weight: 700; font-stretch: 112%; letter-spacing: -.05em; line-height: .86; }
+.d-xl   { font-family: var(--display); font-weight: 700; font-stretch: 112%; letter-spacing: -.045em; line-height: .9; }
+.d-l    { font-family: var(--display); font-weight: 700; font-stretch: 112%; letter-spacing: -.04em; line-height: .96; }
+.d-m    { font-family: var(--display); font-weight: 650; font-stretch: 108%; letter-spacing: -.03em; line-height: 1.04; }
+.title  { font-family: var(--display); font-weight: 600; font-stretch: 104%; letter-spacing: -.02em; line-height: 1.2; }
+.lead   { font-family: var(--text); font-weight: 400; letter-spacing: -.01em; line-height: 1.4; }
+.label  { font-family: var(--mono); font-weight: 500; letter-spacing: .14em; text-transform: uppercase; line-height: 1.3; }
+.num    { font-family: var(--display); font-weight: 700; font-stretch: 112%; letter-spacing: -.04em; line-height: .95; font-variant-numeric: tabular-nums; }
+.t1 { color: var(--text-1); } .t2 { color: var(--text-2); } .t3 { color: var(--text-3); }
+.c300 { color: var(--cobalt-300); } .c400 { color: var(--cobalt-400); } .cob { color: var(--cobalt); }
+.center { text-align: center; }
+.idx { color: var(--cobalt-300); }
+
+/* Chips mono con borde (los de la web: "DESDE USD 290") */
+.chip { display: inline-flex; align-items: center; gap: 14px; padding: 14px 24px; border-radius: 999px; border: 1.5px solid var(--line-strong);
+  font-family: var(--mono); font-weight: 500; font-size: 22px; letter-spacing: .12em; text-transform: uppercase; color: var(--text-1); white-space: nowrap; }
+.chip.paper { border-color: var(--paper-line-strong); color: var(--paper-ink); }
+.chip.solid { background: #fff; color: var(--ink); border-color: #fff; }
+.chip .dot { width: 12px; height: 12px; border-radius: 50%; background: var(--cobalt-400); box-shadow: 0 0 16px var(--cobalt-400); }
+
+/* Botón cobalto con brillo */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 16px; height: 96px; padding: 0 48px; border-radius: 999px;
+  background: var(--cobalt); color: #fff; font-family: var(--text); font-weight: 600; font-size: 34px; letter-spacing: -.01em; white-space: nowrap;
+  box-shadow: 0 24px 70px -18px var(--glow); }
+.btn.white { background: #fff; color: var(--ink); box-shadow: 0 24px 70px -18px rgba(255,255,255,.35); }
+.btn.wa { background: var(--whatsapp); color: #05230f; box-shadow: 0 24px 70px -18px rgba(37,211,102,.55); }
+.btn svg { width: 38px; height: 38px; }
+
+/* ── Marca ───────────────────────────────────────────────── */
+[data-wordmark], [data-mark] { display: inline-block; line-height: 0; }
+[data-wordmark] svg, [data-mark] svg { width: 100%; height: auto; display: block; overflow: visible; }
+
+/* Encabezado y firma de piezas fijas */
+.head { position: absolute; left: 80px; right: 80px; top: 76px; display: flex; justify-content: space-between; align-items: center; }
+.head .label { font-size: 22px; }
+.foot { position: absolute; left: 80px; right: 80px; bottom: 70px; display: flex; justify-content: space-between; align-items: center; }
+.foot .label { font-size: 22px; }
+.foot [data-wordmark] { width: 210px; }
+
+/* ── Dispositivos ────────────────────────────────────────── */
+.dev-pos { position: absolute; }
+.dev-scale { transform-origin: top left; }
+.phone { width: 414px; height: 868px; border-radius: 64px; padding: 12px; position: relative; background: #07080d;
+  box-shadow: inset 0 0 0 1.5px #ffffff2e, inset 0 0 0 6px #0b0d14, 0 60px 120px rgba(0,0,0,.7), 0 0 140px -20px var(--glow); }
+.phone .screen { width: 390px; height: 844px; border-radius: 52px; overflow: hidden; position: relative; background: #000; }
+.phone .screen img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.phone .island { position: absolute; top: 12px; left: 50%; width: 118px; height: 34px; margin-left: -59px; border-radius: 20px; background: #000; z-index: 3; }
+.laptop { position: relative; width: 1280px; }
+.laptop .lid { border-radius: 26px 26px 0 0; background: #07080d; padding: 22px 22px 30px; box-shadow: inset 0 0 0 1.5px #ffffff2e, 0 60px 120px rgba(0,0,0,.6), 0 0 160px -30px var(--glow); }
+.laptop .lid img { width: 100%; display: block; border-radius: 6px; }
+.laptop .base { height: 30px; margin: 0 -70px; border-radius: 0 0 26px 26px; background: linear-gradient(#1a1e2c, #0b0d14); box-shadow: 0 30px 60px rgba(0,0,0,.6); position: relative; }
+.laptop .base::after { content: ''; position: absolute; left: 50%; top: 0; width: 200px; margin-left: -100px; height: 12px; border-radius: 0 0 12px 12px; background: #05060a; }
+
+/* ── Tarjetas flotantes (estilo superficie oscura de la web) ── */
+.callout { position: absolute; display: flex; align-items: center; gap: 22px; padding: 24px 30px 24px 24px; border-radius: 28px;
+  background: rgba(16,19,31,.92); border: 1.5px solid var(--line-strong); color: var(--text-1);
+  box-shadow: 0 30px 80px rgba(0,0,0,.55), 0 0 60px -20px var(--glow); backdrop-filter: blur(10px); }
+.callout .ic { width: 74px; height: 74px; border-radius: 20px; display: grid; place-items: center; background: var(--cobalt); color: #fff; flex: none; box-shadow: 0 10px 30px -8px var(--glow); }
+.callout .ic svg { width: 38px; height: 38px; }
+.callout .ic.wa { background: var(--whatsapp); color: #05230f; }
+.callout .ic.warn { background: var(--warn); color: #3a2400; }
+.callout .k { font-family: var(--mono); font-size: 19px; letter-spacing: .14em; text-transform: uppercase; color: var(--cobalt-300); }
+.callout .v { font-family: var(--display); font-weight: 650; font-stretch: 106%; font-size: 38px; letter-spacing: -.025em; line-height: 1.1; margin-top: 6px; }
+
+/* ── Titulares de reel: varias frases en el mismo lugar ───── */
+.rlabel { position: absolute; top: 262px; left: 0; right: 0; display: flex; justify-content: center; }
+.rhl { position: absolute; top: 330px; left: 60px; right: 60px; text-align: center; font-size: 112px; }
+.rhl .ln { display: block; }
+
+/* ── Movimiento (cada reel define sus demoras) ───────────── */
+@keyframes lineIn { from { opacity: 0; transform: translateY(80px); filter: blur(10px); } to { opacity: 1; transform: none; filter: none; } }
+@keyframes lineOut { to { opacity: 0; transform: translateY(-60px); filter: blur(10px); } }
+@keyframes fadeUp { from { opacity: 0; transform: translateY(26px); } to { opacity: 1; transform: none; } }
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes fadeOut { to { opacity: 0; } }
+@keyframes rise { from { opacity: 0; transform: translateY(50px); } to { opacity: 1; transform: none; } }
+@keyframes pop { from { opacity: 0; transform: translateY(60px) scale(.75); } to { opacity: 1; transform: none; } }
+@keyframes popOut { to { opacity: 0; transform: translateY(-40px) scale(.92); } }
+@keyframes breathe { from { transform: scale(.94); opacity: .8; } to { transform: scale(1.06); opacity: 1; } }
+@keyframes devIn { from { transform: translateY(480px) rotate(-7deg); opacity: 0; } 25% { opacity: 1; } to { transform: none; opacity: 1; } }
+@keyframes devOut { to { transform: translateY(760px) rotate(5deg); opacity: 0; } }
+@keyframes wipeIn { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+
+/* ── Cierre de reels (definí --e = segundo en que entra) ──── */
+.endcard { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 44px; text-align: center;
+  animation: fadeIn .6s ease-out var(--e) both; }
+.endcard .wm { width: 700px; animation: rise 1s cubic-bezier(.2,.8,.2,1) var(--e) both; }
+.endcard .wm .pupil { animation: look 3.2s cubic-bezier(.6,0,.2,1) calc(var(--e) + .6s) both; }
+.endcard .say { font-size: 104px; animation: rise 1s cubic-bezier(.2,.8,.2,1) calc(var(--e) + .2s) both; }
+.endcard .chips { display: flex; gap: 16px; flex-wrap: wrap; justify-content: center; max-width: 900px; animation: rise 1s cubic-bezier(.2,.8,.2,1) calc(var(--e) + .4s) both; }
+.endcard .btn { margin-top: 20px; animation: rise 1s cubic-bezier(.2,.8,.2,1) calc(var(--e) + .6s) both; }
+.endcard .bio { font-size: 22px; animation: rise 1s cubic-bezier(.2,.8,.2,1) calc(var(--e) + .8s) both; }
+@keyframes look { 0% { transform: translateX(0); } 25% { transform: translateX(-300px); } 55% { transform: translateX(-300px); } 80% { transform: translateX(-40px) translateY(-60px); } 100% { transform: translateX(0); } }
